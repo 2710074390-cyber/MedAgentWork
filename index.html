@@ -345,6 +345,12 @@ a { color:var(--brand); }
 .page-head .eyebrow { margin-bottom:var(--sp-3); }
 .page-head h2 { margin-bottom:6px; }
 .page-head p { font-size:var(--fs-md); color:var(--fg-muted); max-width:var(--measure); }
+/* 下载完整性提示（2026-11-22）：大文件断流会产出残缺 PDF，给用户可自查的口径 */
+.page-head .dl-tip { display:flex; gap:10px; align-items:flex-start; margin-top:var(--sp-4); padding:10px 14px;
+  border:1px solid var(--info-border); border-left:3px solid var(--info); border-radius:8px;
+  background:var(--info-bg); font-size:var(--fs-sm); line-height:var(--lh-table); color:var(--fg-muted); }
+.page-head .dl-tip .ic { flex:0 0 auto; width:15px; height:15px; color:var(--info); margin-top:2px; }
+.page-head .dl-tip b { color:var(--fg); font-weight:var(--w-600); }
 /* 更新条：资源列表顶部的一条 changelog，可关闭并记住 */
 .notice {
   display:flex; align-items:flex-start; gap:var(--sp-3);
@@ -994,6 +1000,7 @@ a { color:var(--brand); }
     <span class="eyebrow">大三下</span>
     <h2>题库 PDF 与复习手册</h2>
     <p id="head-s2"></p>
+    <p class="dl-tip"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg><span><b>下载完整性提示</b>：列表里标注的是文件应有的大小。若 PDF 打开时提示「文件损坏 / 格式不支持」，多半是网络中断没下完——对照大小，明显偏小就重新下载；10 MB 以上的文件建议在 Wi-Fi 下用支持断点续传的下载器。</span></p>
   </header>
   <div class="notice" data-notice="2026-11" hidden>
     <span class="notice-tag">2026 · 11</span>
@@ -1019,6 +1026,7 @@ a { color:var(--brand); }
     <span class="eyebrow">大四上</span>
     <h2>复习资料与题库</h2>
     <p id="head-s1"></p>
+    <p class="dl-tip"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg><span><b>下载完整性提示</b>：列表里标注的是文件应有的大小。若 PDF 打开时提示「文件损坏 / 格式不支持」，多半是网络中断没下完——对照大小，明显偏小就重新下载；10 MB 以上的文件建议在 Wi-Fi 下用支持断点续传的下载器。</span></p>
   </header>
   <div class="notice" data-notice="2026-11" hidden>
     <span class="notice-tag">2026 · 11</span>
@@ -1174,7 +1182,10 @@ const REVIEWS_S1=[
   {name:'妇产科学',pdf:'大四上/复习资料/妇产科学_主复习资料.pdf',format:'PDF',size:'12.1 MB',tags:['教学计划版'],desc:'生殖生理 · 妊娠 · 分娩 · 产褥 · 妇科疾病'},
   {name:'口腔科学',pdf:'大四上/复习资料/口腔科学_主复习资料.pdf',format:'PDF',size:'17.0 MB',tags:['教学计划版','新增'],desc:'龋病 · 牙髓病 · 牙周病 · 口腔黏膜病 · 颌面外科'},
   {name:'眼科学',pdf:'大四上/复习资料/眼科学_主复习资料.pdf',format:'PDF',size:'21.3 MB',tags:['教学计划版','新增'],desc:'白内障 · 青光眼 · 葡萄膜病 · 视网膜病 · 屈光'},
+  {name:'眼科学（教师重点浓缩版）',pdf:'大四上/复习资料/眼科学教师重点浓缩版_主复习资料.pdf',format:'PDF',size:'5.6 MB',tags:['教师重点版','浓缩版'],desc:'教师重点浓缩版 · 44 条锚定 · 10 模块 · 高频考点/对照表/自测 · 250 题配套'},
+  {name:'眼科卡通图集（解剖示意图 22 张）',pdf:'大四上/复习资料/眼科卡通图集/眼科学_解剖示意图集.pdf',html:'大四上/复习资料/眼科卡通图集/眼科学_解剖示意图集.html',format:'PDF+网页',size:'19.4 MB',tags:['眼科卡通图','示意图集'],desc:'22 张统一画风 · 16 章节 · 编号圆点＋图例零引线 · 在线看图册 / 下载 PDF'},
   {name:'传染病学',pdf:'大四上/复习资料/传染病学_主复习资料.pdf',format:'PDF',size:'9.1 MB',tags:['教学计划版','新增'],desc:'总论 · 病毒性肝炎 · 麻疹水痘 · 狂犬病艾滋病 · 伤寒 · 菌痢霍乱 · 疟疾 · 血吸虫（8 模块）'},
+  {name:'传染病学（教师重点版）',pdf:'大四上/复习资料/传染病学教师重点版_主复习资料.pdf',format:'PDF',size:'5.8 MB',tags:['教师重点版','浓缩版'],desc:'教师重点浓缩版 TKC v1.0 · 40 条原文逐条锚定 · 8 模块 32 卡 · 因果链/对照表/深讲/病例推演'},
 ];
 const BANKS_S1=[
   {name:'内科学',pdf:'大四上/题库/内科教学题库.pdf',count:443,format:'PDF',size:'1.6 MB',tags:['教学题库'],desc:'消化 · 泌尿 · 内分泌 · 风湿 · 理化'},
@@ -1187,8 +1198,10 @@ const BANKS_S1=[
   {name:'耳鼻咽喉头颈外科学（教师重点版）',pdf:'大四上/题库/耳鼻咽喉头颈外科学教师重点版题库.pdf',count:200,format:'PDF',size:'3.1 MB',tags:['教师重点版'],desc:'严格按教师蓝图 · 判断/单选/多选/案例分析 · 200 题'},
   {name:'耳鼻咽喉头颈外科学（真题专项）',pdf:'大四上/题库/耳鼻咽喉头颈外科学·真题专项题库.pdf',count:100,format:'PDF',size:'2.5 MB',tags:['真题专项'],desc:'考研 11 · 执医历年真题 16 · 执医题库 73（原题未改编）· 耳鼻咽喉头颈 五域'},
   {name:'口腔科学',pdf:'大四上/题库/口腔科学教学题库.pdf',format:'PDF',size:'0.7 MB',tags:['教学题库','新增'],desc:'龋病 · 牙髓病 · 牙周病 · 口腔黏膜病 · 颌面外科'},
-  {name:'眼科学',pdf:'大四上/题库/眼科学教学题库.pdf',format:'PDF',size:'3.0 MB',tags:['教学题库','新增'],desc:'眼解剖 · 白内障 · 青光眼 · 视网膜病 · 屈光'},
+  {name:'眼科学',pdf:'大四上/题库/眼科学教学题库.pdf',count:200,format:'PDF',size:'4.1 MB',tags:['教学题库','六块解析'],desc:'眼解剖 · 白内障 · 青光眼 · 视网膜病 · 屈光 · 每题六块解析'},
+  {name:'眼科学（教师重点版）',pdf:'大四上/题库/眼科学·教师重点版题库.pdf',count:250,format:'PDF',size:'4.0 MB',tags:['教师重点版'],desc:'A1 107 · A2 89 · 判断 36 · 多选 18 · 250 题 · 偏难'},
   {name:'传染病学',pdf:'大四上/题库/传染病学教学题库.pdf',count:220,format:'PDF',size:'1.0 MB',tags:['教学题库','新增'],desc:'总论 · 肝炎 · 麻疹水痘 · 狂犬病艾滋病 · 伤寒 · 菌痢霍乱 · 疟疾 · 血吸虫'},
+  {name:'传染病学（教师重点版）',pdf:'大四上/题库/传染病学·教师重点版题库.pdf',count:250,format:'PDF',size:'4.0 MB',tags:['教师重点版','batch050'],desc:'A1 76 · 判断 76 · A2 58 · X 20 · 案例 20 · 250 题 · batch050 版（228 页）'},
 ];
 
 /* HC-21 · 计数单一事实来源：所有对外数字由上面的数据数组派生，不在文案里写死 */
@@ -1236,7 +1249,8 @@ function resRow(x){
   const it=x.it,kind=x.kind,isKey=(it.tags||[]).includes(S1_KEY_TAG);
   let acts='';
   if(it.pdf){
-    acts+='<button class="btn btn-pri btn-sm" data-act="download" data-path="'+esc(it.pdf)+'">'+icon('i-download')+'<span>下载 PDF</span></button>';
+    acts+='<button class="btn btn-pri btn-sm" data-act="download" data-path="'+esc(it.pdf)+'" data-size="'+esc(it.size||'')+'">'+icon('i-download')+'<span>下载 PDF</span></button>';
+    if(it.html)acts+='<button class="icon-act" data-act="view" data-path="'+esc(it.html)+'" title="打开网页版图册" aria-label="打开网页版图册">'+icon('i-external')+'</button>';
   }
   if(it.md){
     acts+='<button class="btn btn-pri btn-sm" data-act="preview" data-path="'+esc(it.md)+'" data-name="'+esc(it.name)+'">'+icon('i-book')+'<span>在线阅读</span></button>';
@@ -1257,7 +1271,7 @@ function resRow(x){
 function invRow(x){
   const it=x.it;
   let act='';
-  if(it.pdf)act='<button class="btn btn-xs btn-sec" data-act="download" data-path="'+esc(it.pdf)+'">下载</button>';
+  if(it.pdf)act='<button class="btn btn-xs btn-sec" data-act="download" data-path="'+esc(it.pdf)+'" data-size="'+esc(it.size||'')+'">下载</button>';
   else if(it.md)act='<button class="btn btn-xs btn-sec" data-act="preview" data-path="'+esc(it.md)+'" data-name="'+esc(it.name)+'">阅读</button>';
   const meta=[it.count?it.count+' 题':'',it.version||'',it.format||'',it.size||''].filter(Boolean).join(' · ');
   return '<div class="inv-row" tabindex="0" role="option" data-q="'+itQ(it,x.kind)+'">'
@@ -1682,15 +1696,28 @@ function mdToHtml(md){
 }
 
 /* ---------- G 下载与打印 ---------- */
-function downloadFile(path,btn){
+/* 2026-11-22：下载前先探一次 Content-Type。
+   站点对已下架/改名的路径会兜底返回首页 HTML（200），直接点下载会得到一个
+   名叫 xxx.pdf 的网页，任何阅读器都打不开——必须在点击前拦下来。 */
+async function downloadFile(path,btn){
   if(btn&&(btn.disabled||btn.dataset.loading))return;
   const orig=btn?btn.innerHTML:null;
   if(btn){btn.dataset.loading='1';btn.disabled=true;btn.classList.add('loading');}
   const restore=()=>{if(btn){delete btn.dataset.loading;btn.disabled=false;btn.classList.remove('loading');if(orig!==null)btn.innerHTML=orig;}};
   const fname=path.split('/').pop();
-  toast('⬇ 开始下载：'+fname+'（速度见浏览器下载栏）');
+  const size=btn&&btn.dataset.size?'（约 '+btn.dataset.size+'）':'';
+  toast('⬇ 开始下载：'+fname+size+' · 下完请核对大小，明显偏小说明断流，需重下');
+  const href=encPath(path);
+  try{
+    const r=await fetch(href,{method:'HEAD',cache:'no-store'});
+    const ct=(r.headers.get('content-type')||'').toLowerCase();
+    if(!r.ok||ct.indexOf('text/html')>=0){
+      toast('⚠ 该文件可能已下架或改名（服务器返回网页而非 PDF），请刷新页面后从列表重新下载');
+      restore();return;
+    }
+  }catch(_){/* 预检失败不阻断：网络异常时仍让浏览器自己试 */ }
   const a=document.createElement('a');
-  a.href=encPath(path);a.download=fname;a.rel='noopener';
+  a.href=href;a.download=fname;a.rel='noopener';
   document.body.appendChild(a);a.click();a.remove();
   setTimeout(restore,1200);
 }
