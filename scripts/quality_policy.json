@@ -112,7 +112,23 @@
         "review_detail_module_block_min": 1.0,
         "review_detail_case_module_min": 1.0,
         "review_detail_template_repeat_max": 0.05,
-        "keypoint_coverage": 1.0
+        "keypoint_coverage": 1.0,
+        "schedule_min_chars": 1200,
+        "schedule_min_units": 12,
+        "kc_mapped_ratio": 1.0,
+        "provisional_ratio_max": 0.1,
+        "content_only_ratio_warn": 0.1,
+        "content_only_ratio_block": 0.15,
+        "source_quote_exact_min": 0.95,
+        "quote_verified_min": 0.95,
+        "misconception_conflict_max": 0,
+        "anchor_verified_warn": 0.9,
+        "anchor_verified_block": 0.8,
+        "scorecard_overall_advisory": 3.8,
+        "scorecard_overall_enforce": 3.8,
+        "critical_dim_min": 3.5,
+        "blueprint_dev_warn": 0.2,
+        "blueprint_dev_block": 0.5
       }
     },
     "release_teacher_keypoint": {

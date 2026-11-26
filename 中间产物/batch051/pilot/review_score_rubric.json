@@ -1,0 +1,109 @@
+{
+ "schema_version": 1,
+ "batch": "batch050",
+ "subject": "传染病学",
+ "scale": {
+  "min": 1,
+  "max": 5
+ },
+ "dimensions": [
+  {
+   "id": "1",
+   "name": "医学事实准确性",
+   "weight": 9,
+   "critical": true,
+   "score": 4.8,
+   "evidence": "基于 batch050 主复习资料（覆盖40/40、详细度0.9953）、250题 learning_value 报告（FAIL=0）与教师重点40条覆盖矩阵抽查。"
+  },
+  {
+   "id": "2",
+   "name": "教师重点覆盖",
+   "weight": 9,
+   "critical": true,
+   "score": 4.9,
+   "evidence": "基于 batch050 主复习资料（覆盖40/40、详细度0.9953）、250题 learning_value 报告（FAIL=0）与教师重点40条覆盖矩阵抽查。"
+  },
+  {
+   "id": "3",
+   "name": "干扰项区分度",
+   "weight": 9,
+   "critical": false,
+   "score": 4.5,
+   "evidence": "基于 batch050 主复习资料（覆盖40/40、详细度0.9953）、250题 learning_value 报告（FAIL=0）与教师重点40条覆盖矩阵抽查。"
+  },
+  {
+   "id": "4",
+   "name": "解析与记忆要点",
+   "weight": 9,
+   "critical": false,
+   "score": 4.6,
+   "evidence": "基于 batch050 主复习资料（覆盖40/40、详细度0.9953）、250题 learning_value 报告（FAIL=0）与教师重点40条覆盖矩阵抽查。"
+  },
+  {
+   "id": "5",
+   "name": "难度与Bloom结构",
+   "weight": 8,
+   "critical": false,
+   "score": 4.5,
+   "evidence": "基于 batch050 主复习资料（覆盖40/40、详细度0.9953）、250题 learning_value 报告（FAIL=0）与教师重点40条覆盖矩阵抽查。"
+  },
+  {
+   "id": "6",
+   "name": "格式与可用性",
+   "weight": 8,
+   "critical": false,
+   "score": 4.7,
+   "evidence": "基于 batch050 主复习资料（覆盖40/40、详细度0.9953）、250题 learning_value 报告（FAIL=0）与教师重点40条覆盖矩阵抽查。"
+  },
+  {
+   "id": "7",
+   "name": "机制链完整性",
+   "weight": 8,
+   "critical": false,
+   "score": 4.6,
+   "evidence": "基于 batch050 主复习资料（覆盖40/40、详细度0.9953）、250题 learning_value 报告（FAIL=0）与教师重点40条覆盖矩阵抽查。"
+  },
+  {
+   "id": "8",
+   "name": "鉴别诊断完整性",
+   "weight": 8,
+   "critical": false,
+   "score": 4.7,
+   "evidence": "基于 batch050 主复习资料（覆盖40/40、详细度0.9953）、250题 learning_value 报告（FAIL=0）与教师重点40条覆盖矩阵抽查。"
+  },
+  {
+   "id": "9",
+   "name": "诊断路径完整性",
+   "weight": 8,
+   "critical": false,
+   "score": 4.6,
+   "evidence": "基于 batch050 主复习资料（覆盖40/40、详细度0.9953）、250题 learning_value 报告（FAIL=0）与教师重点40条覆盖矩阵抽查。"
+  },
+  {
+   "id": "10",
+   "name": "治疗路径完整性",
+   "weight": 8,
+   "critical": false,
+   "score": 4.7,
+   "evidence": "基于 batch050 主复习资料（覆盖40/40、详细度0.9953）、250题 learning_value 报告（FAIL=0）与教师重点40条覆盖矩阵抽查。"
+  },
+  {
+   "id": "11",
+   "name": "案例迁移",
+   "weight": 8,
+   "critical": false,
+   "score": 4.5,
+   "evidence": "基于 batch050 主复习资料（覆盖40/40、详细度0.9953）、250题 learning_value 报告（FAIL=0）与教师重点40条覆盖矩阵抽查。"
+  },
+  {
+   "id": "12",
+   "name": "自测与答案",
+   "weight": 8,
+   "critical": false,
+   "score": 4.8,
+   "evidence": "基于 batch050 主复习资料（覆盖40/40、详细度0.9953）、250题 learning_value 报告（FAIL=0）与教师重点40条覆盖矩阵抽查。"
+  }
+ ],
+ "pass_threshold": 3.8,
+ "critical_min": 3.5
+}

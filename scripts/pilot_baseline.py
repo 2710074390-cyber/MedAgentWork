@@ -59,6 +59,31 @@ BATCH_INPUTS = {
         "learning_value": "reports/validate/learning_value_batch043.json",
         "pilot": "中间产物/batch043/pilot/kc_registry.json",
     },
+    "batch049": {
+        "review": "复习资料/眼科学_2026秋教师重点版/眼科学_2026秋教师重点版_主复习资料.md",
+        "questions": "最终产物/batch049/ALL_questions_FIXED.json",
+        "keypoints": "输入素材/大四上/眼科学_教师重点_锚定清单_20261116.md",
+        "blueprint": "中间产物/batch049/出题蓝图_batch049.md",
+        "learning_value": "reports/validate/learning_value_batch049_final.json",
+        "pilot": "中间产物/batch049/pilot/kc_registry.json",
+    },
+    "batch050": {
+        "review": "复习资料/传染病学_2026秋教师重点版/传染病学_2026秋教师重点版_主复习资料.md",
+        "questions": "最终产物/batch050/ALL_questions_FIXED.json",
+        "keypoints": "输入素材/大四上/传染病学/传染病学_教师重点_锚定清单_20261126.md",
+        "blueprint": "中间产物/batch050/出题蓝图_batch050.md",
+        "learning_value": "reports/validate/learning_value_batch050.json",
+        "pilot": "中间产物/batch050/pilot/kc_registry.json",
+    },
+    "batch051": {
+        # TKC 浓缩版：题库沿用 batch050（同一 250 题），复习资料为本批新产物
+        "review": "最终产物/batch051/传染病学_教师重点浓缩版_主复习资料.md",
+        "questions": "最终产物/batch050/ALL_questions_FIXED.json",
+        "keypoints": "输入素材/大四上/传染病学/传染病学_教师重点_锚定清单_20261126.md",
+        "blueprint": "中间产物/batch051/出题蓝图_batch051.md",
+        "learning_value": "reports/validate/learning_value_batch050.json",
+        "pilot": "中间产物/batch050/pilot/kc_registry.json",
+    },
 }
 
 TEXT_INPUTS = {"review", "keypoints", "blueprint"}

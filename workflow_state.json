@@ -1,5 +1,5 @@
 {
-  "active_batch": "batch049",
+  "active_batch": "batch050",
   "halt": {
     "active": false
   },
@@ -6357,7 +6357,7 @@
       "GATE-A3": {
         "status": "PASS",
         "reason": "质检门禁通过 (gate_decision=PASS_WITH_FIXES, D20 OK, Bloom OK)",
-        "checked_at": "2026-11-16T19:36:53.740206"
+        "checked_at": "2026-11-24T20:28:56.286433"
       },
       "halt": {
         "active": false
@@ -6365,17 +6365,17 @@
       "GATE-A4": {
         "status": "PASS",
         "reason": "修复门禁通过 (追溯日志存在, HC-13 source_file_synced OK, JSON纯净, MD交付齐全)",
-        "checked_at": "2026-11-16T19:36:54.387773"
+        "checked_at": "2026-11-24T20:28:56.999586"
       },
       "GATE-LV": {
         "status": "PASS",
         "reason": "HC-24 通过：FAIL=0，逐项=100.0%，错误认知=100.0%，标注 exact=100.0%，引文实证=100.0%，ID 冲突=0，锚点已核=100.0%",
-        "checked_at": "2026-11-16T19:36:55.823029"
+        "checked_at": "2026-11-24T20:28:58.356191"
       },
       "GATE-FINAL": {
         "status": "PASS",
         "reason": "批次已签收 (APPROVED)，人工审核已覆盖终审",
-        "checked_at": "2026-11-16T19:36:58.401873"
+        "checked_at": "2026-11-24T20:29:05.309868"
       },
       "FINAL": {
         "status": "PASS",
@@ -6479,5 +6479,346 @@
       "delivery_sha256_after": "fcf9ea37c60576588db113dc0055c925b6c06fa2b1ff9384919e2227302d149a",
       "backup": ".tmp/batch049_fixed_before_signoff.json"
     }
+  },
+  "batch050": {
+    "batch_id": "batch050",
+    "subject": "传染病学",
+    "created": "2026-11-26T10:25:02.759642",
+    "status": "IN_PROGRESS",
+    "workflow": "Agent 2(MedGen)->Agent 3(MedQC)->Agent 4(MedFix)->Agent 5(MedReview)",
+    "product_types": [
+      "question_bank",
+      "review_material"
+    ],
+    "item_schema_version": "2.3",
+    "p9_mode": "teacher_keypoint",
+    "target_count": 250,
+    "type_distribution": {
+      "A1": 85,
+      "A2": 62,
+      "判断": 59,
+      "X": 15,
+      "案例": 29
+    },
+    "target_bloom": {
+      "记忆": 20,
+      "理解": 20,
+      "应用": 45,
+      "分析": 15
+    },
+    "difficulty_target": {
+      "L1": 10,
+      "L2": 30,
+      "L3": 40,
+      "L4": 20
+    },
+    "exam_profile": {
+      "单选": 50,
+      "判断": 20,
+      "多选": 5,
+      "案例不定项": 10,
+      "per_paper": 85,
+      "difficulty": "偏难",
+      "note": "期末卷：单选50题50分+判断20题20分+多选5题10分+病例分析不定项3案例10小题20分；题库按同比例放大到250题"
+    },
+    "syllabus_scope": {
+      "source": "传染病学期末复习重点.doc（教师重点，2026-11-26导入）+ 传染病学第10版（人卫，本地索引infectious-diseases，印刷页=TXT页-17，verified）",
+      "modules": [
+        {
+          "id": "M01",
+          "name": "传染病总论",
+          "chapters": [
+            "第一章 总论"
+          ],
+          "keypoints": "第1-6条"
+        },
+        {
+          "id": "M02",
+          "name": "病毒性肝炎",
+          "chapters": [
+            "第二章 病毒感染·病毒性肝炎"
+          ],
+          "keypoints": "第7-12条"
+        },
+        {
+          "id": "M03",
+          "name": "艾滋病",
+          "chapters": [
+            "第二章 病毒感染·艾滋病"
+          ],
+          "keypoints": "第13-17条"
+        },
+        {
+          "id": "M04",
+          "name": "乙脑与流脑",
+          "chapters": [
+            "第二章 病毒感染·乙脑 / 第三章 细菌感染·流脑"
+          ],
+          "keypoints": "第18-23条"
+        },
+        {
+          "id": "M05",
+          "name": "伤寒与菌痢",
+          "chapters": [
+            "第三章 细菌感染·伤寒与细菌性痢疾"
+          ],
+          "keypoints": "第24-29条"
+        },
+        {
+          "id": "M06",
+          "name": "霍乱与疟疾",
+          "chapters": [
+            "第三章 细菌感染·霍乱 / 第五章 原虫感染·疟疾"
+          ],
+          "keypoints": "第30-34条"
+        },
+        {
+          "id": "M07",
+          "name": "血吸虫病与狂犬病",
+          "chapters": [
+            "第六章 蠕虫感染·血吸虫病 / 第二章 病毒感染·狂犬病"
+          ],
+          "keypoints": "第35-37条"
+        },
+        {
+          "id": "M08",
+          "name": "其他传染病",
+          "chapters": [
+            "第二章 病毒感染·麻疹/水痘/手足口病"
+          ],
+          "keypoints": "第38-40条"
+        }
+      ]
+    },
+    "steps": {
+      "AGENT2": {
+        "status": "COMPLETED",
+        "output": "ALL_questions.json",
+        "gate_decision": "PASS",
+        "total_questions": 250,
+        "model": "seedream/doubao-main",
+        "prompt_version": "MedGen_current_prompt",
+        "completed_at": "2026-11-26T11:29:36.975428"
+      },
+      "AGENT3": {
+        "status": "COMPLETED",
+        "output": "A3_质检报告.json",
+        "gate_decision": "PASS_WITH_FIXES",
+        "overall_score": 8.9,
+        "model": "doubao-main",
+        "prompt_version": "MedQC_current_prompt",
+        "completed_at": "2026-11-26T11:29:36.975428"
+      },
+      "AGENT4": {
+        "status": "COMPLETED",
+        "output": "AGENT4_追溯日志.json",
+        "gate_decision": "PASS",
+        "noop": true,
+        "fixed_count": 0,
+        "model": "doubao-main",
+        "prompt_version": "MedFix_current_prompt",
+        "completed_at": "2026-11-26T11:32:01.958502"
+      },
+      "AGENT5": {
+        "status": "COMPLETED",
+        "output": "传染病学_2026秋教师重点版_主复习资料.md",
+        "gate_decision": "PASS",
+        "model": "doubao-main",
+        "prompt_version": "Agent5_MedReview_Prompt",
+        "hc_checks": "HC-9术语附录已生成 PASS",
+        "completed_at": "2026-11-26T11:44:30"
+      }
+    },
+    "gate_results": {
+      "GATE-A3": {
+        "status": "PASS",
+        "reason": "质检门禁通过 (gate_decision=PASS_WITH_FIXES, D20 OK, Bloom OK)",
+        "checked_at": "2026-11-26T12:01:33.116951"
+      },
+      "halt": {
+        "active": false
+      },
+      "GATE-A2": {
+        "status": "PASS",
+        "seq": 1
+      },
+      "GATE-A4": {
+        "status": "PASS",
+        "reason": "修复门禁通过 (追溯日志存在, HC-13 source_file_synced OK, JSON纯净, MD交付齐全)",
+        "checked_at": "2026-11-26T12:01:42.507508"
+      },
+      "GATE-LV": {
+        "status": "PASS",
+        "reason": "HC-24 通过：FAIL=0，逐项=100.0%，错误认知=100.0%，标注 exact=99.6%，引文实证=100.0%，ID 冲突=0，锚点已核=100.0%",
+        "checked_at": "2026-11-26T12:01:52.639888"
+      },
+      "GATE-A5": {
+        "status": "PASS",
+        "seq": 12
+      },
+      "GATE-FINAL": {
+        "status": "BLOCKED",
+        "reason": "终审门禁阻断：发布前置契约未满足",
+        "checked_at": "2026-11-26T12:06:46.569715"
+      }
+    },
+    "note": "26秋传染病学期末；教师重点40条锚定（输入素材/大四上/传染病学/传染病学_教师重点_锚定清单_20261126.md）；A1 85/A2 62/判断59/X 15/案例29（8组共用病例）；偏难 L1 10/L2 30/L3 40/L4 20；schema 2.3。",
+    "evidence_binding_mode": "strict",
+    "quota_plan": {
+      "target_kaoyan": 11,
+      "target_zhiyi": 50,
+      "original": 189,
+      "note": "考研传染病学语料仅11条（实有全用，约占4.4%，HC-22 reduced）；执医50条（历年真题10+CMExam40，met）；差额原创补齐；plan覆盖25/40条重点，其余15条由原创覆盖"
+    },
+    "medfix_noop_waiver": {
+      "noop": true,
+      "reason": "A3 must_fix=0，FIXED与A2字节一致"
+    },
+    "lineage": [
+      {
+        "stage": "agent2_DONE",
+        "prompt_version": "MedGen_current_prompt",
+        "prompt_sha256": "44f590b777bf1b5568fce3f4b9389a5e188aa967b013617cf9a8691fbbb4d404",
+        "model_id": "doubao-main",
+        "config_hash": "9970c4e3d4e16aecef78ff9fa10bfabc8eec958e3ad49ae8b4cf9a51e8231d04",
+        "input_file": "输入素材/大四上/传染病学/传染病学_教师重点_锚定清单_20261126.md",
+        "input_hash": "825a06b48ce39ae79df17675a13da398f5a9cd64549f632883b226fdac22e856",
+        "artifact_sha256": "98c5967672769fb34a8d1dace88b80c3f46bc960e8afb25591a8d4cf4480bf11",
+        "timestamp": "2026-11-26T12:01:41"
+      },
+      {
+        "stage": "agent3_DONE",
+        "prompt_version": "MedQC_current_prompt",
+        "prompt_sha256": "a51885fc33bfd978a941c03e8e47a58d0af71da71fed993ab4eb25c0c3da866d",
+        "model_id": "doubao-main",
+        "config_hash": "9970c4e3d4e16aecef78ff9fa10bfabc8eec958e3ad49ae8b4cf9a51e8231d04",
+        "input_file": "中间产物/batch050/ALL_questions.json",
+        "input_hash": "98c5967672769fb34a8d1dace88b80c3f46bc960e8afb25591a8d4cf4480bf11",
+        "artifact_sha256": "881f11c42705d8d8a982f6f02bab181f8fd4c0fa8ce74b724071fc7a7921fa5b",
+        "timestamp": "2026-11-26T12:01:41"
+      },
+      {
+        "stage": "agent4_DONE",
+        "prompt_version": "MedFix_current_prompt",
+        "prompt_sha256": "3cde577807b2d0ba1a172cfdce4ac62d54c46098f8d2a140e1e9e4ad2725b80c",
+        "model_id": "doubao-main",
+        "config_hash": "9970c4e3d4e16aecef78ff9fa10bfabc8eec958e3ad49ae8b4cf9a51e8231d04",
+        "input_file": "中间产物/batch050/ALL_questions.json",
+        "input_hash": "98c5967672769fb34a8d1dace88b80c3f46bc960e8afb25591a8d4cf4480bf11",
+        "artifact_sha256": "98c5967672769fb34a8d1dace88b80c3f46bc960e8afb25591a8d4cf4480bf11",
+        "timestamp": "2026-11-26T12:01:41"
+      }
+    ],
+    "final_review": {
+      "hc9": "OK 术语同义异名附录一已生成",
+      "hc10": "OK no placeholder 页码偏移verified=-17",
+      "hc11": "OK 大纲来源以教师重点条号标注",
+      "json_valid": true,
+      "review_md": "复习资料/传染病学_2026秋教师重点版/传染病学_2026秋教师重点版_主复习资料.md",
+      "coverage": "PASS 40/40",
+      "detail": "PASS overall=0.9953"
+    }
+  },
+  "batch051": {
+    "batch_id": "batch051",
+    "subject": "传染病学",
+    "created": "2026-11-26T13:53:40.517028",
+    "status": "APPROVED",
+    "workflow": "Agent 5(MedReview)",
+    "product_types": [
+      "review_material"
+    ],
+    "review_profile": "release_teacher_keypoint_condensed",
+    "review_standard": "TKC v1.0",
+    "p9_mode": "teacher_keypoint",
+    "target_count": 0,
+    "lineage": [
+      {
+        "stage": "agent5_DONE",
+        "prompt_version": "TKC_v1.0_教师重点浓缩版生成规则",
+        "prompt_sha256": "92ecfaf1fad490d3825c2de5863c3252005fbcfeeb94731ef6363992cd084d57",
+        "model_id": "doubao-main",
+        "config_hash": "9970c4e3d4e16aecef78ff9fa10bfabc8eec958e3ad49ae8b4cf9a51e8231d04",
+        "input_file": "输入素材/大四上/传染病学/传染病学_教师重点_锚定清单_20261126.md",
+        "input_hash": "825a06b48ce39ae79df17675a13da398f5a9cd64549f632883b226fdac22e856",
+        "artifact_file": "最终产物/batch051/传染病学_教师重点浓缩版_主复习资料.md",
+        "artifact_sha256": "1f7cc1a7bb7142768b06541818c1ab53d4ac75f0783fce422b4b2359fe3ca41d",
+        "timestamp": "2026-11-26T16:47:31"
+      }
+    ],
+    "note": "TKC 浓缩版替代 batch050 BPA 版本；batch050 旧产物保留不动。",
+    "steps": {},
+    "deliverables": {
+      "review": "最终产物/batch051/传染病学_教师重点浓缩版_主复习资料.md",
+      "review_chars": 74749,
+      "review_sha256": "1f7cc1a7bb7142768b06541818c1ab53d4ac75f0783fce422b4b2359fe3ca41d",
+      "copies": [
+        "最终产物/batch051/传染病学_教师重点浓缩版_主复习资料.md",
+        "复习资料/传染病学教师重点版/传染病学教师重点版_主复习资料.md",
+        "Obsidian产物/教师重点浓缩版/传染病学_教师重点浓缩版_主复习资料.md"
+      ],
+      "question_bank": "大四上/题库/传染病学·教师重点版题库_250题.md",
+      "matrix": "中间产物/batch051/传染病学_教师重点覆盖矩阵.md",
+      "scorecard": "reports/validate/review_scorecard_batch051.md"
+    },
+    "gates": {
+      "a5": "PASS seq=13（KP 40/40、详细度 1.00、32 卡）",
+      "r0": "PASS seq=14",
+      "r1": "PASS seq=16",
+      "r2": "PASS seq=17（tests 602 全绿、评分卡 4.66 ADVISORY_PASS、概念图 C1–C8 全过）",
+      "r3": "PASS seq=18（enforce 模式）",
+      "final": "PASS seq=19（HC-9/10/11 OK、血缘五元组 PASS、R0–R3 报告齐全）",
+      "r4": "PASS seq=20（发布后检查）"
+    },
+    "updated_at": "2026-11-26T14:40:34",
+    "gate_results": {
+      "GATE-FINAL": {
+        "status": "PASS",
+        "reason": "终审门禁通过 (HC-9/10/11 OK, JSON有效)",
+        "checked_at": "2026-11-26T16:53:00.834982"
+      },
+      "halt": {
+        "active": false
+      }
+    },
+    "content": {
+      "modules": 8,
+      "cards": 32,
+      "keypoints": 40,
+      "deep_dives": 39,
+      "textbook_sidebars": 8,
+      "case_walkthroughs": 8,
+      "appendices": 6,
+      "note": "附录F（术语同义异名对照表，HC-9）为本轮新增；正文原 71,318 字符，现 74,749 字符。"
+    },
+    "fixes_this_round": [
+      "安装 pytest（6 个测试文件导入失败的真实根因），run_tests.py 602 通过 / 0 失败",
+      "重建 reports/compliance/license_matrix_20261102.json 快照，修复 test_public_gate 现扫/快照不一致",
+      "concept_graph 4 张无题卡标记 content_only（C7 转 PASS）",
+      "quality_gate 复习详细度对 TKC 产物按浓缩档判定，不再用九槽位算出 0%"
+    ],
+    "open_blockers": {
+      "C3": "2/400 题无主概念（batch040-M03-A2-005 桑葚状下鼻甲、batch040-M05-A1-007 嗓音功能检查）——对应 KC 卡在图中不存在，需补卡或撤题",
+      "C4": "A2+ 多标签率 29.8% < 60%——题库按一题一锚点生成、无 HC-27 concepts[]；检查器自述需改出题契约才可能达标"
+    },
+    "lineage_source_note": {
+      "source_batch": "batch050",
+      "review_upstream": {
+        "question_bank": "最终产物/batch050/ALL_questions_FIXED.json",
+        "question_bank_sha256": "98c5967672769fb34a8d1dace88b80c3f46bc960e8afb25591a8d4cf4480bf11",
+        "keypoints": "输入素材/大四上/传染病学/传染病学_教师重点_锚定清单_20261126.md",
+        "keypoints_sha256": "825a06b48ce39ae79df17675a13da398f5a9cd64549f632883b226fdac22e856",
+        "teacher_keypoint_items": 40
+      }
+    },
+    "final_review": {
+      "hc9_terminology_appendix": "OK｜附录F 术语同义异名对照表 27 组（证据 reports/validate/hc_final_batch051.json）",
+      "hc10_page_authenticity": "OK｜无页码占位符（0 处）；教材页码引用 77 处 / 38 个唯一页；全部落在 P2–P320 内",
+      "hc11_outline_page_marking": "OK｜32/32 张卡均标注教材页码（（第X条｜教材P..））",
+      "json_valid": true,
+      "checked_by": "中间产物/batch051/_hc_final.py",
+      "checked_at": "2026-11-26T16:52:40"
+    },
+    "approved_at": "2026-11-26T16:53:20"
   }
 }

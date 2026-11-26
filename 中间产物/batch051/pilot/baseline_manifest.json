@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-26T16:51:15",
+  "batch": "batch051",
+  "scope": "耳鼻咽喉头颈外科学教师重点版（batch040）",
+  "inputs": {
+    "review": {
+      "path": "最终产物/batch051/传染病学_教师重点浓缩版_主复习资料.md",
+      "exists": true,
+      "sha256": "1f7cc1a7bb7142768b06541818c1ab53d4ac75f0783fce422b4b2359fe3ca41d",
+      "bytes": 186058,
+      "lines": 1965,
+      "stats": {
+        "chars": 74749,
+        "lines": 1966,
+        "modules": 8,
+        "cards": 0,
+        "card_id_occurrences": 0,
+        "keypoints": 40,
+        "selftests": 0,
+        "appendix_answer_rows": 0,
+        "callouts": 42,
+        "expand_blocks": 16,
+        "images": 0,
+        "table_rows": 377,
+        "ascii_blocks": 26,
+        "k_id_occurrences": 0
+      }
+    },
+    "questions": {
+      "path": "最终产物/batch050/ALL_questions_FIXED.json",
+      "exists": true,
+      "sha256": "98c5967672769fb34a8d1dace88b80c3f46bc960e8afb25591a8d4cf4480bf11",
+      "bytes": 1550007,
+      "lines": null,
+      "stats": {
+        "total": 250,
+        "keypoint_ref_present": 250,
+        "modules": {
+          "M01": 30,
+          "M02": 45,
+          "M03": 32,
+          "M04": 40,
+          "M05": 38,
+          "M06": 33,
+          "M07": 18,
+          "M08": 14
+        },
+        "types": {
+          "A1": 76,
+          "A2": 58,
+          "X": 20,
+          "判断": 76,
+          "案例": 20
+        },
+        "supplemental_refs": 0,
+        "supplemental_questions": 0,
+        "with_kc_slug": 0
+      }
+    },
+    "keypoints": {
+      "path": "输入素材/大四上/传染病学/传染病学_教师重点_锚定清单_20261126.md",
+      "exists": true,
+      "sha256": "825a06b48ce39ae79df17675a13da398f5a9cd64549f632883b226fdac22e856",
+      "bytes": 8648,
+      "lines": 51,
+      "stats": {
+        "items": 0,
+        "first_id": null,
+        "last_id": null,
+        "continuous": true,
+        "sources": {}
+      }
+    },
+    "blueprint": {
+      "path": "中间产物/batch051/出题蓝图_batch051.md",
+      "exists": true,
+      "sha256": "7c6f65aea4de7aaba2e24e7407c85c8b3262d48f14229944c54ff093322bb195",
+      "bytes": 5559,
+      "lines": 75,
+      "stats": {
+        "modules": {
+          "M01": 30,
+          "M02": 45,
+          "M03": 32,
+          "M04": 40,
+          "M05": 38,
+          "M06": 33,
+          "M07": 18,
+          "M08": 14
+        },
+        "total": 250
+      }
+    },
+    "learning_value": {
+      "path": "reports/validate/learning_value_batch050.json",
+      "exists": true,
+      "sha256": "344689d303f0468a6d9f4d3f67b81111286633c7f3fed83af6d678169be7924a",
+      "bytes": 215073,
+      "lines": null,
+      "stats": {
+        "total": 6,
+        "review_status": {},
+        "source_quote_status": {},
+        "anchor_status": {},
+        "with_kc_slug": 0
+      }
+    },
+    "pilot": {
+      "path": "中间产物/batch050/pilot/kc_registry.json",
+      "exists": true,
+      "sha256": "9c8f292e49c29befe2cd570eb22125711594cc8ff05740f8fd39e2dc90852397",
+      "bytes": 25278,
+      "lines": null,
+      "stats": {
+        "total": 7,
+        "review_status": {},
+        "source_quote_status": {},
+        "anchor_status": {}
+      }
+    }
+  },
+  "summary": {
+    "review_cards": 0,
+    "review_keypoints": 40,
+    "review_selftests": 0,
+    "review_appendix_rows": 0,
+    "questions": 250,
+    "questions_with_keypoint_ref": 250,
+    "supplemental_questions": 0,
+    "keypoint_items": 0,
+    "blueprint_total": 250,
+    "learning_value_total": 6,
+    "pilot_total": 7
+  }
+}

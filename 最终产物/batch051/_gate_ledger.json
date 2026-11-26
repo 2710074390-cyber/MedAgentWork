@@ -1,0 +1,427 @@
+{
+  "schema_version": "1.0",
+  "batch": "batch051",
+  "created_at": "2026-11-26T14:00:24",
+  "head": "sha256:c3422e8c0645984b11f832357953d327eab68ba4036b0f82db29e0995ff0f67a",
+  "stamps": [
+    {
+      "seq": 1,
+      "stage": "a5",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T14:00:24",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "复习资料/传染病学_2026秋教师重点版/传染病学_2026秋教师重点版_主复习资料.md",
+          "sha256": "2535e19049d1ffead59062e1db8c3f1bd1f7c5729e61f0e202a7d0c5176d274c",
+          "bytes": 116490
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "GATE-A5-DETAIL"
+      ],
+      "note": null,
+      "chain_prev": null,
+      "hash": "sha256:4624f2ce93579e2bfdb8faa07dc2995f94b733a05c9ee556750fb860a1d5d963"
+    },
+    {
+      "seq": 2,
+      "stage": "a5",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T14:05:09",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch051/传染病学_教师重点浓缩版_主复习资料.md",
+          "sha256": "f2ade8a17c8bbfa86c43e45ea2f27ea539a9b702fbffe512c28830963296e266",
+          "bytes": 133501
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "GATE-A5-DETAIL"
+      ],
+      "note": null,
+      "chain_prev": "sha256:4624f2ce93579e2bfdb8faa07dc2995f94b733a05c9ee556750fb860a1d5d963",
+      "hash": "sha256:1147f1051b05809772b23fb254cea232e12d86ad7bec934815115df8270f0472"
+    },
+    {
+      "seq": 3,
+      "stage": "a5",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T14:05:16",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch051/传染病学_教师重点浓缩版_主复习资料.md",
+          "sha256": "f2ade8a17c8bbfa86c43e45ea2f27ea539a9b702fbffe512c28830963296e266",
+          "bytes": 133501
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "GATE-A5-KP",
+        "GATE-A5-DETAIL"
+      ],
+      "note": null,
+      "chain_prev": "sha256:1147f1051b05809772b23fb254cea232e12d86ad7bec934815115df8270f0472",
+      "hash": "sha256:730977d1b7c43204becde4e68b963ca1b510c40de2de452183ca87f10d2cdcdf"
+    },
+    {
+      "seq": 4,
+      "stage": "r0",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T14:05:58",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [],
+      "gates": [
+        "QUALITY-R0"
+      ],
+      "note": null,
+      "chain_prev": "sha256:730977d1b7c43204becde4e68b963ca1b510c40de2de452183ca87f10d2cdcdf",
+      "hash": "sha256:98497550b9dd2ea9199cf1f57dfe1181e8ce33f52e750def2c5b936453187565"
+    },
+    {
+      "seq": 5,
+      "stage": "a5",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T14:16:51",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch051/传染病学_教师重点浓缩版_主复习资料.md",
+          "sha256": "bdb807e81c9823b166667999afbbe4ed87557b2af5f64a160580d53b6823b791",
+          "bytes": 182014
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "GATE-A5-KP",
+        "GATE-A5-DETAIL"
+      ],
+      "note": null,
+      "chain_prev": "sha256:98497550b9dd2ea9199cf1f57dfe1181e8ce33f52e750def2c5b936453187565",
+      "hash": "sha256:e4eae4868699b7fd7a7d3555e2cf79b6ed3ad1beb0488ea7de20d087b19339ab"
+    },
+    {
+      "seq": 6,
+      "stage": "r1",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T14:20:06",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [],
+      "gates": [
+        "QUALITY-R1"
+      ],
+      "note": null,
+      "chain_prev": "sha256:e4eae4868699b7fd7a7d3555e2cf79b6ed3ad1beb0488ea7de20d087b19339ab",
+      "hash": "sha256:0940016cc7e42b352e81dd2f385c6a775a710436f2e0e70bd1572c318185d5ed"
+    },
+    {
+      "seq": 7,
+      "stage": "r2",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T16:46:30",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a5",
+        "QUALITY-R2"
+      ],
+      "note": null,
+      "chain_prev": "sha256:0940016cc7e42b352e81dd2f385c6a775a710436f2e0e70bd1572c318185d5ed",
+      "hash": "sha256:427f56651ed7fc4007344531134645ab447008143d5f712b346173f4d446e5b6"
+    },
+    {
+      "seq": 8,
+      "stage": "r3",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T16:46:38",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a5",
+        "QUALITY-R3"
+      ],
+      "note": null,
+      "chain_prev": "sha256:427f56651ed7fc4007344531134645ab447008143d5f712b346173f4d446e5b6",
+      "hash": "sha256:a42cb919ad18d14656b4fb1ea586191d5b3500d1452411a780dfa3771eae3dbc"
+    },
+    {
+      "seq": 9,
+      "stage": "r0",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T16:48:34",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [
+        {
+          "path": "reports/gate/quality_gate_batch051_r0_20261126T164833.json",
+          "sha256": "080303f67aacd53df068d6f2f312a65ae0d6ff9f5133666c05c44d400d00c452"
+        }
+      ],
+      "gates": [
+        "QUALITY-R0"
+      ],
+      "note": null,
+      "chain_prev": "sha256:a42cb919ad18d14656b4fb1ea586191d5b3500d1452411a780dfa3771eae3dbc",
+      "hash": "sha256:471648e822067b80aac4d56243011a23f3320872245826909a86e0dc8da2df0e"
+    },
+    {
+      "seq": 10,
+      "stage": "r1",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T16:48:34",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [
+        {
+          "path": "reports/gate/quality_gate_batch051_r1_20261126T164834.json",
+          "sha256": "98e4a11a197a5252d61df872c72f45644a8b05a83f1ef5f9157ac900d5a821d8"
+        }
+      ],
+      "gates": [
+        "QUALITY-R1"
+      ],
+      "note": null,
+      "chain_prev": "sha256:471648e822067b80aac4d56243011a23f3320872245826909a86e0dc8da2df0e",
+      "hash": "sha256:568623930627f0c8b632e5b48d4b1d4e920e58e8eda795c55d5aa606534b4b16"
+    },
+    {
+      "seq": 11,
+      "stage": "r2",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T16:48:56",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [
+        {
+          "path": "reports/gate/quality_gate_batch051_r2_20261126T164835.json",
+          "sha256": "88cd62c7665da9cec35fd21b00245abd5d8a31e83535eb78378cbec6204b299d"
+        }
+      ],
+      "gates": [
+        "CHAIN-a5",
+        "QUALITY-R2"
+      ],
+      "note": null,
+      "chain_prev": "sha256:568623930627f0c8b632e5b48d4b1d4e920e58e8eda795c55d5aa606534b4b16",
+      "hash": "sha256:e9cc771dcab8e783dfccdf43a6abe4d8b6a3117e19cf66dda527c20c0d82d81f"
+    },
+    {
+      "seq": 12,
+      "stage": "r3",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T16:48:59",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [
+        {
+          "path": "reports/gate/quality_gate_batch051_r3_20261126T164856.json",
+          "sha256": "25e01977eca50dd026029557ec602787ba27029a71cf15f8ac32a02d4930b1d9"
+        }
+      ],
+      "gates": [
+        "CHAIN-a5",
+        "QUALITY-R3"
+      ],
+      "note": null,
+      "chain_prev": "sha256:e9cc771dcab8e783dfccdf43a6abe4d8b6a3117e19cf66dda527c20c0d82d81f",
+      "hash": "sha256:1b4b8084447f844a876f3fc046dc085b6a359b98b497492a6775ae133a986f71"
+    },
+    {
+      "seq": 13,
+      "stage": "a5",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T16:50:36",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch051/传染病学_教师重点浓缩版_主复习资料.md",
+          "sha256": "1f7cc1a7bb7142768b06541818c1ab53d4ac75f0783fce422b4b2359fe3ca41d",
+          "bytes": 186058
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "GATE-A5-KP",
+        "GATE-A5-DETAIL"
+      ],
+      "note": null,
+      "chain_prev": "sha256:1b4b8084447f844a876f3fc046dc085b6a359b98b497492a6775ae133a986f71",
+      "hash": "sha256:1d0eb927c0b827464f4c12d02121ca8a5ac1af2cd58e0dde5f147cae167ed00e"
+    },
+    {
+      "seq": 14,
+      "stage": "r0",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T16:50:41",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [
+        {
+          "path": "reports/gate/quality_gate_batch051_r0_20261126T165041.json",
+          "sha256": "f8a96cbc40f0efe1c13cdfe22eab32d60da42b24be3448f500e63a732e9101ce"
+        }
+      ],
+      "gates": [
+        "QUALITY-R0"
+      ],
+      "note": null,
+      "chain_prev": "sha256:1d0eb927c0b827464f4c12d02121ca8a5ac1af2cd58e0dde5f147cae167ed00e",
+      "hash": "sha256:d59b476050887f52a3be62e8dcaef7b148da6152c6c9bd64fca6bb3e120cc929"
+    },
+    {
+      "seq": 15,
+      "stage": "r3",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T16:51:06",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [
+        {
+          "path": "reports/gate/quality_gate_batch051_r3_20261126T165104.json",
+          "sha256": "63822a75c319613ba923ca203211dcf40a09e9a86156d2b97f4617a1f5daa239"
+        }
+      ],
+      "gates": [
+        "CHAIN-a5",
+        "QUALITY-R3"
+      ],
+      "note": null,
+      "chain_prev": "sha256:d59b476050887f52a3be62e8dcaef7b148da6152c6c9bd64fca6bb3e120cc929",
+      "hash": "sha256:990342899ec9b635359defd741ab400ed5a690dc0930bd61cff6e3e2a416c4d6"
+    },
+    {
+      "seq": 16,
+      "stage": "r1",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T16:51:20",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [
+        {
+          "path": "reports/gate/quality_gate_batch051_r1_20261126T165120.json",
+          "sha256": "8d0cc0f9c41b5a07f55ede76470662f4d396cf38656adbca6fd1772773f40224"
+        }
+      ],
+      "gates": [
+        "QUALITY-R1"
+      ],
+      "note": null,
+      "chain_prev": "sha256:990342899ec9b635359defd741ab400ed5a690dc0930bd61cff6e3e2a416c4d6",
+      "hash": "sha256:22068e6506710ead224054786c185728da1f63ef9bd6661dde34e9eebbfbc5e8"
+    },
+    {
+      "seq": 17,
+      "stage": "r2",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T16:52:10",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [
+        {
+          "path": "reports/gate/quality_gate_batch051_r2_20261126T165148.json",
+          "sha256": "501803dd1301df1b06d2e8948dd2d7d1982cd566c3f8c142030193f12ad06a58"
+        }
+      ],
+      "gates": [
+        "CHAIN-a5",
+        "QUALITY-R2"
+      ],
+      "note": null,
+      "chain_prev": "sha256:22068e6506710ead224054786c185728da1f63ef9bd6661dde34e9eebbfbc5e8",
+      "hash": "sha256:c5bfd636ca843a8f6d878143a9da0e336be6f3d722b98bcb9f2d3fef3e1ba37c"
+    },
+    {
+      "seq": 18,
+      "stage": "r3",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T16:52:17",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [
+        {
+          "path": "reports/gate/quality_gate_batch051_r3_20261126T165215.json",
+          "sha256": "23e8f2e3e2ee033d53c17609c0a9539004e05b4199d18a2063470933590ccd7b"
+        }
+      ],
+      "gates": [
+        "CHAIN-a5",
+        "QUALITY-R3"
+      ],
+      "note": null,
+      "chain_prev": "sha256:c5bfd636ca843a8f6d878143a9da0e336be6f3d722b98bcb9f2d3fef3e1ba37c",
+      "hash": "sha256:f247f014f843e61130fd31dd0dfaf167423d2c4042f8bd200b9bbed5fa7fc241"
+    },
+    {
+      "seq": 19,
+      "stage": "final",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T16:53:00",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch051/ALL_questions_FIXED.json",
+          "sha256": "98c5967672769fb34a8d1dace88b80c3f46bc960e8afb25591a8d4cf4480bf11",
+          "bytes": 1550007
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a5",
+        "GATE-FINAL"
+      ],
+      "note": null,
+      "chain_prev": "sha256:f247f014f843e61130fd31dd0dfaf167423d2c4042f8bd200b9bbed5fa7fc241",
+      "hash": "sha256:52e79ca84a76791904069fce1e3ee98571155f35afd4dc354ef9bc350890ff9f"
+    },
+    {
+      "seq": 20,
+      "stage": "r4",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T16:53:05",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [
+        {
+          "path": "reports/gate/quality_gate_batch051_r4_20261126T165305.json",
+          "sha256": "cb70aa46cc97922ad8a2fd76845f9c7ee19f131f1689f68f8e85c4f13db6be5c"
+        }
+      ],
+      "gates": [
+        "CHAIN-a5",
+        "CHAIN-final",
+        "QUALITY-R4"
+      ],
+      "note": null,
+      "chain_prev": "sha256:52e79ca84a76791904069fce1e3ee98571155f35afd4dc354ef9bc350890ff9f",
+      "hash": "sha256:c3422e8c0645984b11f832357953d327eab68ba4036b0f82db29e0995ff0f67a"
+    }
+  ]
+}

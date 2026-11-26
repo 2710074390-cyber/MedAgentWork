@@ -1,0 +1,36 @@
+{
+  "batch": "batch051",
+  "ctx": "中间产物/batch051/_ctx.md",
+  "done": [
+    "最终产物/batch051/传染病学_教师重点浓缩版_主复习资料.md 存在且可解析",
+    "gate 返回 exit 0"
+  ],
+  "driver_version": "batch_driver/2026-11-04",
+  "gate": "python scripts/batch_driver.py check --batch batch051 --stage a5",
+  "inputs": [
+    {
+      "exists": true,
+      "path": "中间产物/batch051/_ctx.md",
+      "read": "by-id",
+      "selector": "scripts/qbank.py subselect",
+      "sha256": "28c3303711f1a0fd337e291ebbb64c049fceb26eb3e275dbccbfad928d8a9313"
+    }
+  ],
+  "inputs_fingerprint": "ba110a04e077b75051f33a0add25e16129ef19d2c97225816f8928b4999581c4",
+  "outputs": [
+    {
+      "path": "最终产物/batch051/传染病学_教师重点浓缩版_主复习资料.md",
+      "schema": "md"
+    }
+  ],
+  "owner": "MedReview",
+  "parallel_safe": true,
+  "preflight": null,
+  "prompt_ref": "Prompt版本/Agent5_MedReview_Prompt.md",
+  "rebuild_if": "inputs_fingerprint 与当前文件不符 → 丢弃本包，重跑 driver check",
+  "report_format": "三行：结论 / 落点路径 / 阻断原因",
+  "role_skill": ".dsh/skills/medreview/SKILL.md",
+  "schema_version": "1.0",
+  "stage": "a5",
+  "write_scope": "review_material"
+}

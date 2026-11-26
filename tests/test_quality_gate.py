@@ -350,7 +350,10 @@ def test_aggregate_modes():
     assert qg.aggregate(warn, "enforce")[0] == "WARN"
     assert qg.aggregate(fail, "enforce")[0] == "BLOCKED"
     assert qg.aggregate(fail, "advisory")[0] == "WARN"
-    assert qg.aggregate([qg.check_item("s", "SKIP", "skip", required=False)], "advisory")[0] == "WARN"
+    # 2026-11-26：区分必需/非必需 SKIP。
+    # 必需项 SKIP 仍是覆盖缺口（记 WARN）；非必需项 SKIP = 本批不产出该产物，不降级整批。
+    assert qg.aggregate([qg.check_item("s", "SKIP", "skip", required=True)], "advisory")[0] == "WARN"
+    assert qg.aggregate([qg.check_item("s", "SKIP", "skip", required=False)], "advisory")[0] == "PASS"
 
 
 def test_r0_gate_pass():

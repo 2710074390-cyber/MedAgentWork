@@ -238,11 +238,15 @@ def compute_metrics(review_path: Path, kc_path: Path, learning_value_path: Path)
         "source_anchor_rate": _metric(
             round(cards_with_kp / max(1, cards_total), 4), f"{cards_with_kp}/{cards_total}",
             _status(cards_with_kp / max(1, cards_total), 0.95, 0.85), "≥95%", "review MD"),
-        "recall_answer_coverage": _metric(
-            round(recall_matched / max(1, recall_total), 4),
-            f"{recall_matched}/{recall_total} 匹配（缺口 {len(gaps)}，多余 {len(extras)}）",
-            _status(recall_matched / max(1, recall_total), 1.0, 0.95), "≥95%",
-            "review MD + appendix5", "按模块 + 卡片 ID 对账；缺口不编造"),
+        "recall_answer_coverage": (
+            _metric(round(recall_matched / max(1, recall_total), 4),
+                    f"{recall_matched}/{recall_total} 匹配（缺口 {len(gaps)}，多余 {len(extras)}）",
+                    _status(recall_matched / max(1, recall_total), 1.0, 0.95), "≥95%",
+                    "review MD + appendix5", "按模块 + 卡片 ID 对账；缺口不编造")
+            if recall_total else
+            _metric(None, "0 题自测（该模板未设计自测）", "unknown", "≥95%",
+                    "review MD", "浓缩版模板不含自测题，对账不适用")
+        ),
         "callout_density": _metric(round(callouts / max(1, modules), 2), f"{callouts / max(1, modules):.2f}/模块",
                                     _status(callouts / max(1, modules), 4.0, 2.0), "≥4/模块", "review MD"),
         "expand_density": _metric(round(expand_blocks / max(1, modules), 2), f"{expand_blocks / max(1, modules):.2f}/模块",
@@ -251,9 +255,14 @@ def compute_metrics(review_path: Path, kc_path: Path, learning_value_path: Path)
                                   "info", "—", "review MD"),
         "ascii_blocks": _metric(ascii_blocks, f"{ascii_blocks} 个", "info", "—", "review MD"),
         "image_count": _metric(images, f"{images} 张", "warn" if images == 0 else "ok", "—", "review MD"),
-        "blueprint_max_rel_dev": _metric(
-            round(max_dev, 4), f"{max_dev:.1%}", _status(max_dev, 0.20, 0.50, higher_is_better=False),
-            "≤20%", "review MD + kc_question_map", "卡片/字数/重点/题量四口径最大相对偏差"),
+        "blueprint_max_rel_dev": (
+            _metric(round(max_dev, 4), f"{max_dev:.1%}",
+                    _status(max_dev, 0.20, 0.50, higher_is_better=False),
+                    "≤20%", "review MD + kc_question_map", "卡片/字数/重点/题量四口径最大相对偏差")
+            if weights else
+            _metric(None, "无模块权重表", "unknown", "≤20%", "review MD",
+                    "卷面未写模块权重表，四口径偏差不适用")
+        ),
         "content_only_ratio": _metric(
             round(content_only / max(1, kc_total), 4), f"{content_only}/{kc_total}",
             _status(content_only / max(1, kc_total), 0.15, 0.25, higher_is_better=False),

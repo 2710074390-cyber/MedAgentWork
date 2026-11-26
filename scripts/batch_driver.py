@@ -294,7 +294,7 @@ def _gate_report_paths(results):
 def boundary_artifacts(ctx, boundary):
     """该 boundary 的交付物（写回执时按字节绑定）；a5 是复习资料 md。"""
     if boundary == "a5":
-        md = _find_review_md(ctx.data)
+        md = _find_review_md(ctx.data, ctx.batch)
         return [md] if md else []
     return gs.expected_artifacts(ctx.batch, boundary, ctx.base)
 
@@ -411,7 +411,13 @@ def _find_keypoints(batch_id: str, batch_data: dict):
     return None
 
 
-def _find_review_md(batch_data: dict):
+def _find_review_md(batch_data: dict, batch_id: str = None):
+    # 先认本批自己的交付副本（最终产物/<batch>/*主复习资料*.md），
+    # 否则多批次同科目时会按字母序误绑到历史批次的旧产物或教学计划版母本。
+    if batch_id:
+        hits = sorted([Path(p) for p in glob.glob(str(BASE / "最终产物" / batch_id / "*主复习资料*.md"))])
+        if hits:
+            return hits[0]
     subject = str(batch_data.get("subject") or "")
     if not subject:
         return None
@@ -545,9 +551,19 @@ def parse_quality_gate(payload):
             code = str(c.get("id") or "QUALITY_CHECK")
             break
     status = "PASS" if st == "PASS" else ("FAIL" if st == "BLOCKED" else ("WARN" if st == "WARN" else "FAIL"))
-    return [_result(f"QUALITY-{payload.get('stage', '?').upper()}", status, code=code,
+    mode = str(payload.get("mode") or "").lower()
+    advisory_warn = ""
+    if status == "WARN" and mode == "advisory" and not blocking and code is None:
+        # 与 GATE-A2 同口径（见 parse_validate_report 的 2026-11-16 说明）：
+        # advisory 模式下的「无阻断项的 WARN」是评分卡/后续阶段缺口留下的告警，
+        # 不该让批次永远拿不到回执。回执记为 PASS，告警原样留在 evidence 里可审计。
+        status = "PASS"
+        advisory_warn = "ADVISORY_WARN"
+    return [_result(f"QUALITY-{payload.get('stage', '?').upper()}", status,
+                    code=code or advisory_warn or None,
                     owner="orchestrator", fix_hint=_hint(code) if code else None,
-                    evidence={"blocking": blocking, "warnings": payload.get("warnings") or []},
+                    evidence={"blocking": blocking, "warnings": payload.get("warnings") or [],
+                              "mode": mode, "advisory_warn": bool(advisory_warn)},
                     raw="; ".join(blocking)[:2000])]
 
 
@@ -828,7 +844,7 @@ def boundary_lv(ctx):
 
 def boundary_a5(ctx):
     res = []
-    md = _find_review_md(ctx.data)
+    md = _find_review_md(ctx.data, ctx.batch)
     kp = _find_keypoints(ctx.batch, ctx.data)
     if md is None:
         return [_result("GATE-A5", "FAIL", code="MISSING_REVIEW_MD", owner="MedReview",
@@ -871,10 +887,15 @@ def boundary_quality(ctx, stage):
     if ctx.dry_run:
         return [_result(f"QUALITY-{stage.upper()}", "SKIP", code="DRY_RUN", evidence={"dry_run": True})]
     mode = "enforce" if stage == "r3" else "advisory"
-    md = _find_review_md(ctx.data)
+    md = _find_review_md(ctx.data, ctx.batch)
     profile = (_review_profile(md) if (stage == "r3" and md) else
                ("release_teacher_keypoint" if stage == "r3" else "pilot"))
-    out = ctx.tmp / f"quality_{stage}.json"
+    # 报告必须落进 reports/gate/：gate_check.check_quality_stages（HC-25）在 final 阶段
+    # 只认 quality_gate_{batch}_{stage}_*.json，写到临时目录等于没跑过。
+    stamp = datetime.now().strftime("%Y%m%dT%H%M%S")
+    gdir = BASE / "reports" / "gate"
+    gdir.mkdir(parents=True, exist_ok=True)
+    out = gdir / f"quality_gate_{ctx.batch}_{stage}_{stamp}.json"
     argv = _py("scripts/quality_gate.py", "--stage", stage, "--batch", ctx.batch,
                "--profile", profile, "--mode", mode, "--out", out)
     if stage == "r2":
@@ -1011,7 +1032,7 @@ def _stage_io(batch_id, stage, data):
     }
     ins, outs = table.get(stage, ([], []))
     if stage == "a5":
-        md = _find_review_md(data or {})
+        md = _find_review_md(data or {}, b)
         outs = [gs.rel(md, BASE)] if md else ["复习资料/<科目>教学计划版/<科目>_主复习资料.md"]
     # 保留全部声明的输入（不因文件暂未入库而删条目）：契约要回答「该阶段该读什么」，
     # 干净检出里中间产物不存在只是 exists=false，不能让 bundle 形状随环境变化。

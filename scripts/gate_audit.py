@@ -288,13 +288,33 @@ def batch_status(batch_id: str, base: Path = BASE) -> str:
         return ""
 
 
+def _planned_stages(batch_id: str, base: Path) -> set[str]:
+    """本批计划内的阶段（单一事实来源 batch_driver.plan_boundaries）。取不到就返回全集。"""
+    try:
+        import json as _json
+        import sys as _sys
+        _sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import batch_driver as _bd
+        state = _json.loads((base / "workflow_state.json").read_text(encoding="utf-8"))
+        res = _bd.plan_boundaries(batch_id, state.get(batch_id) or {})
+        plan = res[0] if isinstance(res, tuple) else res
+        return set(plan)
+    except Exception:
+        return set(COVERAGE_STAGES)
+
+
 def check_stage_coverage(entry: dict, batch_id: str, ledger: dict, base: Path,
                          approved: bool) -> None:
     """产物在、回执不在 = 跳过门禁（P0 的核心判据之一）。
 
     签收（APPROVED）批次必须整链齐全；未签收批次可能正在流程中，只告警不阻断。
     """
+    planned = _planned_stages(batch_id, base)
     for stage in COVERAGE_STAGES:
+        if stage not in planned:
+            # 只审「本批计划内的阶段」。纯复习资料批次不一定跑 a2–a4，
+            # 即使目录里有复用来的题库副本，也不能据此要求它有一条 a4 回执。
+            continue
         arts = gate_stamp.expected_artifacts(batch_id, stage, base)
         if not arts or gate_stamp.find_stamp(ledger, stage) is not None:
             continue
@@ -347,9 +367,18 @@ def evaluate_batch(batch_id: str, base: Path = BASE, strict: bool = False,
         _add_issue(entry, cid, "FAIL", str(issue.get("detail") or ""))
 
     backfill_seqs = []
+    # 同一阶段可能因产物返修而多次签收（append-only）。只有该阶段最新一条回执
+    # 需要与现行产物字节对齐；更早的回执反映的是已被取代的版本，不算「产物被偷改」。
+    last_seq_by_stage = {}
+    for st in stamps:
+        stage = str(st.get("stage") or "")
+        last_seq_by_stage[stage] = max(last_seq_by_stage.get(stage, 0), int(st.get("seq") or 0))
     for st in stamps:
         if st.get("provenance") == "backfill":
             backfill_seqs.append(st.get("seq"))
+        superseded = int(st.get("seq") or 0) < last_seq_by_stage.get(str(st.get("stage") or ""), 0)
+        if superseded:
+            continue
         for art in st.get("artifacts") or ():
             p = _artifact_path(art, base)
             label = str(art.get("path") or p)
