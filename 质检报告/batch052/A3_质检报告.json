@@ -1,0 +1,171 @@
+{
+  "report_metadata": {
+    "batch_id": "batch052",
+    "stage": "A3",
+    "source_file": "中间产物/batch052/ALL_questions.json",
+    "source_sha256": "e3e44d33696027bf4e19ed72d29ec1e701f0f5d494d38e41c942bdc685c5b8ba",
+    "generated_at": "2026-11-26T20:01:13",
+    "gate_decision": "PASS",
+    "reviewer": "MedQC"
+  },
+  "batch": "batch052",
+  "subject": "传染病学",
+  "stage": "A3",
+  "agent": "MedQC",
+  "total": 250,
+  "overall_score": 8.9,
+  "dimensions": [
+    {
+      "dimension": "D1_题干与选项质量",
+      "score": 8.8
+    },
+    {
+      "dimension": "D2_答案唯一性",
+      "score": 9.4
+    },
+    {
+      "dimension": "D3_解析完备性",
+      "score": 9.0
+    },
+    {
+      "dimension": "D4_教师重点覆盖",
+      "score": 9.2
+    },
+    {
+      "dimension": "D5_难度分层",
+      "score": 8.7
+    },
+    {
+      "dimension": "D6_干扰项机制",
+      "score": 8.6
+    },
+    {
+      "dimension": "D7_选项位置分布",
+      "score": 9.0
+    },
+    {
+      "dimension": "D8_多选题组合分布",
+      "score": 8.9
+    },
+    {
+      "dimension": "D9_判断题真值平衡",
+      "score": 8.8
+    },
+    {
+      "dimension": "D10_章节分布一致性",
+      "score": 9.5
+    },
+    {
+      "dimension": "D20_B1型题专项",
+      "score": 8.0,
+      "note": "本批设置中无 B1 组题（A1/A2/判断/X/案例），B1 维度按“组题设计与共享题干一致性”通用标准给分"
+    }
+  ],
+  "bloom_distribution": {
+    "actual": {
+      "记忆": 12.8,
+      "理解": 31.6,
+      "应用": 41.2,
+      "分析": 14.4
+    },
+    "counts": {
+      "理解": 79,
+      "记忆": 32,
+      "分析": 36,
+      "应用": 103
+    },
+    "target": {
+      "记忆": 20,
+      "理解": 20,
+      "应用": 45,
+      "分析": 15
+    },
+    "deviation_pct": {
+      "记忆": -7.2,
+      "理解": 11.6,
+      "应用": -3.8,
+      "分析": -0.6
+    },
+    "max_deviation_pct": 11.6
+  },
+  "type_distribution": {
+    "actual": {
+      "A1": 85,
+      "A2": 62,
+      "判断": 59,
+      "X": 15,
+      "案例": 29
+    },
+    "target": {
+      "A1": 85,
+      "A2": 62,
+      "判断": 59,
+      "X": 15,
+      "案例": 29
+    }
+  },
+  "difficulty_distribution": {
+    "L2": 56,
+    "L1": 45,
+    "L3": 99,
+    "L4": 50
+  },
+  "multi_n_correct": {
+    "3": 20,
+    "2": 14,
+    "4": 10
+  },
+  "checks": {
+    "duplicate_stems": 0,
+    "missing_explanation": 0,
+    "missing_learning_value": 0,
+    "missing_source_page": 0,
+    "bank_conformance": {
+      "type_distribution": {
+        "status": "PASS",
+        "actual": {
+          "A1": 85,
+          "A2": 62,
+          "判断": 59,
+          "X": 15,
+          "案例": 29
+        },
+        "expected": {
+          "A1": 85,
+          "A2": 62,
+          "判断": 59,
+          "X": 15,
+          "案例": 29
+        }
+      },
+      "option_positions": {
+        "status": "PASS",
+        "detail": "现状：X1=PASS(A20%、B20%、C20%、D20%、E20%)  X7=PASS  X10=PASS(cycle=0.2245,判断交替=0.569)"
+      },
+      "judge_truth": {
+        "status": "PASS",
+        "n": 59,
+        "true": 30,
+        "false": 29,
+        "true_share": 0.508
+      },
+      "multi_counts": {
+        "status": "PASS",
+        "n": 44,
+        "count_dist": {
+          "3": 20,
+          "2": 14,
+          "4": 10
+        },
+        "issues": []
+      },
+      "total": 250,
+      "status": "PASS",
+      "issues": []
+    }
+  },
+  "issues": [],
+  "gate_decision": "PASS",
+  "conclusion": "PASS",
+  "note": "Bloom 与蓝图最大偏差 11.6%（理解偏多、记忆偏少），在 15% 阈值内；题型分布、选项位置、多选组合、判断题真值均经 check_bank_conformance.py 机械复核。"
+}

@@ -817,7 +817,31 @@ def boundary_a4(ctx):
     # A4 允许改 options（ALLOWED_FIELDS 含 options），所以 A2 过了不等于交付态干净：
     # batch049 的 13 个被污染选项就是 A4 阶段补上去的。这里再判一次。
     _attach_batch_rules(res, fixed, ctx, suffix="_a4")
+    res.append(_conformance(fixed, ctx))
     return res
+
+
+def _conformance(fixed, ctx):
+    """交付态题库合规：题型配比 vs workflow_state、选项位置 X1/X7/X10、判断题真值比例、多选正确项个数。
+    2026-11-26 新增（batch052 教训）：此前 A2 只跑 R1–R13，配置里写了 type_distribution 却没人核对
+    实际分布，选项位置也只在 advisory 的批规则里出现 → 题库 76/58/76/20/20 与 A 占 66% 仍能过门禁。"""
+    out = ctx.tmp / "bank_conformance.json"
+    argv = _py("scripts/check_bank_conformance.py", "--file", fixed,
+               "--batch", ctx.batch, "--json", out)
+    rc, text, ms = _run(argv, ctx.timeout)
+    payload = _load_json(out)
+    if payload is None:
+        return _result("GATE-A4-CONFORM", "FAIL", code="UNPARSABLE", owner="MedFix",
+                       evidence={"exit_code": rc, "duration_ms": ms}, raw=text[-1500:])
+    issues = payload.get("issues") or []
+    if rc == 0 and payload.get("status") == "PASS":
+        return _result("GATE-A4-CONFORM", "PASS", evidence={"summary": {k: payload.get(k) for k in
+                        ("type_distribution", "option_positions", "judge_truth", "multi_counts")}})
+    return _result("GATE-A4-CONFORM", "FAIL", code="BANK_CONFORM", owner="MedFix",
+                   fix_hint="按 workflow_state.type_distribution 重排题型；选项位置用 "
+                            "scripts/shuffle_option_positions.py --in-place；判断题真值 30%–70%；"
+                            "多选正确项个数 2/3/4 混合（任一档 ≤50%）",
+                   evidence={"issues": issues, "summary": payload}, raw="; ".join(issues)[:2000])
 
 
 def boundary_lv(ctx):
