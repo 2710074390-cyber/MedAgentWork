@@ -715,6 +715,16 @@ rules:
     source_refs: ["SOUL.md:245"]
     status: active
 
+  - id: HC-31
+    aliases: []
+    title: 重点先行核验（逐条对照教材原文与权威来源）
+    kind: process
+    severity: hard
+    detector: {type: semantic, reviewer: 维护者}
+    notes: "任何二手重点清单进入本仓，先逐条核验并产出重点核验表；存在未处理需修正项时禁止生成/发布对应复习资料与题库。"
+    source_refs: ["SOUL.md:333"]
+    status: active
+
   # ── 概念标注（HC-27）────────────────────────────────────────
   - id: R-CONCEPT-SOURCE
     aliases: [HC-27]
@@ -967,3 +977,4 @@ semantic_backlog:
   - HC-18-FORM
   - HC-23
   - HC-28
+  - HC-31
