@@ -9,6 +9,8 @@
  * WorkBuddy 原分享链接仍保留，待其客户端手动「更新发布」后可与本站内容一致。
  */
 
+// 旧 WorkBuddy 源站：仅供 keepalive.yml 解析并保活，/drill 已不再跳转到这里。
+const ENTRY = "https://medkit-study-app.app.workbuddy.host/?sharecode=A3MSLC6PSQ";
 const DEST = "/drill-app/";
 
 export async function onRequest(context) {
