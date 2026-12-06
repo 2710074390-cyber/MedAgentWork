@@ -544,14 +544,18 @@ PDF答案  python scripts/kaoyan_pdf_answers.py --merge   # 从原版解析 PDF 
 > 另：`sw.js` 的 `VERSION` 每次改首页都要 bump，否则老访客的 SW 应用壳不会换血。
 > 页面里剩下的 `364 题 / 242 题 / 200 题` 是各批次/章节自己的数量，不是全局统计——别当成漂移。
 
-### 复习资料生成路由（2026-10-22 更新 · BPA v1.0 强制）
+### 复习资料生成路由（2026-12-07 更新 · HC-32 体例统一为教材浓缩版）
 
-- **有教师重点 / 复习大纲 / 锚定清单 → 必须走 BPA v1.0**（1+7 模块模板 + 八行卡片 + 附录五件套）。
-  规则：`docs/教师重点蓝图版_生成规则_v1.0.md`（工作区版）与 `medagentwork-skill/skills/medagentwork/references/bpa-v1.md`（分发版）。
-  基线：`Obsidian产物/教师重点蓝图版/耳鼻咽喉头颈外科学_教师重点蓝图版_主复习资料.md`（7 模块 / 85 卡 / 132 锚点 / 125 条全覆盖）。
+- **有教师重点 / 复习大纲 / 锚定清单 → 必须走教材浓缩版 TKC v1.0**（三层结构 + 考点块解剖 + 分级字数下限）。
+  规则：`docs/教师重点浓缩版_生成规则_v1.0.md`（SOUL.md HC-32 强制）。
+  基线：`Obsidian产物/教师重点浓缩版/传染病学_教师重点浓缩版_主复习资料.md`。
+  **BPA v1.0 蓝图版、旧九槽位模板、复习手册体例自 HC-32 起禁止用于新产出/重做**；BPA 规则原文已归档至
+  `docs/archive/2026-12/教师重点蓝图版_生成规则_v1.0.md`，存量 BPA 产物不追溯、不回改。
+- **并入 HC-31**：重点核验表的「需修正/需补全」项必须在正文改到位，原文锚点逐字保留并附勘误按语。
 - 无教师重点 → medreview 教学计划版流程（D1–D5）。
 - **交付只出 MD**，PDF 由用户从 Obsidian 人工导出；**复习资料不再产出 HTML**（`render_review.py` 仅历史遗留，不用于交付）。
-- 门禁：`check_keypoint_coverage.py` 必须 PASS（硬事实缺失 0 + 落点行内事实缺失 0）。
+- 门禁：`check_keypoint_coverage.py`（100%）+ `check_review_detail.py --mode condensed --profile release_teacher_keypoint_condensed`
+  + `check_review_visual.py --profile release_teacher_keypoint_condensed`，三条都要 PASS。
 
 ### 全局 npm 包
 `@anthropic-ai/claude-code@2.1.167` `@mermaid-js/mermaid-cli@11.15.0` `playwright@1.60.0`
