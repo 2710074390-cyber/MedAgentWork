@@ -241,6 +241,10 @@ def check_bare_stems(files: list[Path], idx: dict[str, dict], root: Path = BASE)
     for f in files:
         if f.suffix.lower() not in SCAN_EXTS or f.name == "index.html":
             continue
+        # drill-app 是自托管刷题应用，题库 JSON/JS 属于产品载荷，按用户要求整包发布；
+        # 其中的题目是正式题库（qid 为 chuanran-jz_* 等自有编号），并非误传的裸题面。
+        if _rel(f, root).startswith("drill-app/"):
+            continue
         try:
             text = f.read_text(encoding="utf-8", errors="replace")
         except OSError:
