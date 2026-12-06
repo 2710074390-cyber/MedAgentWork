@@ -14,6 +14,12 @@
 /sw.js
   Cache-Control: no-cache
 
+# MedKit 本站刷题页（2026-12-06）：题库与 SW 均短缓存，发版后立即生效
+/drill-app/sw.js
+  Cache-Control: no-cache
+/drill-app/data/*
+  Cache-Control: no-cache
+
 # 应用图标与 manifest：短缓存
 /manifest.webmanifest
   Cache-Control: public, max-age=3600
