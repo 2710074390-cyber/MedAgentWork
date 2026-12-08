@@ -14,8 +14,10 @@
    bump 版本让老客户端换掉带旧链接的应用壳。
    2026-12-08：v9 —— 大四上新增「妇产科学（案例分析专项）」PDF 入口；
    bump 版本让老客户端换掉不含该入口的应用壳。
+   2026-12-08：v10 —— 大四上新增「妇产科学（教师重点版·TKC）」PDF 入口；
+   bump 版本让老客户端换掉不含该入口的应用壳。
 */
-const VERSION = 'maw-v9';
+const VERSION = 'maw-v10';
 const SHELL_CACHE = VERSION + '-shell';
 const ASSET_CACHE = VERSION + '-assets';
 const SHELL = ['/', '/index.html', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png'];
