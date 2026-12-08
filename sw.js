@@ -16,8 +16,10 @@
    bump 版本让老客户端换掉不含该入口的应用壳。
    2026-12-08：v10 —— 大四上新增「妇产科学（教师重点版·TKC）」PDF 入口；
    bump 版本让老客户端换掉不含该入口的应用壳。
+   2026-12-08：v11 —— 「妇产科学（案例分析专项）」归入教师重点类并置顶；
+   bump 版本让老客户端换掉旧排序的应用壳。
 */
-const VERSION = 'maw-v10';
+const VERSION = 'maw-v11';
 const SHELL_CACHE = VERSION + '-shell';
 const ASSET_CACHE = VERSION + '-assets';
 const SHELL = ['/', '/index.html', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png'];
