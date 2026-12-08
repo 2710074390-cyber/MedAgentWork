@@ -12,8 +12,10 @@
    设为 no-store；bump 版本让老客户端立刻换掉带旧徽章逻辑的应用壳。
    2026-10-31：v5 —— 技能包链接由 releases/tag/v2.1 改指向仓库主页；
    bump 版本让老客户端换掉带旧链接的应用壳。
+   2026-12-08：v9 —— 大四上新增「妇产科学（案例分析专项）」PDF 入口；
+   bump 版本让老客户端换掉不含该入口的应用壳。
 */
-const VERSION = 'maw-v8';
+const VERSION = 'maw-v9';
 const SHELL_CACHE = VERSION + '-shell';
 const ASSET_CACHE = VERSION + '-assets';
 const SHELL = ['/', '/index.html', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png'];
