@@ -35,3 +35,12 @@
 # 科普短片（每支 2–3MB）：同样缓存一周
 /assets/shorts/*
   Cache-Control: public, max-age=604800
+
+# 刷题跳板页（2026-12-10）：/drill-app/ 已改为跳板，必须是 no-cache，
+# 否则旧静态快照会继续被浏览器/SW 拿出来跑（那份副本没有后端，登录必 405）
+/drill-app
+  Cache-Control: no-cache
+/drill-app/
+  Cache-Control: no-cache
+/drill-app/index.html
+  Cache-Control: no-cache
