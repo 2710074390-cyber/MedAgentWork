@@ -7,3 +7,6 @@
 # A2/A3 也被回执链按裸字节绑定（a2/a3 stamp），同样禁止 CRLF→LF 转换。
 中间产物/*/ALL_questions.json -text
 质检报告/*/A3_质检报告.json -text
+# 教师重点版/浓缩版主复习资料 md 同样被回执按裸字节绑定（batch051 seq13 / batch055 seq14）：
+# batch051/batch055 在 CI 上判 ARTIFACT_MISMATCH 的根因即 CRLF→LF 转换；同样 -text，blob 存原始字节。
+最终产物/*/*_主复习资料.md -text
