@@ -44,6 +44,20 @@ REGISTRY_GLOBS = ("中间产物/*/pilot/kc_registry.json", "archive/中间产物
 PUNCT_RE = re.compile(r"[\s　·、，,。；;：:（）()\[\]【】\-—/\\|｜“”\"'‘’]+")
 SENT_SPLIT_RE = re.compile(r"[。；\n]")
 MULTI_TYPES = {"A2", "A3", "A4", "X", "B1"}
+# 「A2+ 多标签率」的分母只算 A2/A3/A4/X——与 check_source_concepts / check_concept_graph
+# 同一口径；B1 两题共用一个选项池、HC-27 只要求 ≥1 条概念，放进来会把率算低。
+A2PLUS_TYPES = {"A2", "A3", "A4", "X"}
+
+# 学科别名：kc_registry 里偶尔写成学科代码（如 batch055 写 WAIKE），
+# 而 quality_gate 传进来的是中文 subject（外科学）。不归一的话 --subject 过滤后为空，
+# 标注器直接退出，调用方只能回落到全局 concept_labels.jsonl（含别批题目），
+# C3/C4 就会拿别批的题去判本批（batch055 r3 实际踩到，2026-12-18）。
+SUBJECT_ALIASES = {"waike": "外科学", "waike外科学": "外科学", "外科学二": "外科学"}
+
+
+def subject_key(name: str) -> str:
+    k = re.sub(r"[\s（）()]", "", str(name or "")).lower()
+    return SUBJECT_ALIASES.get(k, k)
 
 
 def read_json(p: Path):
@@ -297,7 +311,8 @@ def main() -> int:
 
     subjects = load_subjects()
     if args.subject:
-        subjects = {k: v for k, v in subjects.items() if k == args.subject}
+        want = subject_key(args.subject)
+        subjects = {k: v for k, v in subjects.items() if subject_key(k) == want}
     if not subjects:
         print("ERROR —— 无可用学科（需 kc_registry.json 且能找到题目文件）")
         return 2
@@ -331,7 +346,7 @@ def main() -> int:
                 queue.append([subject, row["qid"], row["type"], reason])
         rows.extend(subj_rows)
 
-        multi_pool = [r for r in subj_rows if r["type"] in MULTI_TYPES]
+        multi_pool = [r for r in subj_rows if r["type"] in A2PLUS_TYPES]
         declared = [r for r in subj_rows if r.get("source") == "declared"]
         stats[subject] = {
             "batch": cfg["batch"],

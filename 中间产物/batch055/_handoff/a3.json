@@ -1,0 +1,43 @@
+{
+  "batch": "batch055",
+  "ctx": "中间产物/batch055/_ctx.md",
+  "done": [
+    "质检报告/batch055/A3_质检报告.json 存在且可解析",
+    "gate 返回 exit 0"
+  ],
+  "driver_version": "batch_driver/2026-11-04",
+  "gate": "python scripts/batch_driver.py check --batch batch055 --stage a3",
+  "inputs": [
+    {
+      "exists": true,
+      "path": "中间产物/batch055/_ctx.md",
+      "read": "by-id",
+      "selector": "scripts/qbank.py subselect",
+      "sha256": "c8f54f29c759c1f969511d4c6641902fa0eb8b3334e08fd2b7b304ee2633f15e"
+    },
+    {
+      "exists": true,
+      "path": "中间产物/batch055/ALL_questions.json",
+      "read": "by-id",
+      "selector": "scripts/qbank.py subselect",
+      "sha256": "f39f4af309b3d515bd9c424663dbd0bad630bae1f2451be8ca1c40c35ec200bf"
+    }
+  ],
+  "inputs_fingerprint": "184b4bf3ef0c7b3074e8f91e6e8521cdcfcbd62be55bcabee9cd833b00427cd8",
+  "outputs": [
+    {
+      "path": "质检报告/batch055/A3_质检报告.json",
+      "schema": "json"
+    }
+  ],
+  "owner": "MedQC",
+  "parallel_safe": true,
+  "preflight": "python scripts/gate_verify.py --batch batch055 --stage a2 --quiet",
+  "prompt_ref": "Prompt版本/MedQC_current_prompt.md",
+  "rebuild_if": "inputs_fingerprint 与当前文件不符 → 丢弃本包，重跑 driver check",
+  "report_format": "三行：结论 / 落点路径 / 阻断原因",
+  "role_skill": ".dsh/skills/medqc/SKILL.md",
+  "schema_version": "1.0",
+  "stage": "a3",
+  "write_scope": "report"
+}

@@ -1,0 +1,556 @@
+[
+ {
+  "id": "batch055-Q190",
+  "module": "M10",
+  "type": "A1",
+  "topic": "肾损伤病因分型",
+  "stem": "按病因分类，肾损伤可分为开放性损伤和闭合性损伤，其分类依据是",
+  "answer": "E",
+  "answer_text": "致伤暴力来源与创口是否通外界",
+  "key_takeaway_now": "肾损伤按病因分开放与闭合，看创口是否通外界。",
+  "source_quote_now": "按损伤的病因，可分为开放性损伤和闭合性损伤",
+  "source_page": "P527",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q191",
+  "module": "M10",
+  "type": "A1",
+  "topic": "上尿路结石成分",
+  "stem": "上尿路结石中最常见的成分是",
+  "answer": "A",
+  "answer_text": "草酸钙结石",
+  "key_takeaway_now": "上尿路结石最常见草酸钙。",
+  "source_quote_now": "草酸钙结石最常见，磷酸盐、尿酸盐",
+  "source_page": "P558",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q192",
+  "module": "M10",
+  "type": "A1",
+  "topic": "前列腺癌筛查指标",
+  "stem": "前列腺癌常用的血清肿瘤标志物及其正常参考值是",
+  "answer": "B",
+  "answer_text": "PSA，0～4ng/ml",
+  "key_takeaway_now": "前列腺癌筛查看 PSA，正常 0～4ng/ml。",
+  "source_quote_now": "PSA）是前列腺癌重要的血清标志物，正常参考值为0～4ng/ml",
+  "source_page": "P575",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   },
+   {
+    "rule": "R16",
+    "detail": "source_quote 未能在 teacher_anchor 中逐字命中（禁止自报 exact）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q193",
+  "module": "M10",
+  "type": "A1",
+  "topic": "肾结核最早症状",
+  "stem": "肾结核最早出现、并长期进行性加重的症状是",
+  "answer": "E",
+  "answer_text": "尿频伴膀胱刺激症状",
+  "key_takeaway_now": "肾结核最先表现为尿频，刺激征进行性加重。",
+  "source_quote_now": "症状常以尿频开始，膀胱刺激症状长期存在并进行性加重",
+  "source_page": "P550",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q197",
+  "module": "M10",
+  "type": "A2",
+  "topic": "骑跨伤与前尿道损伤",
+  "stem": "男，22岁。会阴部骑跨伤后不能排尿，尿道口鲜血滴溢，会阴部及阴囊肿胀、瘀斑，直肠指诊前列腺位置正常。最可能损伤的尿道部位是",
+  "answer": "C",
+  "answer_text": "前尿道球部损伤",
+  "key_takeaway_now": "骑跨伤→球部前尿道。",
+  "source_quote_now": "会阴部骑跨伤时，将尿道挤向耻骨联合下方",
+  "source_page": "P533",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q198",
+  "module": "M10",
+  "type": "A2",
+  "topic": "骨盆骨折与后尿道损伤",
+  "stem": "男，45岁。车祸骨盆挤压伤后出现尿潴留，尿道外口仅见少量血迹，下腹痛伴肌紧张，直肠指诊前列腺尖端浮动、有压痛。最可能的损伤部位是",
+  "answer": "D",
+  "answer_text": "尿道膜部损伤",
+  "key_takeaway_now": "骨盆骨折→膜部后尿道。",
+  "source_quote_now": "骨盆骨折时，附着于耻骨下支的尿生殖膈突然移位",
+  "source_page": "P534",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q199",
+  "module": "M10",
+  "type": "A2",
+  "topic": "尿路感染感染途径",
+  "stem": "女，26岁。新婚一周后出现尿频、尿急、尿痛，无发热腰痛，清洁中段尿培养提示大肠埃希菌。该尿路感染最常见的入侵途径是",
+  "answer": "E",
+  "answer_text": "上行感染",
+  "key_takeaway_now": "尿路感染以上行感染最常见。",
+  "source_quote_now": "最常见为上行感染",
+  "source_page": "P539",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q200",
+  "module": "M10",
+  "type": "A2",
+  "topic": "肾盂肾炎与膀胱炎鉴别",
+  "stem": "女，32岁。突发寒战、高热39.5℃，伴右侧腰痛、肾区叩痛，同时有尿频尿急尿痛。尿常规白细胞升高。与单纯膀胱炎相比，本例最具鉴别意义的表现是",
+  "answer": "E",
+  "answer_text": "寒战高热、腰痛及肾区叩痛",
+  "key_takeaway_now": "肾盂肾炎有全身症状+腰痛叩痛，膀胱炎以刺激征为主。",
+  "source_quote_now": "单侧或双侧腰痛，有明显的肾区压痛、肋脊角叩痛",
+  "source_page": "P540",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q201",
+  "module": "M10",
+  "type": "A2",
+  "topic": "输尿管生理狭窄",
+  "stem": "男，38岁。突发右侧腰腹绞痛，超声提示右侧输尿管下段结石，结石最易停留或嵌顿的输尿管生理狭窄部位是",
+  "answer": "C",
+  "answer_text": "输尿管膀胱壁段",
+  "key_takeaway_now": "输尿管三狭窄：连接部、跨髂血管、膀胱壁段；下1/3最多见。",
+  "source_quote_now": "输尿管有三个生理狭窄处，即肾盂输尿管连接处",
+  "source_page": "P559",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q202",
+  "module": "M10",
+  "type": "A2",
+  "topic": "肾绞痛临床表现",
+  "stem": "男，41岁。活动后突发右侧腰部及上腹部剧烈绞痛，呈阵发性，辗转不安、大汗，疼痛沿右侧输尿管行径放射至同侧腹股沟及睾丸。最符合的表现是",
+  "answer": "B",
+  "answer_text": "输尿管结石所致肾绞痛",
+  "key_takeaway_now": "腰腹阵发性剧痛+放射腹股沟睾丸=肾绞痛。",
+  "source_quote_now": "疼痛剧烈难忍，阵发性发作，位于腰部或上腹部",
+  "source_page": "P559",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q203",
+  "module": "M10",
+  "type": "A2",
+  "topic": "小结石处理原则",
+  "stem": "男，30岁。体检发现右肾结石，直径0.5cm，表面光滑，结石以下尿路无梗阻，无明显感染。首选的处理方法是",
+  "answer": "C",
+  "answer_text": "多饮水配合药物排石治疗",
+  "key_takeaway_now": "＜0.6cm 光滑无梗阻→药物排石。",
+  "source_quote_now": "结石直径＜0.6cm、表面光滑、结石以下尿路无梗阻时可采用药物排石治疗",
+  "source_page": "P561",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q204",
+  "module": "M10",
+  "type": "A2",
+  "topic": "大结石手术方式选择",
+  "stem": "男，52岁。反复左腰痛半年，超声及CT示左肾鹿角形结石，直径约2.8cm，伴轻度肾积水，尿常规无感染。最适宜的手术方式是",
+  "answer": "D",
+  "answer_text": "经皮肾镜取石术",
+  "key_takeaway_now": "≥2cm 鹿角形结石→PCNL。",
+  "source_quote_now": "直径≥2cm 的肾结石",
+  "source_page": "P561",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q205",
+  "module": "M10",
+  "type": "A2",
+  "topic": "膀胱癌首发症状",
+  "stem": "男，63岁。间歇性出现无痛性全程肉眼血尿2周，偶有小血块，无尿频尿急尿痛，无腰痛发热。首先应考虑的泌尿系肿瘤是",
+  "answer": "B",
+  "answer_text": "膀胱癌",
+  "key_takeaway_now": "中老年无痛全程肉眼血尿先想膀胱癌。",
+  "source_quote_now": "间歇性、无痛性、全程肉眼血尿为首发症状",
+  "source_page": "P570",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q206",
+  "module": "M10",
+  "type": "A2",
+  "topic": "肾癌三联征",
+  "stem": "男，58岁。右腰部钝痛3个月，体检扪及右侧腹部肿块，尿常规见间歇性无痛肉眼血尿。三者同时出现，最符合的肾癌典型表现是",
+  "answer": "C",
+  "answer_text": "血尿、疼痛和肿块",
+  "key_takeaway_now": "肾癌三联征=血尿+疼痛+肿块。",
+  "source_quote_now": "血尿、疼痛和肿块",
+  "source_page": "P564",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q207",
+  "module": "M10",
+  "type": "A2",
+  "topic": "BPH最早症状",
+  "stem": "男，68岁。近半年夜尿次数增多，每晚3～4次，排尿迟缓、尿线变细，无尿痛及肉眼血尿。该良性前列腺增生最早出现的症状是",
+  "answer": "A",
+  "answer_text": "尿频（早期夜尿为主）",
+  "key_takeaway_now": "BPH 最早症状是尿频，夜尿更明显。",
+  "source_quote_now": "尿频是BPH 最常见的早期症状，夜间更为明显",
+  "source_page": "P554",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q208",
+  "module": "M10",
+  "type": "B1",
+  "topic": "前尿道损伤",
+  "stem": "男，20岁。会阴部骑跨伤后尿道口滴血，会阴阴囊肿胀瘀斑，前列腺位置正常。诊断为",
+  "answer": "A",
+  "answer_text": "前尿道球部损伤",
+  "key_takeaway_now": "骑跨伤定位到球部前尿道。",
+  "source_quote_now": "会阴部骑跨伤时，将尿道挤向耻骨联合下方",
+  "source_page": "P533",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q209",
+  "module": "M10",
+  "type": "B1",
+  "topic": "后尿道损伤",
+  "stem": "男，48岁。骨盆挤压伤后尿潴留，尿道口少量血迹，直肠指诊前列腺尖端浮动。诊断为",
+  "answer": "B",
+  "answer_text": "后尿道膜部损伤",
+  "key_takeaway_now": "骨盆骨折定位到膜部后尿道。",
+  "source_quote_now": "骨盆骨折时，附着于耻骨下支的尿生殖膈突然移位",
+  "source_page": "P534",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q210",
+  "module": "M10",
+  "type": "B1",
+  "topic": "输尿管生理狭窄",
+  "stem": "输尿管三个生理狭窄中，结石嵌顿以下1/3处最多见的部位是",
+  "answer": "C",
+  "answer_text": "输尿管膀胱壁段",
+  "key_takeaway_now": "下1/3最多见嵌顿于膀胱壁段。",
+  "source_quote_now": "输尿管有三个生理狭窄处，即肾盂输尿管连接处",
+  "source_page": "P559",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q211",
+  "module": "M10",
+  "type": "B1",
+  "topic": "输尿管生理狭窄",
+  "stem": "属于输尿管三个生理狭窄之一、位于骨盆入口附近的部位是",
+  "answer": "B",
+  "answer_text": "输尿管髂血管跨越处",
+  "key_takeaway_now": "跨髂血管处在骨盆入口附近。",
+  "source_quote_now": "输尿管有三个生理狭窄处，即肾盂输尿管连接处",
+  "source_page": "P559",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q212",
+  "module": "M10",
+  "type": "B1",
+  "topic": "膀胱癌首发症状",
+  "stem": "老年男性出现的膀胱癌首发症状是",
+  "answer": "A",
+  "answer_text": "间歇性无痛全程肉眼血尿",
+  "key_takeaway_now": "膀胱癌首发=无痛全程肉眼血尿。",
+  "source_quote_now": "间歇性、无痛性、全程肉眼血尿为首发症状",
+  "source_page": "P570",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q213",
+  "module": "M10",
+  "type": "B1",
+  "topic": "肾癌三联征",
+  "stem": "肾癌典型三联征的表现组合是",
+  "answer": "B",
+  "answer_text": "血尿伴腰部钝痛及腹部肿块",
+  "key_takeaway_now": "肾癌三联征=血尿+腰痛+肿块。",
+  "source_quote_now": "血尿、疼痛和肿块",
+  "source_page": "P564",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q214",
+  "module": "M10",
+  "type": "判断",
+  "topic": "尿路感染感染途径",
+  "stem": "尿路感染最常见的感染途径是血行感染。",
+  "answer": "B",
+  "answer_text": "错误",
+  "key_takeaway_now": "尿路感染以上行感染最常见。",
+  "source_quote_now": "最常见为上行感染",
+  "source_page": "P539",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q215",
+  "module": "M10",
+  "type": "判断",
+  "topic": "上尿路结石成分",
+  "stem": "上尿路结石中最常见的成分是尿酸结石。",
+  "answer": "B",
+  "answer_text": "错误",
+  "key_takeaway_now": "最常见结石成分是草酸钙。",
+  "source_quote_now": "草酸钙结石最常见，磷酸盐、尿酸盐",
+  "source_page": "P558",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q216",
+  "module": "M10",
+  "type": "判断",
+  "topic": "肾绞痛表现",
+  "stem": "输尿管结石引起的肾绞痛常伴活动后镜下血尿，疼痛阵发性、剧烈难忍。",
+  "answer": "A",
+  "answer_text": "正确",
+  "key_takeaway_now": "肾绞痛=阵发剧痛+可伴镜下血尿。",
+  "source_quote_now": "疼痛剧烈难忍，阵发性发作，位于腰部或上腹部",
+  "source_page": "P559",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q217",
+  "module": "M10",
+  "type": "判断",
+  "topic": "BPH最早症状",
+  "stem": "良性前列腺增生最早出现的症状是排尿困难。",
+  "answer": "B",
+  "answer_text": "错误",
+  "key_takeaway_now": "BPH 最早尿频，排尿困难出现晚。",
+  "source_quote_now": "尿频是BPH 最常见的早期症状，夜间更为明显",
+  "source_page": "P554",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q218",
+  "module": "M10",
+  "type": "判断",
+  "topic": "隐睾处理时机",
+  "stem": "隐睾患儿若2岁以前睾丸仍未下降，应采用睾丸固定术将其拉下。",
+  "answer": "A",
+  "answer_text": "正确",
+  "key_takeaway_now": "隐睾2岁前未降→睾丸固定术。",
+  "source_quote_now": "若2 岁以前睾丸仍未下降，应采用睾丸固定术",
+  "source_page": "P526",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q219",
+  "module": "M10",
+  "type": "判断",
+  "topic": "肾损伤血尿特点",
+  "stem": "肾损伤后血尿的程度与肾损伤的严重程度完全一致。",
+  "answer": "B",
+  "answer_text": "错误",
+  "key_takeaway_now": "血尿程度≠伤情轻重。",
+  "source_quote_now": "血尿程度与肾损伤的严重程度有时并不一致",
+  "source_page": "P528",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q220",
+  "module": "M10",
+  "type": "X",
+  "topic": "输尿管生理狭窄",
+  "stem": "输尿管的三个生理狭窄部位包括",
+  "answer": "CDE",
+  "answer_text": "",
+  "key_takeaway_now": "输尿管三狭窄：连接部、跨髂血管、壁段。",
+  "source_quote_now": "输尿管有三个生理狭窄处，即肾盂输尿管连接处",
+  "source_page": "P559",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q222",
+  "module": "M10",
+  "type": "X",
+  "topic": "胆道出血的原因有",
+  "stem": "胆道出血的原因有",
+  "answer": "ABCD",
+  "answer_text": "",
+  "key_takeaway_now": "本题考胆道出血的原因有：正确口径是“肝脏损伤”。",
+  "source_quote_now": "肝脏损伤",
+  "source_page": "P69",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ }
+]

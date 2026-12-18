@@ -39,7 +39,12 @@ BASE = Path(__file__).resolve().parent.parent
 DEFAULT_GRAPH = BASE / "question_bank/concept_graph.json"
 DEFAULT_LABELS = BASE / "question_bank/concept_labels.jsonl"
 DEFAULT_OUT = BASE / "reports/validate/concept_graph_check.json"
-MULTI_TYPES = {"A2", "A3", "A4", "X", "B1"}
+MULTI_TYPES = {"A2", "A3", "A4", "X"}
+# 「A2+」按 check_source_concepts.MULTI_TYPES 的同一口径：A2/A3/A4/X。
+# HC-27 对 B1 的分级要求是 ≥1 条概念（B1 两题共用一个选项池，差异由配对承担），
+# 原先把 B1 算进多标签分母，等于要求 B1 每题也凑第二条概念——与本门禁自己的标题
+# 「多标签率（A2+ · HC-27 源标注）」和 check_source_concepts 的判定不一致。
+# 2026-12-18 batch055 实测：B1 40 题一律 1 条源标注，把 B1 计入分母后率被人为压到 73.3%。
 
 
 def read_json(p: Path):

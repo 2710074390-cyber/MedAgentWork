@@ -511,6 +511,13 @@ def build_registry(subject: str, batch: str, review_path: Path, questions_path: 
                     q["kc_path"] = extra["kc_path"]
 
     subject_code = subject.upper()
+    # TKC 卡不带 KC 编号：按模块内出现顺序补 K-Mxx-nnn，保证 kc_id 唯一（2026-12-17）
+    _mod_seq: dict[str, int] = {}
+    for card in cards_raw:
+        if not card.get("display_id"):
+            mod = card.get("module") or "M00"
+            _mod_seq[mod] = _mod_seq.get(mod, 0) + 1
+            card["display_id"] = f"K-{mod}-{_mod_seq[mod]:03d}"
     for card in cards_raw:
         card["kc_id"] = f"{subject_code}:{card['display_id']}"
         card["title_clean"] = card.get("title_clean") or clean_title(card["title"])

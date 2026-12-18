@@ -1,0 +1,262 @@
+[
+ {
+  "bank_id": "batch055-Q176",
+  "spec": "spec_m09",
+  "module": "M09",
+  "qtype": "A1",
+  "topic": "Buerger 病好发人群",
+  "stem": "血栓闭塞性脉管炎（Buerger 病）最常见的发病人群是",
+  "answer": "B",
+  "answer_text": "长期吸烟的青壮年男性",
+  "spec_take": "Buerger 病好发青壮年男性，吸烟是重要危险因素。",
+  "spec_exp": "血栓闭塞性脉管炎（TAO）又称 Buerger 病，多侵袭四肢中、小动静脉，以下肢多见，好发于男性青壮年，吸烟与发病关系密切。",
+  "spec_quote": "好发于男性青壮年",
+  "spec_page": 325,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q177",
+  "spec": "spec_m09",
+  "module": "M09",
+  "qtype": "A1",
+  "topic": "急性动脉栓塞 5P 征",
+  "stem": "急性动脉栓塞典型的“5P”征**不包括**",
+  "answer": "E",
+  "answer_text": "患肢脉搏洪大有力",
+  "spec_take": "5P：痛、白、无脉、麻、瘫。",
+  "spec_exp": "急性动脉栓塞的典型表现为“5P”征：疼痛（pain）、苍白（pallor）、无脉（pulselessness）、感觉异常（paresthesia）和运动障碍（paralysis）。",
+  "spec_quote": "急性动脉栓塞的典型临床表现为“5P”征",
+  "spec_page": 326,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q180",
+  "spec": "spec_m09",
+  "module": "M09",
+  "qtype": "A2",
+  "topic": "深静脉血栓形成高危因素",
+  "stem": "女，56 岁，股骨骨折术后卧床 2 周，既往长期服用避孕药。现左下肢肿胀、胀痛，浅静脉扩张。与本例深静脉血栓形成关系最不密切的因素是",
+  "answer": "B",
+  "answer_text": "患肢动脉搏动消失",
+  "spec_take": "DVT 三因素：损伤、慢流、高凝。",
+  "spec_exp": "Virchow 提出静脉损伤、血流缓慢和血液高凝状态是深静脉血栓形成的三大因素；久病卧床、术后及肢体制动导致血流缓慢，妊娠、产后、创伤、避孕药、肿瘤裂解产物导致高凝。",
+  "spec_quote": "静脉损伤、血流缓慢和血液高凝状态是造成深静脉血栓形成的三大因素",
+  "spec_page": 334,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q181",
+  "spec": "spec_m09",
+  "module": "M09",
+  "qtype": "A2",
+  "topic": "下肢深静脉血栓形成表现",
+  "stem": "男，48 岁，术后卧床 10 天。突发右下肢剧痛，患足不能着地踏平，行走时加重；局部肿胀并有深压痛，踝关节过度背伸时剧痛。最可能的诊断是",
+  "answer": "B",
+  "answer_text": "小腿深静脉血栓形成",
+  "spec_take": "下肢肿痛+Homans 征阳性=小腿深静脉血栓。",
+  "spec_exp": "周围型 DVT 包括股静脉或小腿深静脉血栓形成；小腿部者突发小腿剧痛、患足不能着地踏平，小腿肿胀深压痛，Homans 征阳性。",
+  "spec_quote": "一侧肢体突然发生的肿胀，伴有胀痛、浅静脉扩张",
+  "spec_page": 335,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q182",
+  "spec": "spec_m09",
+  "module": "M09",
+  "qtype": "A2",
+  "topic": "深静脉血栓禁忌挤压按摩",
+  "stem": "男，52 岁，腹部手术后卧床 8 天，查体见左小腿肿胀、深压痛，Homans 征阳性，拟诊小腿深静脉血栓形成。下列处理**错误的**是",
+  "answer": "C",
+  "answer_text": "用力按摩、挤压患肢以促进回流",
+  "spec_take": "DVT 患肢不能揉、不能挤，防脱栓致肺栓塞。",
+  "spec_exp": "下肢 DVT 一旦形成，挤压、按摩患肢可促使血栓脱落，引起肺栓塞；急性期应卧床抬高患肢、抗凝，必要时植入滤器，防止血栓脱落入肺。",
+  "spec_quote": "血栓脱落或裂解的碎片成为栓子",
+  "spec_page": 334,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q183",
+  "spec": "spec_m09",
+  "module": "M09",
+  "qtype": "A2",
+  "topic": "急性动脉栓塞临床表现",
+  "stem": "男，68 岁，风湿性心脏病伴心房颤动 10 年。突发右下肢剧烈疼痛，远端皮肤苍白、皮温降低，足背动脉和胫后动脉搏动消失，小腿麻木、活动无力。本例最可能的诊断是",
+  "answer": "C",
+  "answer_text": "急性肢体动脉栓塞",
+  "spec_take": "房颤+突发 5P=急性动脉栓塞。",
+  "spec_exp": "急性动脉栓塞栓子最常见为心源性（房颤等），典型表现为 5P 征：疼痛、苍白、无脉、感觉异常、运动障碍；起病急骤、进展迅速。",
+  "spec_quote": "急性动脉栓塞的典型临床表现为“5P”征",
+  "spec_page": 326,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q184",
+  "spec": "spec_m09",
+  "module": "M09",
+  "qtype": "B1",
+  "topic": "血栓闭塞性脉管炎诊断",
+  "stem": "男，29 岁，吸烟 8 年，反复出现游走性浅静脉炎，右小腿发凉、间歇性跛行，足背动脉搏动减弱。最可能的诊断是",
+  "answer": "A",
+  "answer_text": "血栓闭塞性脉管炎",
+  "spec_take": "青年吸烟+游走性静脉炎=Buerger 病。",
+  "spec_exp": "血栓闭塞性脉管炎多见于青壮年吸烟男性，以缺血性跛行、游走性浅静脉炎和远端动脉搏动减弱为特点。",
+  "spec_quote": "好发于男性青壮年",
+  "spec_page": 325,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q185",
+  "spec": "spec_m09",
+  "module": "M09",
+  "qtype": "B1",
+  "topic": "急性动脉栓塞诊断",
+  "stem": "女，64 岁，心房颤动病史 6 年，突发左下肢疼痛、苍白、皮温厥冷，远端动脉搏动消失，伴麻木和运动无力。最可能的诊断是",
+  "answer": "C",
+  "answer_text": "急性肢体动脉栓塞",
+  "spec_take": "房颤+5P=急性动脉栓塞。",
+  "spec_exp": "急性动脉栓塞栓子以心源性最常见，典型表现为 5P 征，起病急骤，需与慢性动脉闭塞和静脉血栓鉴别。",
+  "spec_quote": "急性动脉栓塞的典型临床表现为“5P”征",
+  "spec_page": 326,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q186",
+  "spec": "spec_m09",
+  "module": "M09",
+  "qtype": "判断",
+  "topic": "深静脉血栓禁忌挤压按摩",
+  "stem": "下肢深静脉血栓形成后，应避免用力按摩、挤压患肢，以防血栓脱落引起肺栓塞。",
+  "answer": "A",
+  "answer_text": "正确",
+  "spec_take": "DVT 患肢禁揉禁挤，防脱栓。",
+  "spec_exp": "深静脉血栓如脱落进入肺动脉可引起肺栓塞；因此急性期禁忌按摩、挤压患肢，治疗以卧床抬高、抗凝为主，必要时植入滤器。",
+  "spec_quote": "血栓脱落或裂解的碎片成为栓子",
+  "spec_page": 334,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q187",
+  "spec": "spec_m09",
+  "module": "M09",
+  "qtype": "判断",
+  "topic": "肺栓塞危重程度",
+  "stem": "大块肺栓塞起病急骤，可迅速导致晕厥、血压下降，甚至危及生命。",
+  "answer": "A",
+  "answer_text": "正确",
+  "spec_take": "大块肺栓塞可猝死，属急症。",
+  "spec_exp": "DVT 血栓脱落入肺动脉引起肺栓塞；大块者发病急骤，可迅速晕厥、寒战出汗、苍白或发绀、血压明显下降，需紧急处理。",
+  "spec_quote": "深静脉血栓如脱落进入肺动脉，可引起肺栓塞",
+  "spec_page": 336,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q188",
+  "spec": "spec_m09",
+  "module": "M09",
+  "qtype": "判断",
+  "topic": "肺栓塞临床表现",
+  "stem": "下肢深静脉血栓脱落进入肺动脉，可出现呼吸困难、胸痛、咯血、低血压和低氧血症等肺栓塞表现。",
+  "answer": "A",
+  "answer_text": "正确",
+  "spec_take": "卧床后突发胸痛咯血低氧=肺栓塞。",
+  "spec_exp": "深静脉血栓如脱落进入肺动脉可引起肺栓塞；典型表现为呼吸困难、胸痛、咯血、低血压和低氧血症，严重者迅速晕厥、血压下降。",
+  "spec_quote": "深静脉血栓如脱落进入肺动脉，可引起肺栓塞",
+  "spec_page": 336,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q189",
+  "spec": "spec_m09",
+  "module": "M09",
+  "qtype": "X",
+  "topic": "深静脉血栓形成高危因素",
+  "stem": "属于深静脉血栓形成高危因素的有",
+  "answer": "CDE",
+  "answer_text": "",
+  "spec_take": "DVT 高危：卧床制动 + 高凝状态。",
+  "spec_exp": "Virchow 提出静脉损伤、血流缓慢和血液高凝状态是 DVT 三大因素；血流缓慢见于久病卧床、制动、久坐，高凝见于妊娠产后、创伤术后、避孕药、肿瘤裂解产物。",
+  "spec_quote": "静脉损伤、血流缓慢和血液高凝状态是造成深静脉血栓形成的三大因素",
+  "spec_page": 334,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ }
+]

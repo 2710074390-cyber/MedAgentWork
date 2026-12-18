@@ -1,0 +1,186 @@
+[
+ {
+  "bank_id": "batch055-Q049",
+  "spec": "spec_m03",
+  "module": "M03",
+  "qtype": "A1",
+  "topic": "腹股沟管管壁构成",
+  "stem": "成人腹股沟管的上壁由什么结构构成",
+  "answer": "D",
+  "answer_text": "腹内斜肌与腹横肌弓状下缘",
+  "spec_take": "上壁弓状下缘，下壁韧带，前壁腱膜，后壁筋膜腹膜。",
+  "spec_exp": "腹股沟管前壁为腹外斜肌腱膜，后壁为腹横筋膜和腹膜，上壁为腹内斜肌、腹横肌的弓状下缘，下壁为腹股沟韧带和腔隙韧带。",
+  "spec_quote": "上壁为腹内斜肌、腹横肌的弓状下缘；下壁为腹股沟韧带和腔隙韧带",
+  "spec_page": 345,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q056",
+  "spec": "spec_m03",
+  "module": "M03",
+  "qtype": "A2",
+  "topic": "斜疝与直疝鉴别",
+  "stem": "男，22岁。右腹股沟区可复性肿块2个月，久站或咳嗽时出现，平卧后消失，可降至阴囊。回纳后压住深环，嘱其起立咳嗽，疝块不再突出。最可能的诊断是",
+  "answer": "D",
+  "answer_text": "腹股沟斜疝",
+  "spec_take": "进阴囊+压深环不再突出=斜疝。",
+  "spec_exp": "斜疝经腹股沟管突出、可进入阴囊，压住深环后疝块不再突出；直疝由直疝三角突出、很少进入阴囊，压深环后疝块仍可突出。",
+  "spec_quote": "经腹股沟管突出，可进入阴囊",
+  "spec_page": 347,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q057",
+  "spec": "spec_m03",
+  "module": "M03",
+  "qtype": "A2",
+  "topic": "股疝临床特点",
+  "stem": "女，46岁。体型肥胖，右腹股沟韧带下方卵圆窝处出现一半球形肿块1个月，咳嗽冲击感不明显，近期肿块突然增大、紧张发硬伴明显疼痛。最可能的诊断是",
+  "answer": "E",
+  "answer_text": "股疝经股环股管突出",
+  "spec_take": "韧带下方卵圆窝肿块+中年女性=股疝，极易嵌顿。",
+  "spec_exp": "股疝多见于40岁以上妇女，疝块位于腹股沟韧带下方卵圆窝处，股环狭小、周围韧带坚韧，极易嵌顿并迅速发展为绞窄性疝。",
+  "spec_quote": "在腹外疝中，股疝嵌顿者最多，高达60%",
+  "spec_page": 350,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q058",
+  "spec": "spec_m03",
+  "module": "M03",
+  "qtype": "A2",
+  "topic": "Richter 疝定义",
+  "stem": "男，50岁。腹股沟疝嵌顿后急诊手术，术中见嵌顿处仅部分肠壁进入疝囊，系膜侧肠壁及系膜未进入疝囊，肠腔未完全梗阻。该嵌顿疝属于",
+  "answer": "D",
+  "answer_text": "Richter 疝为肠管壁疝",
+  "spec_take": "仅部分肠壁嵌顿=Richter；憩室嵌顿=Littre。",
+  "spec_exp": "Richter疝（肠管壁疝）嵌顿时仅部分肠壁进入疝囊，局部肿块不明显，不一定有肠梗阻表现，容易被忽略；Littre疝嵌顿的是Meckel憩室。",
+  "spec_quote": "肠管壁疝或Richter 疝",
+  "spec_page": 343,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q059",
+  "spec": "spec_m03",
+  "module": "M03",
+  "qtype": "A2",
+  "topic": "婴幼儿腹股沟疝处理",
+  "stem": "男，1岁半。右腹股沟可复性肿块，诊断为腹股沟斜疝，患儿腹肌随生长逐渐强壮，暂无嵌顿及全身禁忌。当前适宜的处理是",
+  "answer": "A",
+  "answer_text": "棉线束带压深环，暂不手术",
+  "spec_take": "婴幼儿斜疝先束带压深环，不急于修补。",
+  "spec_exp": "一岁以下婴幼儿可暂不手术，用棉线束带或绷带压住深环，给发育中的腹肌加强腹壁的机会；年老体弱禁忌手术者才使用疝带。",
+  "spec_quote": "单纯疝囊高位结扎常能获得满意的疗效",
+  "spec_page": 348,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q061",
+  "spec": "spec_m03",
+  "module": "M03",
+  "qtype": "B1",
+  "topic": "股疝修补术式",
+  "stem": "可堵住股环、用于股疝修补的传统修补术式是",
+  "answer": "C",
+  "answer_text": "McVay 法",
+  "spec_take": "股疝修补=McVay，缝耻骨梳韧带。",
+  "spec_exp": "McVay法不仅能加强腹股沟管后壁，还能堵住股环修补股疝；其余术式分别针对前壁或后壁，不直接封堵股环。",
+  "spec_quote": "最常用的手术是McVay 修补法",
+  "spec_page": 350,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q062",
+  "spec": "spec_m03",
+  "module": "M03",
+  "qtype": "判断",
+  "topic": "滑动疝性质",
+  "stem": "滑动疝属于难复性疝，其疝内容物并无血运障碍。",
+  "answer": "A",
+  "answer_text": "正确",
+  "spec_take": "滑动疝=难复性，无血运障碍。",
+  "spec_exp": "滑动疝属难复性疝，疝内容物未发生器质性病理改变，无血运障碍；与嵌顿疝、绞窄性疝有本质区别。",
+  "spec_quote": "这种疝称为滑动疝，也属难复性疝",
+  "spec_page": 342,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q063",
+  "spec": "spec_m03",
+  "module": "M03",
+  "qtype": "判断",
+  "topic": "股疝好发人群与嵌顿",
+  "stem": "股疝多见于儿童及青壮年，嵌顿机会极少，确诊后可择期再手术。",
+  "answer": "B",
+  "answer_text": "错误",
+  "spec_take": "股疝中年女性最多、最易嵌顿，确诊及时手术。",
+  "spec_exp": "股疝多见于40岁以上妇女，极易嵌顿，一旦嵌顿又可迅速发展为绞窄性股疝，因此诊断确定后应及时手术，嵌顿或绞窄者更应紧急手术。",
+  "spec_quote": "多见于40 岁以上妇女",
+  "spec_page": 349,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ }
+]

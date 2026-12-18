@@ -1,0 +1,110 @@
+{
+ "schema_version": 1,
+ "batch": "batch055",
+ "subject": "外科学",
+ "scope": "《外科学（二）》2026 秋教师重点 118 条 · TKC v1.0 教材浓缩版复习资料 + 300 题题库（含 75 题考研真题）",
+ "scale": {
+  "min": 1,
+  "max": 5
+ },
+ "dimensions": [
+  {
+   "id": "1",
+   "name": "医学事实准确性",
+   "weight": 9,
+   "critical": true,
+   "score": 4.8,
+   "evidence": "300 题 learning_value 门禁 FAIL=0（引文实证 100%、锚点已核 100%）；118 张考点卡的 📌 原文行全部经 anchor.py 对《外科学》第 10 版 TXT 逐字反查（印刷页 = TXT 页 − 39），覆盖门禁硬事实 20 类缺失 0（豁免 2 项为清单自身元数据）。抽查：髓样癌来源滤泡旁 C 细胞 P237、骨筋膜室 30mmHg P618、骨巨细胞瘤 20～40 岁 P764。"
+  },
+  {
+   "id": "2",
+   "name": "教师重点覆盖",
+   "weight": 9,
+   "critical": true,
+   "score": 4.9,
+   "evidence": "check_keypoint_coverage --allowlist：落点行与考点锚点均为 1..118 全覆盖，缺失 0；题库 kc_registry 显示 300/300 题映射到具体重点条（keypoint_exact 100%）、118 卡对应 118 条重点，无 provisional。"
+  },
+  {
+   "id": "3",
+   "name": "干扰项区分度",
+   "weight": 9,
+   "critical": false,
+   "score": 4.4,
+   "evidence": "干扰项机制标签 978/978 = 100%，R20 PASS；check_bank_conformance 多选正确项数分布 4:7 / 3:13 / 2:10 且单一正确项数均 ≤50%，判断真值 27:23。残留 39 处 R2 长度比 WARN（多为真题原题措辞造成的固有长短差，全部 <2.0 阈值，仅 1 题曾越线已按真题原文修正）。"
+  },
+  {
+   "id": "4",
+   "name": "解析与记忆要点",
+   "weight": 9,
+   "critical": false,
+   "score": 4.5,
+   "evidence": "R17 信息量门禁全过：correct_rationale ≥60 字、why ≥20 字、key_takeaway ≥30 字；key_takeaway 全部重写为本题专属记忆钩子（禁「本题考查…」模板）。扣分点：17 道反选题的 68 个「为真项」why 仍沿用同一句「本项陈述本身符合教材…故不选」的通用表述，信息量够但个性不足。"
+  },
+  {
+   "id": "5",
+   "name": "难度与Bloom结构",
+   "weight": 8,
+   "critical": false,
+   "score": 4.4,
+   "evidence": "题型 A1 100 / A2 80 / B1 40 / 判断 50 / X 30；Bloom 记忆 73 / 理解 57 / 应用 123 / 分析 47；难度 L1 20 / L2 123 / L3 105 / L4 52。理解类占比略低于目标线、记忆类略高，属按教师重点原样覆写后的自然偏移，未用灌水题凑配额。"
+  },
+  {
+   "id": "6",
+   "name": "格式与可用性",
+   "weight": 8,
+   "critical": false,
+   "score": 4.7,
+   "evidence": "复习资料 197775 字符（约 198 面）、12 模块 + 科目层 + 附录四件，模块件套率 100%；视觉门禁 V1–V14 全 PASS（三色覆盖 100%、最长纯文本 1 行、Callout/展开/表格密度达标、导出兼容通过）；答案位置 X1 各字母 20%、X7 PASS、X10 PASS。"
+  },
+  {
+   "id": "7",
+   "name": "机制链完整性",
+   "weight": 8,
+   "critical": false,
+   "score": 4.5,
+   "evidence": "掌握级卡均含「🧬 第一性原理」段（detail 门禁 first 槽位 1.0）；模块内配 ASCII 因果链与「病理生理 → 临床表现 → 处理」顺序；例：骨筋膜室压力升高的灌注压公式链、绞窄性肠梗阻的闭袢压力链。"
+  },
+  {
+   "id": "8",
+   "name": "鉴别诊断完整性",
+   "weight": 8,
+   "critical": false,
+   "score": 4.6,
+   "evidence": "附录二「易混鉴别速查」16 行；模块内鉴别表覆盖斜疝 vs 直疝 vs 股疝、乳腺良恶性、结石部位对应疼痛、前尿道 vs 后尿道、骨巨细胞瘤 vs 骨肉瘤等教师高频对比项；A2/X 型题均带 differential 概念字段。"
+  },
+  {
+   "id": "9",
+   "name": "诊断路径完整性",
+   "weight": 8,
+   "critical": false,
+   "score": 4.5,
+   "evidence": "附录一「首选速查」37 行按疾病给首选检查；模块内案例题按「病史 → 查体 → 首选影像/化验 → 确诊」顺序书写；教材页码随每张卡与每题给出，便于回查原文。"
+  },
+  {
+   "id": "10",
+   "name": "治疗路径完整性",
+   "weight": 8,
+   "critical": false,
+   "score": 4.6,
+   "evidence": "附录三「关键数值与时限」20 行（如胸腔引流 >200ml/h 持续 3 小时、骨筋膜室 >30mmHg、清创 6～8 小时、术后 1～3 天低钙）；术式选择与禁忌按教材口径写入卡片，未引入教材外方案。"
+  },
+  {
+   "id": "11",
+   "name": "案例迁移",
+   "weight": 8,
+   "critical": false,
+   "score": 4.4,
+   "evidence": "A2 病例题 80 道（占 26.7%），覆盖胸外伤、急腹症、泌尿损伤、骨科创伤等场景；附录四给出病例分析题六大高频方向的答题骨架。扣分点：情景型题干仍以单病种为主线，跨病种综合病例较少。"
+  },
+  {
+   "id": "12",
+   "name": "自测与答案",
+   "weight": 8,
+   "critical": false,
+   "score": 4.8,
+   "evidence": "全书 140 处主动回忆填空（答案以《》就地包裹，遮住即可自测），12 模块各 ≥8 处；题型答案与解析一一对位（explanation 逐项行与 per_option 逐字一致 1235/1235 处）。"
+  }
+ ],
+ "pass_threshold": 3.8,
+ "critical_min": 3.5
+}

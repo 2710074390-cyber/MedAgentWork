@@ -306,8 +306,20 @@ def _quota_shortfall_ok(status, plan):
         return False, 'quota_status 缺失'
     state = str(status.get('status') or '')
     reason = str(status.get('reason') or '')
+    # HC-22 原文把 disabled 与 met/reduced/cancelled/deferred 并列为合法取值（disabled = 配额为 0）。
+    # 配额为 0 的族本来就没有「占比达标」这件事，只能记 disabled；原实现要求
+    # reduced/cancelled/deferred，等于把所有「本批不取这一族真题」的批次在终审一律拦死
+    # （batch055 用户裁定执医族 0 题、原创补齐，2026-12-18）。这里按 requested==0 放行并原样记录。
+    if state == 'disabled':
+        try:
+            requested = int(status.get('requested'))
+        except (TypeError, ValueError):
+            return False, 'disabled 但 requested 缺失或非整数'
+        if requested != 0:
+            return False, f'disabled 但 requested={requested}（应为 0）'
+        return True, 'disabled（配额为 0，用户裁定该族不落位）'
     if state not in ('reduced', 'cancelled', 'deferred'):
-        return False, f'status={state or "空"}（需 reduced/cancelled/deferred）'
+        return False, f'status={state or "空"}（需 reduced/cancelled/deferred/disabled）'
     if not reason:
         return False, 'reason 缺失'
     try:

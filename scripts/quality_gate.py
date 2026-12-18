@@ -265,7 +265,13 @@ def derive_batch_defaults(args) -> None:
     if str(args.review) == str(DEFAULT_REVIEW):
         subject = _batch_subject(batch)
         products = infer_batch_products(batch)
-        if "review_material" in products and subject:
+        # 2026-12-18: 先认本批交付副本（最终产物/<batch>/*主复习资料*.md）。
+        # 同一科目常有「教学计划版」与「教师重点版」两份，按 subject rglob 排序会误绑旧母本
+        # （batch055 实测：绑到 教学计划版，85 卡/32022 字符，评分卡与详情门禁全判错文档）。
+        own = sorted(final_dir.glob("*主复习资料*.md")) if final_dir.is_dir() else []
+        if own:
+            args.review = str(own[0])
+        elif "review_material" in products and subject:
             review_dir = BASE / "复习资料"
             # 默认路径已指向本科目教师重点版时保留，避免被同名教学计划版抢占。
             if subject in str(DEFAULT_REVIEW):

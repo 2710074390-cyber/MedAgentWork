@@ -1,0 +1,478 @@
+[
+ {
+  "id": "batch055-Q028",
+  "module": "M02",
+  "type": "A1",
+  "topic": "甲状腺癌分型",
+  "stem": "甲状腺癌中最常见的病理类型是",
+  "answer": "C",
+  "answer_text": "乳头状癌",
+  "key_takeaway_now": "甲状腺癌：乳头状最多、预后最好；未分化最恶。",
+  "source_quote_now": "乳头状癌",
+  "source_page": "P89",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q029",
+  "module": "M02",
+  "type": "A1",
+  "topic": "乳腺疾病鉴别",
+  "stem": "下列关于乳腺疾病的叙述, 错误的是",
+  "answer": "D",
+  "answer_text": "乳腺纤维瘤为良性肿物,无恶变可能",
+  "key_takeaway_now": "纤维瘤也有肉瘤变可能，别说绝对良性。",
+  "source_quote_now": "是青年女性常见的乳房良性肿瘤",
+  "source_page": "P247",
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q030",
+  "module": "M02",
+  "type": "A1",
+  "topic": "妊娠期甲亢处理",
+  "stem": "女性,30岁,妊娠6周发生甲状腺机能亢进,甲状腺肿大伴有局部压迫症状,选择下列哪项治疗最恰当?",
+  "answer": "B",
+  "answer_text": "不终止妊娠,手术治疗",
+  "key_takeaway_now": "妊娠甲亢伴压迫：不终止妊娠，直接手术。",
+  "source_quote_now": "手术治疗",
+  "source_page": "P3",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q031",
+  "module": "M02",
+  "type": "A1",
+  "topic": "甲状腺结节良恶性判断",
+  "stem": "甲状腺单发结节最应警惕恶性的年龄段为",
+  "answer": "E",
+  "answer_text": "儿童",
+  "key_takeaway_now": "儿童单发甲状腺结节，一半是恶性。",
+  "source_quote_now": "儿童",
+  "source_page": "P-25",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q032",
+  "module": "M02",
+  "type": "A1",
+  "topic": "低钙血症病因",
+  "stem": "引起低钙血症的外科疾病中,不包括下述哪一种?",
+  "answer": "B",
+  "answer_text": "骨转移性癌",
+  "key_takeaway_now": "骨转移癌是高钙，不是低钙。",
+  "source_quote_now": "低钙血症",
+  "source_page": "P18",
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q033",
+  "module": "M02",
+  "type": "A1",
+  "topic": "乳腺囊性增生病",
+  "stem": "乳腺囊性增生病的主要处理措施是",
+  "answer": "D",
+  "answer_text": "定期复查",
+  "key_takeaway_now": "乳腺囊性增生：定期复查为主。",
+  "source_quote_now": "定期复查",
+  "source_page": "P280",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q034",
+  "module": "M02",
+  "type": "A2",
+  "topic": "甲状腺手术神经损伤",
+  "stem": "女，45岁。甲状腺乳头状癌行甲状腺全切加中央区淋巴结清扫，术后第2天出现声音嘶哑，无呼吸困难。最可能损伤的神经是",
+  "answer": "E",
+  "answer_text": "一侧喉返神经",
+  "key_takeaway_now": "声音嘶哑=喉返神经；饮水呛咳=喉上神经内支。",
+  "source_quote_now": "喉返神经损伤",
+  "source_page": "P236",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q035",
+  "module": "M02",
+  "type": "A2",
+  "topic": "甲状腺手术神经损伤",
+  "stem": "女，38岁。甲状腺次全切除术后第1天饮水时出现呛咳，声音无明显嘶哑。最可能损伤的是",
+  "answer": "C",
+  "answer_text": "喉上神经内支",
+  "key_takeaway_now": "饮水呛咳=喉上神经内支损伤。",
+  "source_quote_now": "喉上神经",
+  "source_page": "P233",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q036",
+  "module": "M02",
+  "type": "A2",
+  "topic": "乳腺癌体征机制",
+  "stem": "女，52岁。发现右乳无痛性肿块3个月。查体：右乳外上象限可触及2cm质硬肿块，边界不清，活动度差，表面皮肤呈橘皮样改变。橘皮样改变的原因是",
+  "answer": "B",
+  "answer_text": "癌细胞阻塞皮下淋巴管致淋巴回流受阻",
+  "key_takeaway_now": "橘皮=淋巴管堵塞；酒窝=Cooper韧带缩短。",
+  "source_quote_now": "橘皮样",
+  "source_page": "P246",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q037",
+  "module": "M02",
+  "type": "A2",
+  "topic": "乳腺癌临床表现",
+  "stem": "女，48岁。洗澡时发现左乳外上象限一无痛性肿块，查体见肿块表面皮肤局部凹陷，似酒窝。该体征提示",
+  "answer": "B",
+  "answer_text": "癌肿侵犯Cooper韧带致其缩短",
+  "key_takeaway_now": "无痛肿块+酒窝征，先想乳腺癌。",
+  "source_quote_now": "Cooper韧带",
+  "source_page": "P245",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q038",
+  "module": "M02",
+  "type": "A2",
+  "topic": "甲状旁腺损伤与低钙血症",
+  "stem": "女，48岁。甲状腺乳头状癌行甲状腺全切除加中央区淋巴结清扫，术后第2天出现口周及双手指端针刺样麻木，继而双手搐搦。查体：Chvostek 征阳性。最可能的原因是",
+  "answer": "A",
+  "answer_text": "术中误切或挫伤甲状旁腺致血钙降低",
+  "key_takeaway_now": "甲状腺术后1～3天手足搐搦，先想甲状旁腺。",
+  "source_quote_now": "手术时误切或挫伤甲状旁腺、血供受损等均可引起甲状旁腺功能减退",
+  "source_page": "P236",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q039",
+  "module": "M02",
+  "type": "B1",
+  "topic": "甲状腺癌分型",
+  "stem": "患者，女，35岁，甲状腺结节穿刺提示乳头状癌。该类型甲状腺癌的特点是",
+  "answer": "A",
+  "answer_text": "最常见，恶性程度低，预后好",
+  "key_takeaway_now": "乳头状：最常见、预后最好。",
+  "source_quote_now": "乳头状癌",
+  "source_page": "P89",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q040",
+  "module": "M02",
+  "type": "B1",
+  "topic": "甲状腺癌分型",
+  "stem": "患者，女，50岁，甲状腺结节穿刺提示髓样癌。该类型甲状腺癌的特点是",
+  "answer": "A",
+  "answer_text": "来源于滤泡旁C细胞，可分泌降钙素",
+  "key_takeaway_now": "髓样癌=滤泡旁C细胞+降钙素。",
+  "source_quote_now": "髓样癌 来源于滤泡旁细胞（C 细胞），可分泌降钙素",
+  "source_page": "P237",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q041",
+  "module": "M02",
+  "type": "判断",
+  "topic": "甲状腺癌预后",
+  "stem": "甲状腺乳头状癌恶性程度低，预后较好。",
+  "answer": "A",
+  "answer_text": "正确",
+  "key_takeaway_now": "乳头状癌预后最好。",
+  "source_quote_now": "乳头状癌",
+  "source_page": "P89",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q042",
+  "module": "M02",
+  "type": "判断",
+  "topic": "甲状腺癌分型",
+  "stem": "甲状腺髓样癌来源于甲状腺滤泡上皮细胞。",
+  "answer": "B",
+  "answer_text": "错误",
+  "key_takeaway_now": "髓样癌来自C细胞，不是滤泡上皮。",
+  "source_quote_now": "髓样癌 来源于滤泡旁细胞（C 细胞），可分泌降钙素",
+  "source_page": "P237",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q043",
+  "module": "M02",
+  "type": "判断",
+  "topic": "乳腺癌体征机制",
+  "stem": "乳腺癌橘皮样改变是癌细胞阻塞皮下淋巴管、淋巴回流受阻所致。",
+  "answer": "A",
+  "answer_text": "正确",
+  "key_takeaway_now": "橘皮=淋巴回流受阻。",
+  "source_quote_now": "橘皮样",
+  "source_page": "P246",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q044",
+  "module": "M02",
+  "type": "X",
+  "topic": "乳腺囊性增生病",
+  "stem": "乳腺囊性增生病的特点有",
+  "answer": "ABD",
+  "answer_text": "",
+  "key_takeaway_now": "乳腺囊性增生：痛+颗粒样肿块，定期复查。",
+  "source_quote_now": "乳腺囊性增生病",
+  "source_page": "P247",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q045",
+  "module": "M02",
+  "type": "X",
+  "topic": "乳头内陷鉴别",
+  "stem": "下列乳腺疾病中, 可出现乳头内陷的有",
+  "answer": "ACD",
+  "answer_text": "",
+  "key_takeaway_now": "乳头内陷：癌、浆细胞性乳腺炎、派杰病。",
+  "source_quote_now": "乳头内陷",
+  "source_page": "P249",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q046",
+  "module": "M02",
+  "type": "X",
+  "topic": "甲状旁腺损伤",
+  "stem": "甲状腺手术时不慎将甲状旁腺切除后可出现",
+  "answer": "ABD",
+  "answer_text": "",
+  "key_takeaway_now": "甲旁腺损伤：低钙、高磷、手足抽搐。",
+  "source_quote_now": "手足抽搐",
+  "source_page": "P16",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q047",
+  "module": "M02",
+  "type": "X",
+  "topic": "急性乳腺炎处理",
+  "stem": "急性乳腺炎脓肿形成切开引流时应注意",
+  "answer": "ABCD",
+  "answer_text": "",
+  "key_takeaway_now": "乳腺脓肿：放射状、低位、打通间隔、对口引流。",
+  "source_quote_now": "放射状切口",
+  "source_page": "P248",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ }
+]

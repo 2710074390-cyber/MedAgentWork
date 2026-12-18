@@ -1,0 +1,1945 @@
+{
+  "batch": "batch055",
+  "subject": "外科学",
+  "target": 300,
+  "keypoints_file": "输入素材\\大四上\\外科学\\外科学（二）_教师重点_锚定清单_20261218.md",
+  "blueprint_file": "中间产物\\batch055\\出题蓝图_batch055.md",
+  "quotas": {
+    "kaoyan": 75,
+    "zhiyi": 0
+  },
+  "quota_policy": {
+    "family": "kaoyan / zhiyi",
+    "zhiyi_tiers": [
+      "zhiyi_pdf（历年真题 PDF）",
+      "zhiyi（CMExam 题库补位）"
+    ],
+    "shortfall": "reduced=按可用量减量；cancelled=无候选取消配额；deferred=候选存在但人类专属核验未完成（HC-28）；均由原创补齐，禁止无关题凑数",
+    "zhiyi_reason": "执业医师族本批不落位：教师重点 118 条与外科学（二）卷面结构已由考研族 25% + 原创补齐；执医题源与本批考点重复度高、无可避免重题，用户裁定只取考研族 75 题。",
+    "kaoyan_filter": "只选题库标为「外科学」的真题；按 118 条教师重点逐条做疾病关键词匹配（每条最多 2 题），并剔除题干含生理学/生化/内科特征词的条目；全库考研 = spec_ky 66 + m01/m02 内嵌 9 = 75。"
+  },
+  "counts": {
+    "selected": 75,
+    "kaoyan": 75,
+    "zhiyi": 0,
+    "zhiyi_pdf": 0,
+    "zhiyi_cmexam": 0,
+    "remaining_slots": 225,
+    "selected_total": 66,
+    "by_type": {
+      "A1": 55,
+      "X": 11
+    },
+    "by_module": {
+      "M01": 4,
+      "M02": 1,
+      "M03": 6,
+      "M04": 5,
+      "M05": 6,
+      "M06": 10,
+      "M07": 6,
+      "M08": 4,
+      "M09": 1,
+      "M10": 5,
+      "M11": 1,
+      "M12": 17
+    }
+  },
+  "quota_status": {
+    "kaoyan": {
+      "requested": 75,
+      "selected": 75,
+      "available": 736,
+      "effective_quota": 75,
+      "status": "met",
+      "reason": "",
+      "ratio_of_target": 0.25,
+      "note": "spec_ky 66 + m01/m02 内嵌 9 = 75（占 300 题的 25%，用户裁定 75 而非 100）"
+    },
+    "zhiyi": {
+      "requested": 0,
+      "selected": 0,
+      "available": 823,
+      "effective_quota": 0,
+      "status": "disabled",
+      "reason": "user_ruling_no_zhiyi",
+      "ratio_of_target": 0.0,
+      "note": "用户裁定本批只取考研族 75 题，执医族不落位（题源与教师重点重复度高，必然撞题）"
+    }
+  },
+  "tier_status": {
+    "pdf": {
+      "selected": 0,
+      "available": 736,
+      "requested": 0,
+      "role": "primary"
+    },
+    "cmexam": {
+      "selected": 0,
+      "role": "fallback"
+    }
+  },
+  "keypoint_coverage": {
+    "total": 118,
+    "covered_by_plan": 47,
+    "uncovered": [
+      "第100条",
+      "第101条",
+      "第102条",
+      "第103条",
+      "第104条",
+      "第105条",
+      "第106条",
+      "第107条",
+      "第108条",
+      "第109条",
+      "第10条",
+      "第110条",
+      "第111条",
+      "第113条",
+      "第115条",
+      "第116条",
+      "第118条",
+      "第11条",
+      "第12条",
+      "第22条",
+      "第23条",
+      "第25条",
+      "第34条",
+      "第35条",
+      "第36条",
+      "第40条",
+      "第46条",
+      "第49条",
+      "第50条",
+      "第51条",
+      "第52条",
+      "第53条",
+      "第54条",
+      "第55条",
+      "第56条",
+      "第57条",
+      "第58条",
+      "第59条",
+      "第60条",
+      "第61条",
+      "第63条",
+      "第64条",
+      "第65条",
+      "第66条",
+      "第67条",
+      "第68条",
+      "第69条",
+      "第6条",
+      "第72条",
+      "第73条",
+      "第75条",
+      "第76条",
+      "第77条",
+      "第79条",
+      "第7条",
+      "第80条",
+      "第81条",
+      "第82条",
+      "第83条",
+      "第84条",
+      "第85条",
+      "第86条",
+      "第88条",
+      "第89条",
+      "第8条",
+      "第90条",
+      "第91条",
+      "第92条",
+      "第93条",
+      "第99条",
+      "第9条"
+    ]
+  },
+  "modules": [
+    {
+      "module_id": "M01",
+      "name": "胸部外科疾病（肋骨骨折/气胸/血胸/肺癌/食管癌/纵隔肿瘤）",
+      "target": 30,
+      "selected": 30,
+      "keypoints": [
+        "第1条",
+        "第2条",
+        "第3条",
+        "第4条",
+        "第5条",
+        "第6条",
+        "第7条",
+        "第8条",
+        "第9条",
+        "第10条",
+        "第11条",
+        "第12条",
+        "第18条",
+        "第25条",
+        "第28条",
+        "第43条",
+        "第54条",
+        "第68条",
+        "第69条",
+        "第70条",
+        "第71条",
+        "第73条",
+        "第74条",
+        "第78条",
+        "第79条",
+        "第82条",
+        "第87条",
+        "第94条",
+        "第95条",
+        "第96条",
+        "第97条",
+        "第98条",
+        "第111条",
+        "第112条",
+        "第113条",
+        "第114条",
+        "第116条",
+        "第117条"
+      ]
+    },
+    {
+      "module_id": "M02",
+      "name": "甲状腺乳腺疾病（甲状腺癌/喉返神经/喉上神经/甲旁减/乳腺癌）",
+      "target": 20,
+      "selected": 17,
+      "keypoints": [
+        "第13条",
+        "第14条",
+        "第15条",
+        "第16条",
+        "第17条",
+        "第19条",
+        "第20条"
+      ]
+    },
+    {
+      "module_id": "M03",
+      "name": "腹外疝（腹股沟管/斜疝/直疝/股疝/Richter/Littre/滑动疝）",
+      "target": 13,
+      "selected": 4,
+      "keypoints": [
+        "第21条",
+        "第22条",
+        "第23条",
+        "第24条"
+      ]
+    },
+    {
+      "module_id": "M04",
+      "name": "急性腹膜炎与腹腔脓肿（继发性腹膜炎/盆腔脓肿/膈下脓肿）",
+      "target": 10,
+      "selected": 6,
+      "keypoints": [
+        "第26条",
+        "第27条",
+        "第29条"
+      ]
+    },
+    {
+      "module_id": "M05",
+      "name": "胃十二指肠疾病（溃疡/穿孔/出血/幽门梗阻/胃癌/Borrmann/倾倒综合征）",
+      "target": 20,
+      "selected": 12,
+      "keypoints": [
+        "第30条",
+        "第31条",
+        "第32条",
+        "第33条",
+        "第34条",
+        "第35条",
+        "第36条",
+        "第37条",
+        "第62条"
+      ]
+    },
+    {
+      "module_id": "M06",
+      "name": "小肠阑尾结直肠肛管疾病（肠梗阻/肠扭转/阑尾炎/结肠癌/直肠癌/肛裂/内痔/肛管直肠环）",
+      "target": 33,
+      "selected": 6,
+      "keypoints": [
+        "第38条",
+        "第39条",
+        "第40条",
+        "第41条",
+        "第42条",
+        "第44条",
+        "第45条",
+        "第46条",
+        "第47条",
+        "第48条",
+        "第49条",
+        "第50条"
+      ]
+    },
+    {
+      "module_id": "M07",
+      "name": "肝胆外科（肝脓肿/肝癌/Calot三角/胆囊结石/胆囊炎/AOSC/门脉高压）",
+      "target": 31,
+      "selected": 0,
+      "keypoints": [
+        "第51条",
+        "第52条",
+        "第53条",
+        "第55条",
+        "第56条",
+        "第57条",
+        "第58条",
+        "第59条",
+        "第60条",
+        "第61条"
+      ]
+    },
+    {
+      "module_id": "M08",
+      "name": "胰腺疾病（急性胰腺炎/淀粉酶/重症胰腺炎/胰头癌/Whipple）",
+      "target": 13,
+      "selected": 0,
+      "keypoints": [
+        "第63条",
+        "第64条",
+        "第65条",
+        "第66条",
+        "第67条"
+      ]
+    },
+    {
+      "module_id": "M09",
+      "name": "周围血管疾病（Buerger病/DVT/肺栓塞/5P征）",
+      "target": 18,
+      "selected": 0,
+      "keypoints": [
+        "第72条"
+      ]
+    },
+    {
+      "module_id": "M10",
+      "name": "泌尿男生殖系外科（肾损伤/尿道损伤/尿感/结石/肿瘤/BPH/PSA/隐睾）",
+      "target": 38,
+      "selected": 0,
+      "keypoints": [
+        "第75条",
+        "第76条",
+        "第77条",
+        "第80条",
+        "第81条",
+        "第83条",
+        "第84条",
+        "第85条",
+        "第86条",
+        "第88条",
+        "第89条",
+        "第110条"
+      ]
+    },
+    {
+      "module_id": "M11",
+      "name": "神经外科基础（硬膜外血肿/硬膜下血肿/脑脊液漏/降颅压）",
+      "target": 10,
+      "selected": 0,
+      "keypoints": [
+        "第90条",
+        "第91条",
+        "第92条",
+        "第93条"
+      ]
+    },
+    {
+      "module_id": "M12",
+      "name": "骨科（骨折总论/Colles/髁上/股骨颈/骨盆/脱位/骨筋膜室/骨髓炎/骨肿瘤/脊柱）",
+      "target": 64,
+      "selected": 0,
+      "keypoints": [
+        "第99条",
+        "第100条",
+        "第101条",
+        "第102条",
+        "第103条",
+        "第104条",
+        "第105条",
+        "第106条",
+        "第107条",
+        "第108条",
+        "第109条",
+        "第115条",
+        "第118条"
+      ]
+    }
+  ],
+  "selected": [
+    {
+      "id": "GS-1996-064",
+      "gs_id": "GS-1996-064",
+      "year": 1996,
+      "question_no": 64,
+      "question_type": "A1",
+      "module": "M01",
+      "answer": "B",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2002-075",
+      "gs_id": "GS-2002-075",
+      "year": 2002,
+      "question_no": 75,
+      "question_type": "A1",
+      "module": "M01",
+      "answer": "E",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2005-093",
+      "gs_id": "GS-2005-093",
+      "year": 2005,
+      "question_no": 93,
+      "question_type": "A1",
+      "module": "M01",
+      "answer": "B",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2023-165",
+      "gs_id": "GS-2023-165",
+      "year": 2023,
+      "question_no": 165,
+      "question_type": "X",
+      "module": "M01",
+      "answer": "ACD",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2008-175",
+      "gs_id": "GS-2008-175",
+      "year": 2008,
+      "question_no": 175,
+      "question_type": "X",
+      "module": "M02",
+      "answer": "AB",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1995-090",
+      "gs_id": "GS-1995-090",
+      "year": 1995,
+      "question_no": 90,
+      "question_type": "A1",
+      "module": "M03",
+      "answer": "E",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1998-082",
+      "gs_id": "GS-1998-082",
+      "year": 1998,
+      "question_no": 82,
+      "question_type": "A1",
+      "module": "M03",
+      "answer": "C",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1999-087",
+      "gs_id": "GS-1999-087",
+      "year": 1999,
+      "question_no": 87,
+      "question_type": "A1",
+      "module": "M03",
+      "answer": "D",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2002-083",
+      "gs_id": "GS-2002-083",
+      "year": 2002,
+      "question_no": 83,
+      "question_type": "A1",
+      "module": "M03",
+      "answer": "B",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2004-082",
+      "gs_id": "GS-2004-082",
+      "year": 2004,
+      "question_no": 82,
+      "question_type": "A1",
+      "module": "M03",
+      "answer": "D",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2005-098",
+      "gs_id": "GS-2005-098",
+      "year": 2005,
+      "question_no": 98,
+      "question_type": "A1",
+      "module": "M03",
+      "answer": "D",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1997-079",
+      "gs_id": "GS-1997-079",
+      "year": 1997,
+      "question_no": 79,
+      "question_type": "A1",
+      "module": "M04",
+      "answer": "C",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1998-086",
+      "gs_id": "GS-1998-086",
+      "year": 1998,
+      "question_no": 86,
+      "question_type": "A1",
+      "module": "M04",
+      "answer": "B",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2002-084",
+      "gs_id": "GS-2002-084",
+      "year": 2002,
+      "question_no": 84,
+      "question_type": "A1",
+      "module": "M04",
+      "answer": "A",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2002-087",
+      "gs_id": "GS-2002-087",
+      "year": 2002,
+      "question_no": 87,
+      "question_type": "A1",
+      "module": "M04",
+      "answer": "C",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2006-091",
+      "gs_id": "GS-2006-091",
+      "year": 2006,
+      "question_no": 91,
+      "question_type": "A1",
+      "module": "M04",
+      "answer": "E",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1997-050",
+      "gs_id": "GS-1997-050",
+      "year": 1997,
+      "question_no": 50,
+      "question_type": "A1",
+      "module": "M05",
+      "answer": "B",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1997-090",
+      "gs_id": "GS-1997-090",
+      "year": 1997,
+      "question_no": 90,
+      "question_type": "A1",
+      "module": "M05",
+      "answer": "E",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1998-075",
+      "gs_id": "GS-1998-075",
+      "year": 1998,
+      "question_no": 75,
+      "question_type": "A1",
+      "module": "M05",
+      "answer": "C",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1998-085",
+      "gs_id": "GS-1998-085",
+      "year": 1998,
+      "question_no": 85,
+      "question_type": "A1",
+      "module": "M05",
+      "answer": "D",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1999-077",
+      "gs_id": "GS-1999-077",
+      "year": 1999,
+      "question_no": 77,
+      "question_type": "A1",
+      "module": "M05",
+      "answer": "E",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2008-177",
+      "gs_id": "GS-2008-177",
+      "year": 2008,
+      "question_no": 177,
+      "question_type": "X",
+      "module": "M05",
+      "answer": "ABD",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1994-092",
+      "gs_id": "GS-1994-092",
+      "year": 1994,
+      "question_no": 92,
+      "question_type": "A1",
+      "module": "M06",
+      "answer": "D",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1997-087",
+      "gs_id": "GS-1997-087",
+      "year": 1997,
+      "question_no": 87,
+      "question_type": "A1",
+      "module": "M06",
+      "answer": "D",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1998-072",
+      "gs_id": "GS-1998-072",
+      "year": 1998,
+      "question_no": 72,
+      "question_type": "A1",
+      "module": "M06",
+      "answer": "C",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1998-076",
+      "gs_id": "GS-1998-076",
+      "year": 1998,
+      "question_no": 76,
+      "question_type": "A1",
+      "module": "M06",
+      "answer": "C",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1999-089",
+      "gs_id": "GS-1999-089",
+      "year": 1999,
+      "question_no": 89,
+      "question_type": "A1",
+      "module": "M06",
+      "answer": "E",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2000-086",
+      "gs_id": "GS-2000-086",
+      "year": 2000,
+      "question_no": 86,
+      "question_type": "A1",
+      "module": "M06",
+      "answer": "A",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2002-086",
+      "gs_id": "GS-2002-086",
+      "year": 2002,
+      "question_no": 86,
+      "question_type": "A1",
+      "module": "M06",
+      "answer": "A",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2005-100",
+      "gs_id": "GS-2005-100",
+      "year": 2005,
+      "question_no": 100,
+      "question_type": "A1",
+      "module": "M06",
+      "answer": "B",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2008-178",
+      "gs_id": "GS-2008-178",
+      "year": 2008,
+      "question_no": 178,
+      "question_type": "X",
+      "module": "M06",
+      "answer": "BC",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2023-163",
+      "gs_id": "GS-2023-163",
+      "year": 2023,
+      "question_no": 163,
+      "question_type": "X",
+      "module": "M06",
+      "answer": "BC",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1994-080",
+      "gs_id": "GS-1994-080",
+      "year": 1994,
+      "question_no": 80,
+      "question_type": "A1",
+      "module": "M07",
+      "answer": "B",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2002-088",
+      "gs_id": "GS-2002-088",
+      "year": 2002,
+      "question_no": 88,
+      "question_type": "A1",
+      "module": "M07",
+      "answer": "E",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2003-089",
+      "gs_id": "GS-2003-089",
+      "year": 2003,
+      "question_no": 89,
+      "question_type": "A1",
+      "module": "M07",
+      "answer": "D",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2015-178",
+      "gs_id": "GS-2015-178",
+      "year": 2015,
+      "question_no": 178,
+      "question_type": "X",
+      "module": "M07",
+      "answer": "ACD",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2021-148",
+      "gs_id": "GS-2021-148",
+      "year": 2021,
+      "question_no": 148,
+      "question_type": "X",
+      "module": "M07",
+      "answer": "BC",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2021-160",
+      "gs_id": "GS-2021-160",
+      "year": 2021,
+      "question_no": 160,
+      "question_type": "X",
+      "module": "M07",
+      "answer": "ABC",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1996-010",
+      "gs_id": "GS-1996-010",
+      "year": 1996,
+      "question_no": 10,
+      "question_type": "A1",
+      "module": "M08",
+      "answer": "E",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2004-089",
+      "gs_id": "GS-2004-089",
+      "year": 2004,
+      "question_no": 89,
+      "question_type": "A1",
+      "module": "M08",
+      "answer": "A",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2005-091",
+      "gs_id": "GS-2005-091",
+      "year": 2005,
+      "question_no": 91,
+      "question_type": "A1",
+      "module": "M08",
+      "answer": "D",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2024-156",
+      "gs_id": "GS-2024-156",
+      "year": 2024,
+      "question_no": 156,
+      "question_type": "X",
+      "module": "M08",
+      "answer": "CD",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2001-089",
+      "gs_id": "GS-2001-089",
+      "year": 2001,
+      "question_no": 89,
+      "question_type": "A1",
+      "module": "M09",
+      "answer": "C",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1996-091",
+      "gs_id": "GS-1996-091",
+      "year": 1996,
+      "question_no": 91,
+      "question_type": "A1",
+      "module": "M10",
+      "answer": "B",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2001-081",
+      "gs_id": "GS-2001-081",
+      "year": 2001,
+      "question_no": 81,
+      "question_type": "A1",
+      "module": "M10",
+      "answer": "C",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2003-067",
+      "gs_id": "GS-2003-067",
+      "year": 2003,
+      "question_no": 67,
+      "question_type": "A1",
+      "module": "M10",
+      "answer": "D",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2015-179",
+      "gs_id": "GS-2015-179",
+      "year": 2015,
+      "question_no": 179,
+      "question_type": "X",
+      "module": "M10",
+      "answer": "ABD",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2024-163",
+      "gs_id": "GS-2024-163",
+      "year": 2024,
+      "question_no": 163,
+      "question_type": "X",
+      "module": "M10",
+      "answer": "ABCD",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2004-076",
+      "gs_id": "GS-2004-076",
+      "year": 2004,
+      "question_no": 76,
+      "question_type": "A1",
+      "module": "M11",
+      "answer": "D",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1995-076",
+      "gs_id": "GS-1995-076",
+      "year": 1995,
+      "question_no": 76,
+      "question_type": "A1",
+      "module": "M12",
+      "answer": "B",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1996-077",
+      "gs_id": "GS-1996-077",
+      "year": 1996,
+      "question_no": 77,
+      "question_type": "A1",
+      "module": "M12",
+      "answer": "A",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1997-077",
+      "gs_id": "GS-1997-077",
+      "year": 1997,
+      "question_no": 77,
+      "question_type": "A1",
+      "module": "M12",
+      "answer": "B",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1999-076",
+      "gs_id": "GS-1999-076",
+      "year": 1999,
+      "question_no": 76,
+      "question_type": "A1",
+      "module": "M12",
+      "answer": "D",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-1999-042",
+      "gs_id": "GS-1999-042",
+      "year": 1999,
+      "question_no": 42,
+      "question_type": "A1",
+      "module": "M12",
+      "answer": "D",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2001-091",
+      "gs_id": "GS-2001-091",
+      "year": 2001,
+      "question_no": 91,
+      "question_type": "A1",
+      "module": "M12",
+      "answer": "C",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2002-092",
+      "gs_id": "GS-2002-092",
+      "year": 2002,
+      "question_no": 92,
+      "question_type": "A1",
+      "module": "M12",
+      "answer": "E",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2002-091",
+      "gs_id": "GS-2002-091",
+      "year": 2002,
+      "question_no": 91,
+      "question_type": "A1",
+      "module": "M12",
+      "answer": "D",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2003-035",
+      "gs_id": "GS-2003-035",
+      "year": 2003,
+      "question_no": 35,
+      "question_type": "A1",
+      "module": "M12",
+      "answer": "C",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2004-043",
+      "gs_id": "GS-2004-043",
+      "year": 2004,
+      "question_no": 43,
+      "question_type": "A1",
+      "module": "M12",
+      "answer": "E",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2005-102",
+      "gs_id": "GS-2005-102",
+      "year": 2005,
+      "question_no": 102,
+      "question_type": "A1",
+      "module": "M12",
+      "answer": "D",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2005-105",
+      "gs_id": "GS-2005-105",
+      "year": 2005,
+      "question_no": 105,
+      "question_type": "A1",
+      "module": "M12",
+      "answer": "C",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2005-040",
+      "gs_id": "GS-2005-040",
+      "year": 2005,
+      "question_no": 40,
+      "question_type": "A1",
+      "module": "M12",
+      "answer": "C",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2006-037",
+      "gs_id": "GS-2006-037",
+      "year": 2006,
+      "question_no": 37,
+      "question_type": "A1",
+      "module": "M12",
+      "answer": "A",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2006-103",
+      "gs_id": "GS-2006-103",
+      "year": 2006,
+      "question_no": 103,
+      "question_type": "A1",
+      "module": "M12",
+      "answer": "C",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2006-106",
+      "gs_id": "GS-2006-106",
+      "year": 2006,
+      "question_no": 106,
+      "question_type": "A1",
+      "module": "M12",
+      "answer": "D",
+      "answer_confidence": "high",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    },
+    {
+      "id": "GS-2006-104",
+      "gs_id": "GS-2006-104",
+      "year": 2006,
+      "question_no": 104,
+      "question_type": "A1",
+      "module": "M12",
+      "answer": "E",
+      "answer_confidence": "medium",
+      "license": "public_noncommercial",
+      "family": "kaoyan",
+      "mode": "原题"
+    }
+  ],
+  "search_log": [
+    {
+      "module": "M01",
+      "keypoint": "第1条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第2条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第3条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第4条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第5条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第6条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第7条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第8条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第9条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第10条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第11条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第12条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第18条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第25条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第28条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第43条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第54条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第68条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第69条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第70条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第71条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第73条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第74条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第78条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第79条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第82条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第87条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第94条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第95条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第96条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第97条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第98条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第111条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第112条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第113条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第114条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第116条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M01",
+      "keypoint": "第117条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M02",
+      "keypoint": "第13条",
+      "queries": 3,
+      "hits": 40
+    },
+    {
+      "module": "M02",
+      "keypoint": "第14条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M02",
+      "keypoint": "第15条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M02",
+      "keypoint": "第16条",
+      "queries": 3,
+      "hits": 40
+    },
+    {
+      "module": "M02",
+      "keypoint": "第17条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M02",
+      "keypoint": "第19条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M02",
+      "keypoint": "第20条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M03",
+      "keypoint": "第21条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M03",
+      "keypoint": "第22条",
+      "queries": 1,
+      "hits": 20
+    },
+    {
+      "module": "M03",
+      "keypoint": "第23条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M03",
+      "keypoint": "第24条",
+      "queries": 2,
+      "hits": 8
+    },
+    {
+      "module": "M04",
+      "keypoint": "第26条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M04",
+      "keypoint": "第27条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M04",
+      "keypoint": "第29条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M05",
+      "keypoint": "第30条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M05",
+      "keypoint": "第31条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M05",
+      "keypoint": "第32条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M05",
+      "keypoint": "第33条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M05",
+      "keypoint": "第34条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M05",
+      "keypoint": "第35条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M05",
+      "keypoint": "第36条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M05",
+      "keypoint": "第37条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M05",
+      "keypoint": "第62条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M06",
+      "keypoint": "第38条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M06",
+      "keypoint": "第39条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M06",
+      "keypoint": "第40条",
+      "queries": 1,
+      "hits": 14
+    },
+    {
+      "module": "M06",
+      "keypoint": "第41条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M06",
+      "keypoint": "第42条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M06",
+      "keypoint": "第44条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M06",
+      "keypoint": "第45条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M06",
+      "keypoint": "第46条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M06",
+      "keypoint": "第47条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M06",
+      "keypoint": "第48条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M06",
+      "keypoint": "第49条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M06",
+      "keypoint": "第50条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M07",
+      "keypoint": "第51条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M07",
+      "keypoint": "第52条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M07",
+      "keypoint": "第53条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M07",
+      "keypoint": "第55条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M07",
+      "keypoint": "第56条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M07",
+      "keypoint": "第57条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M07",
+      "keypoint": "第58条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M07",
+      "keypoint": "第59条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M07",
+      "keypoint": "第60条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M07",
+      "keypoint": "第61条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M08",
+      "keypoint": "第63条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M08",
+      "keypoint": "第64条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M08",
+      "keypoint": "第65条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M08",
+      "keypoint": "第66条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M08",
+      "keypoint": "第67条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M09",
+      "keypoint": "第72条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M10",
+      "keypoint": "第75条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M10",
+      "keypoint": "第76条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M10",
+      "keypoint": "第77条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M10",
+      "keypoint": "第80条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M10",
+      "keypoint": "第81条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M10",
+      "keypoint": "第83条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M10",
+      "keypoint": "第84条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M10",
+      "keypoint": "第85条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M10",
+      "keypoint": "第86条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M10",
+      "keypoint": "第88条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M10",
+      "keypoint": "第89条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M10",
+      "keypoint": "第110条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M11",
+      "keypoint": "第90条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M11",
+      "keypoint": "第91条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M11",
+      "keypoint": "第92条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M11",
+      "keypoint": "第93条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M12",
+      "keypoint": "第99条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M12",
+      "keypoint": "第100条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M12",
+      "keypoint": "第101条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M12",
+      "keypoint": "第102条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M12",
+      "keypoint": "第103条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M12",
+      "keypoint": "第104条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M12",
+      "keypoint": "第105条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M12",
+      "keypoint": "第106条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M12",
+      "keypoint": "第107条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M12",
+      "keypoint": "第108条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M12",
+      "keypoint": "第109条",
+      "queries": 2,
+      "hits": 40
+    },
+    {
+      "module": "M12",
+      "keypoint": "第115条",
+      "queries": 1,
+      "hits": 40
+    },
+    {
+      "module": "M12",
+      "keypoint": "第118条",
+      "queries": 1,
+      "hits": 40
+    }
+  ]
+}

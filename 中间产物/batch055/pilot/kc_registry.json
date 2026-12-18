@@ -1,0 +1,3255 @@
+{
+  "schema_version": 1,
+  "subject": "WAIKE",
+  "batch": "batch055",
+  "generated_at": "2026-12-18T22:14:18",
+  "cards": [
+    {
+      "kc_id": "WAIKE:K-M01-001",
+      "display_id": "K-M01-001",
+      "subject": "WAIKE",
+      "module": "M01",
+      "title": "肋骨骨折好发部位",
+      "keypoints": [
+        1
+      ],
+      "question_ids": [
+        "batch055-Q001",
+        "batch055-Q020"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        257
+      ],
+      "review_anchor": "L135",
+      "content_chars": 1479,
+      "blueprint_weight": 8,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M01-002",
+      "display_id": "K-M01-002",
+      "subject": "WAIKE",
+      "module": "M01",
+      "title": "多根多处肋骨骨折与反常呼吸",
+      "keypoints": [
+        2
+      ],
+      "question_ids": [
+        "batch055-Q002"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        257
+      ],
+      "review_anchor": "L160",
+      "content_chars": 1522,
+      "blueprint_weight": 8,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M01-003",
+      "display_id": "K-M01-003",
+      "subject": "WAIKE",
+      "module": "M01",
+      "title": "肋骨骨折急救与处理原则",
+      "keypoints": [
+        3
+      ],
+      "question_ids": [],
+      "secondary_question_ids": [],
+      "source_pages": [
+        257
+      ],
+      "review_anchor": "L184",
+      "content_chars": 954,
+      "blueprint_weight": 8,
+      "status": "content_only",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M01-004",
+      "display_id": "K-M01-004",
+      "subject": "WAIKE",
+      "module": "M01",
+      "title": "气胸分类：闭合性、开放性、张力性特点与急救",
+      "keypoints": [
+        4
+      ],
+      "question_ids": [
+        "batch055-Q003",
+        "batch055-Q004",
+        "batch055-Q010",
+        "batch055-Q011",
+        "batch055-Q012",
+        "batch055-Q013",
+        "batch055-Q018",
+        "batch055-Q019",
+        "batch055-Q021",
+        "batch055-Q022"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        258,
+        259
+      ],
+      "review_anchor": "L201",
+      "content_chars": 2976,
+      "blueprint_weight": 8,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M01-005",
+      "display_id": "K-M01-005",
+      "subject": "WAIKE",
+      "module": "M01",
+      "title": "进行性血胸判断标准与开胸探查指征",
+      "keypoints": [
+        5
+      ],
+      "question_ids": [
+        "batch055-Q005",
+        "batch055-Q023",
+        "batch055-Q026"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        260
+      ],
+      "review_anchor": "L234",
+      "content_chars": 2374,
+      "blueprint_weight": 8,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M01-006",
+      "display_id": "K-M01-006",
+      "subject": "WAIKE",
+      "module": "M01",
+      "title": "肺癌病理分型特点",
+      "keypoints": [
+        6
+      ],
+      "question_ids": [
+        "batch055-Q006",
+        "batch055-Q014",
+        "batch055-Q025",
+        "batch055-Q027"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        275
+      ],
+      "review_anchor": "L267",
+      "content_chars": 1783,
+      "blueprint_weight": 8,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M01-007",
+      "display_id": "K-M01-007",
+      "subject": "WAIKE",
+      "module": "M01",
+      "title": "肺癌常见临床表现",
+      "keypoints": [
+        7
+      ],
+      "question_ids": [
+        "batch055-Q017"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        275
+      ],
+      "review_anchor": "L294",
+      "content_chars": 1906,
+      "blueprint_weight": 8,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M01-008",
+      "display_id": "K-M01-008",
+      "subject": "WAIKE",
+      "module": "M01",
+      "title": "肺癌 TNM 分期基础",
+      "keypoints": [
+        8
+      ],
+      "question_ids": [],
+      "secondary_question_ids": [],
+      "source_pages": [
+        277
+      ],
+      "review_anchor": "L323",
+      "content_chars": 649,
+      "blueprint_weight": 8,
+      "status": "content_only",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M01-009",
+      "display_id": "K-M01-009",
+      "subject": "WAIKE",
+      "module": "M01",
+      "title": "食管癌病理类型",
+      "keypoints": [
+        9
+      ],
+      "question_ids": [
+        "batch055-Q007",
+        "batch055-Q024"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        282,
+        284
+      ],
+      "review_anchor": "L334",
+      "content_chars": 1367,
+      "blueprint_weight": 8,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M01-010",
+      "display_id": "K-M01-010",
+      "subject": "WAIKE",
+      "module": "M01",
+      "title": "食管癌典型症状",
+      "keypoints": [
+        10
+      ],
+      "question_ids": [
+        "batch055-Q015"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        284
+      ],
+      "review_anchor": "L359",
+      "content_chars": 1350,
+      "blueprint_weight": 8,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M01-011",
+      "display_id": "K-M01-011",
+      "subject": "WAIKE",
+      "module": "M01",
+      "title": "食管癌好发部位",
+      "keypoints": [
+        11
+      ],
+      "question_ids": [
+        "batch055-Q008"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        282,
+        284
+      ],
+      "review_anchor": "L376",
+      "content_chars": 734,
+      "blueprint_weight": 8,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M01-012",
+      "display_id": "K-M01-012",
+      "subject": "WAIKE",
+      "module": "M01",
+      "title": "纵隔肿瘤：前纵隔、后纵隔常见类型",
+      "keypoints": [
+        12
+      ],
+      "question_ids": [
+        "batch055-Q009",
+        "batch055-Q016"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        289,
+        290,
+        291
+      ],
+      "review_anchor": "L399",
+      "content_chars": 2197,
+      "blueprint_weight": 8,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M02-001",
+      "display_id": "K-M02-001",
+      "subject": "WAIKE",
+      "module": "M02",
+      "title": "乳头状癌：最多见、预后最好的甲状腺癌",
+      "keypoints": [
+        13
+      ],
+      "question_ids": [
+        "batch055-Q028",
+        "batch055-Q031",
+        "batch055-Q039",
+        "batch055-Q041",
+        "batch055-Q048"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        237,
+        238,
+        239,
+        240
+      ],
+      "review_anchor": "L485",
+      "content_chars": 1854,
+      "blueprint_weight": 28,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M02-002",
+      "display_id": "K-M02-002",
+      "subject": "WAIKE",
+      "module": "M02",
+      "title": "滤泡状癌：血管侵犯与血行转移为主",
+      "keypoints": [
+        14
+      ],
+      "question_ids": [],
+      "secondary_question_ids": [],
+      "source_pages": [
+        237
+      ],
+      "review_anchor": "L515",
+      "content_chars": 720,
+      "blueprint_weight": 28,
+      "status": "content_only",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M02-003",
+      "display_id": "K-M02-003",
+      "subject": "WAIKE",
+      "module": "M02",
+      "title": "髓样癌：C 细胞来源、分泌降钙素",
+      "keypoints": [
+        15
+      ],
+      "question_ids": [
+        "batch055-Q040",
+        "batch055-Q042"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        237,
+        238,
+        239
+      ],
+      "review_anchor": "L534",
+      "content_chars": 618,
+      "blueprint_weight": 28,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M02-004",
+      "display_id": "K-M02-004",
+      "subject": "WAIKE",
+      "module": "M02",
+      "title": "未分化癌：预后最差的高度恶性类型",
+      "keypoints": [
+        16
+      ],
+      "question_ids": [],
+      "secondary_question_ids": [],
+      "source_pages": [
+        237,
+        238,
+        239,
+        240
+      ],
+      "review_anchor": "L547",
+      "content_chars": 1106,
+      "blueprint_weight": 28,
+      "status": "content_only",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M02-005",
+      "display_id": "K-M02-005",
+      "subject": "WAIKE",
+      "module": "M02",
+      "title": "喉返神经与喉上神经损伤：声音改变的两条通路",
+      "keypoints": [
+        17
+      ],
+      "question_ids": [
+        "batch055-Q030",
+        "batch055-Q034",
+        "batch055-Q035"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        236
+      ],
+      "review_anchor": "L565",
+      "content_chars": 1895,
+      "blueprint_weight": 28,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M02-006",
+      "display_id": "K-M02-006",
+      "subject": "WAIKE",
+      "module": "M02",
+      "title": "甲状旁腺损伤致手足抽搐：低钙血症的链条",
+      "keypoints": [
+        18
+      ],
+      "question_ids": [
+        "batch055-Q032",
+        "batch055-Q038",
+        "batch055-Q046"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        236
+      ],
+      "review_anchor": "L599",
+      "content_chars": 1090,
+      "blueprint_weight": 28,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M02-007",
+      "display_id": "K-M02-007",
+      "subject": "WAIKE",
+      "module": "M02",
+      "title": "乳腺癌橘皮样改变机制：淋巴回流障碍与真皮水肿",
+      "keypoints": [
+        19
+      ],
+      "question_ids": [
+        "batch055-Q036",
+        "batch055-Q043"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        249,
+        250
+      ],
+      "review_anchor": "L616",
+      "content_chars": 1410,
+      "blueprint_weight": 28,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M02-008",
+      "display_id": "K-M02-008",
+      "subject": "WAIKE",
+      "module": "M02",
+      "title": "乳腺癌常见临床表现：首发肿块、体征与转移",
+      "keypoints": [
+        20
+      ],
+      "question_ids": [
+        "batch055-Q029",
+        "batch055-Q033",
+        "batch055-Q037",
+        "batch055-Q044",
+        "batch055-Q045",
+        "batch055-Q047"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        248,
+        249,
+        250,
+        251
+      ],
+      "review_anchor": "L642",
+      "content_chars": 2503,
+      "blueprint_weight": 28,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M03-001",
+      "display_id": "K-M03-001",
+      "subject": "WAIKE",
+      "module": "M03",
+      "title": "腹股沟管构成与直疝三角",
+      "keypoints": [
+        21
+      ],
+      "question_ids": [
+        "batch055-Q049",
+        "batch055-Q051",
+        "batch055-Q055"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        345
+      ],
+      "review_anchor": "L738",
+      "content_chars": 1521,
+      "blueprint_weight": 24,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M03-002",
+      "display_id": "K-M03-002",
+      "subject": "WAIKE",
+      "module": "M03",
+      "title": "斜疝与直疝鉴别要点",
+      "keypoints": [
+        22
+      ],
+      "question_ids": [
+        "batch055-Q054",
+        "batch055-Q056"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        343,
+        344,
+        346,
+        347
+      ],
+      "review_anchor": "L770",
+      "content_chars": 1945,
+      "blueprint_weight": 24,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M03-003",
+      "display_id": "K-M03-003",
+      "subject": "WAIKE",
+      "module": "M03",
+      "title": "股疝：经股管突出、最易嵌顿",
+      "keypoints": [
+        23
+      ],
+      "question_ids": [
+        "batch055-Q053",
+        "batch055-Q057",
+        "batch055-Q063"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        350
+      ],
+      "review_anchor": "L810",
+      "content_chars": 1441,
+      "blueprint_weight": 24,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M03-004",
+      "display_id": "K-M03-004",
+      "subject": "WAIKE",
+      "module": "M03",
+      "title": "各类疝手术方式选择",
+      "keypoints": [
+        25
+      ],
+      "question_ids": [
+        "batch055-Q052",
+        "batch055-Q059",
+        "batch055-Q060",
+        "batch055-Q061"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        347,
+        348,
+        349
+      ],
+      "review_anchor": "L838",
+      "content_chars": 2078,
+      "blueprint_weight": 24,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M03-005",
+      "display_id": "K-M03-005",
+      "subject": "WAIKE",
+      "module": "M03",
+      "title": "Richter 疝、Littre 疝与滑动疝",
+      "keypoints": [
+        24
+      ],
+      "question_ids": [
+        "batch055-Q050",
+        "batch055-Q058",
+        "batch055-Q062",
+        "batch055-Q064"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        343,
+        346
+      ],
+      "review_anchor": "L865",
+      "content_chars": 1252,
+      "blueprint_weight": 24,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M04-001",
+      "display_id": "K-M04-001",
+      "subject": "WAIKE",
+      "module": "M04",
+      "title": "继发性腹膜炎：致病菌与常见病因",
+      "keypoints": [
+        26
+      ],
+      "question_ids": [
+        "batch055-Q065",
+        "batch055-Q066",
+        "batch055-Q070",
+        "batch055-Q074"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        363,
+        364
+      ],
+      "review_anchor": "L939",
+      "content_chars": 1846,
+      "blueprint_weight": 18,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M04-002",
+      "display_id": "K-M04-002",
+      "subject": "WAIKE",
+      "module": "M04",
+      "title": "继发性腹膜炎典型体征",
+      "keypoints": [
+        27
+      ],
+      "question_ids": [
+        "batch055-Q068",
+        "batch055-Q071"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        364,
+        365,
+        366
+      ],
+      "review_anchor": "L969",
+      "content_chars": 2217,
+      "blueprint_weight": 18,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M04-003",
+      "display_id": "K-M04-003",
+      "subject": "WAIKE",
+      "module": "M04",
+      "title": "腹腔脓肿好发部位",
+      "keypoints": [
+        28
+      ],
+      "question_ids": [
+        "batch055-Q067",
+        "batch055-Q073",
+        "batch055-Q076"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        363,
+        367,
+        368
+      ],
+      "review_anchor": "L1007",
+      "content_chars": 1874,
+      "blueprint_weight": 18,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M04-004",
+      "display_id": "K-M04-004",
+      "subject": "WAIKE",
+      "module": "M04",
+      "title": "盆腔脓肿特点",
+      "keypoints": [
+        29
+      ],
+      "question_ids": [
+        "batch055-Q069",
+        "batch055-Q072",
+        "batch055-Q075"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        368
+      ],
+      "review_anchor": "L1038",
+      "content_chars": 1181,
+      "blueprint_weight": 18,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M05-001",
+      "display_id": "K-M05-001",
+      "subject": "WAIKE",
+      "module": "M05",
+      "title": "胃、十二指肠溃疡好发部位与基本差异",
+      "keypoints": [
+        30
+      ],
+      "question_ids": [
+        "batch055-Q077",
+        "batch055-Q080",
+        "batch055-Q081",
+        "batch055-Q093"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        379
+      ],
+      "review_anchor": "L1110",
+      "content_chars": 1161,
+      "blueprint_weight": 14,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M05-002",
+      "display_id": "K-M05-002",
+      "subject": "WAIKE",
+      "module": "M05",
+      "title": "急性穿孔的临床表现与识别",
+      "keypoints": [
+        31
+      ],
+      "question_ids": [
+        "batch055-Q079",
+        "batch055-Q084",
+        "batch055-Q087"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        379,
+        380
+      ],
+      "review_anchor": "L1131",
+      "content_chars": 1761,
+      "blueprint_weight": 14,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M05-003",
+      "display_id": "K-M05-003",
+      "subject": "WAIKE",
+      "module": "M05",
+      "title": "溃疡大出血的临床表现与处置思路",
+      "keypoints": [
+        32
+      ],
+      "question_ids": [
+        "batch055-Q083",
+        "batch055-Q085"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        380
+      ],
+      "review_anchor": "L1158",
+      "content_chars": 1593,
+      "blueprint_weight": 14,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M05-004",
+      "display_id": "K-M05-004",
+      "subject": "WAIKE",
+      "module": "M05",
+      "title": "瘢痕性幽门梗阻的表现与可逆性鉴别",
+      "keypoints": [
+        33
+      ],
+      "question_ids": [
+        "batch055-Q086",
+        "batch055-Q097"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        381
+      ],
+      "review_anchor": "L1181",
+      "content_chars": 1435,
+      "blueprint_weight": 14,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M05-005",
+      "display_id": "K-M05-005",
+      "subject": "WAIKE",
+      "module": "M05",
+      "title": "胃癌好发部位与高危背景",
+      "keypoints": [
+        34
+      ],
+      "question_ids": [
+        "batch055-Q078"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        373,
+        374,
+        375
+      ],
+      "review_anchor": "L1200",
+      "content_chars": 1755,
+      "blueprint_weight": 14,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M05-006",
+      "display_id": "K-M05-006",
+      "subject": "WAIKE",
+      "module": "M05",
+      "title": "进展期胃癌 Borrmann 分型",
+      "keypoints": [
+        35
+      ],
+      "question_ids": [
+        "batch055-Q088",
+        "batch055-Q089",
+        "batch055-Q090"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        373
+      ],
+      "review_anchor": "L1226",
+      "content_chars": 1726,
+      "blueprint_weight": 14,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M05-007",
+      "display_id": "K-M05-007",
+      "subject": "WAIKE",
+      "module": "M05",
+      "title": "早期胃癌的确诊手段与高危筛查人群",
+      "keypoints": [
+        36
+      ],
+      "question_ids": [
+        "batch055-Q094"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        375
+      ],
+      "review_anchor": "L1256",
+      "content_chars": 1243,
+      "blueprint_weight": 14,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M05-008",
+      "display_id": "K-M05-008",
+      "subject": "WAIKE",
+      "module": "M05",
+      "title": "胃大部切除术后并发症与倾倒综合征",
+      "keypoints": [
+        37
+      ],
+      "question_ids": [
+        "batch055-Q082",
+        "batch055-Q091",
+        "batch055-Q092",
+        "batch055-Q095",
+        "batch055-Q096"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        382,
+        383
+      ],
+      "review_anchor": "L1277",
+      "content_chars": 2162,
+      "blueprint_weight": 14,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M06-001",
+      "display_id": "K-M06-001",
+      "subject": "WAIKE",
+      "module": "M06",
+      "title": "肠梗阻的分类轴：原因、血运、部位、程度",
+      "keypoints": [
+        38
+      ],
+      "question_ids": [
+        "batch055-Q098",
+        "batch055-Q104",
+        "batch055-Q110",
+        "batch055-Q119"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        391,
+        392,
+        393,
+        394
+      ],
+      "review_anchor": "L1359",
+      "content_chars": 3381,
+      "blueprint_weight": 5,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M06-002",
+      "display_id": "K-M06-002",
+      "subject": "WAIKE",
+      "module": "M06",
+      "title": "肠梗阻最常见病因：粘连性肠梗阻",
+      "keypoints": [
+        39
+      ],
+      "question_ids": [
+        "batch055-Q102",
+        "batch055-Q111"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        395
+      ],
+      "review_anchor": "L1408",
+      "content_chars": 966,
+      "blueprint_weight": 5,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M06-003",
+      "display_id": "K-M06-003",
+      "subject": "WAIKE",
+      "module": "M06",
+      "title": "肠扭转：闭袢加绞窄，病情凶险",
+      "keypoints": [
+        40
+      ],
+      "question_ids": [
+        "batch055-Q109",
+        "batch055-Q112",
+        "batch055-Q120"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        396,
+        416
+      ],
+      "review_anchor": "L1423",
+      "content_chars": 1251,
+      "blueprint_weight": 5,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M06-004",
+      "display_id": "K-M06-004",
+      "subject": "WAIKE",
+      "module": "M06",
+      "title": "急性阑尾炎典型腹痛：转移性右下腹痛",
+      "keypoints": [
+        41
+      ],
+      "question_ids": [
+        "batch055-Q106",
+        "batch055-Q108",
+        "batch055-Q113",
+        "batch055-Q123"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        402,
+        403,
+        404,
+        405,
+        407
+      ],
+      "review_anchor": "L1444",
+      "content_chars": 2359,
+      "blueprint_weight": 5,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M06-005",
+      "display_id": "K-M06-005",
+      "subject": "WAIKE",
+      "module": "M06",
+      "title": "妊娠期急性阑尾炎：处理原则",
+      "keypoints": [
+        42
+      ],
+      "question_ids": [
+        "batch055-Q105",
+        "batch055-Q107",
+        "batch055-Q114",
+        "batch055-Q124"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        408
+      ],
+      "review_anchor": "L1475",
+      "content_chars": 987,
+      "blueprint_weight": 5,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M06-006",
+      "display_id": "K-M06-006",
+      "subject": "WAIKE",
+      "module": "M06",
+      "title": "阑尾周围脓肿：先引流后择期切除",
+      "keypoints": [
+        43
+      ],
+      "question_ids": [
+        "batch055-Q103",
+        "batch055-Q115",
+        "batch055-Q125"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        403,
+        407
+      ],
+      "review_anchor": "L1492",
+      "content_chars": 1133,
+      "blueprint_weight": 5,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M06-007",
+      "display_id": "K-M06-007",
+      "subject": "WAIKE",
+      "module": "M06",
+      "title": "结肠癌：右半与左半临床表现差异",
+      "keypoints": [
+        44
+      ],
+      "question_ids": [
+        "batch055-Q099"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        419,
+        420,
+        421
+      ],
+      "review_anchor": "L1509",
+      "content_chars": 1839,
+      "blueprint_weight": 5,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M06-008",
+      "display_id": "K-M06-008",
+      "subject": "WAIKE",
+      "module": "M06",
+      "title": "结肠癌首发表现：排便习惯与粪便性状改变",
+      "keypoints": [
+        45
+      ],
+      "question_ids": [
+        "batch055-Q100",
+        "batch055-Q126"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        419,
+        420
+      ],
+      "review_anchor": "L1537",
+      "content_chars": 642,
+      "blueprint_weight": 5,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M06-009",
+      "display_id": "K-M06-009",
+      "subject": "WAIKE",
+      "module": "M06",
+      "title": "直肠癌直肠指检的价值",
+      "keypoints": [
+        46
+      ],
+      "question_ids": [
+        "batch055-Q116"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        414,
+        415,
+        422
+      ],
+      "review_anchor": "L1552",
+      "content_chars": 1467,
+      "blueprint_weight": 5,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M06-010",
+      "display_id": "K-M06-010",
+      "subject": "WAIKE",
+      "module": "M06",
+      "title": "低位直肠癌术式选择：Miles、Dixon、Hartmann",
+      "keypoints": [
+        47
+      ],
+      "question_ids": [
+        "batch055-Q117",
+        "batch055-Q129"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        422,
+        423,
+        424
+      ],
+      "review_anchor": "L1576",
+      "content_chars": 1994,
+      "blueprint_weight": 5,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M06-011",
+      "display_id": "K-M06-011",
+      "subject": "WAIKE",
+      "module": "M06",
+      "title": "肛裂典型三联征与周期性疼痛",
+      "keypoints": [
+        48
+      ],
+      "question_ids": [
+        "batch055-Q101",
+        "batch055-Q121",
+        "batch055-Q127",
+        "batch055-Q132"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        429
+      ],
+      "review_anchor": "L1604",
+      "content_chars": 1902,
+      "blueprint_weight": 5,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M06-012",
+      "display_id": "K-M06-012",
+      "subject": "WAIKE",
+      "module": "M06",
+      "title": "内痔典型表现：出血与脱出",
+      "keypoints": [
+        49
+      ],
+      "question_ids": [
+        "batch055-Q118",
+        "batch055-Q122",
+        "batch055-Q130",
+        "batch055-Q131"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        435,
+        436,
+        437
+      ],
+      "review_anchor": "L1634",
+      "content_chars": 1785,
+      "blueprint_weight": 5,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M06-013",
+      "display_id": "K-M06-013",
+      "subject": "WAIKE",
+      "module": "M06",
+      "title": "肛管直肠环的构成与功能意义",
+      "keypoints": [
+        50
+      ],
+      "question_ids": [
+        "batch055-Q128"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        410,
+        411
+      ],
+      "review_anchor": "L1655",
+      "content_chars": 1229,
+      "blueprint_weight": 5,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M07-001",
+      "display_id": "K-M07-001",
+      "subject": "WAIKE",
+      "module": "M07",
+      "title": "细菌性肝脓肿的感染途径",
+      "keypoints": [
+        51
+      ],
+      "question_ids": [
+        "batch055-Q133",
+        "batch055-Q152",
+        "batch055-Q157",
+        "batch055-Q160"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        444,
+        445
+      ],
+      "review_anchor": "L1731",
+      "content_chars": 1908,
+      "blueprint_weight": 3,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M07-002",
+      "display_id": "K-M07-002",
+      "subject": "WAIKE",
+      "module": "M07",
+      "title": "原发性肝癌的病理类型与大小分型",
+      "keypoints": [
+        52
+      ],
+      "question_ids": [
+        "batch055-Q134"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        448,
+        449
+      ],
+      "review_anchor": "L1772",
+      "content_chars": 1834,
+      "blueprint_weight": 3,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M07-003",
+      "display_id": "K-M07-003",
+      "subject": "WAIKE",
+      "module": "M07",
+      "title": "原发性肝癌的普查与诊断方案",
+      "keypoints": [
+        53
+      ],
+      "question_ids": [
+        "batch055-Q140"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        448
+      ],
+      "review_anchor": "L1797",
+      "content_chars": 1155,
+      "blueprint_weight": 3,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M07-004",
+      "display_id": "K-M07-004",
+      "subject": "WAIKE",
+      "module": "M07",
+      "title": "Calot 三角的构成与手术意义",
+      "keypoints": [
+        54
+      ],
+      "question_ids": [
+        "batch055-Q135",
+        "batch055-Q159"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        461
+      ],
+      "review_anchor": "L1816",
+      "content_chars": 1504,
+      "blueprint_weight": 3,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M07-005",
+      "display_id": "K-M07-005",
+      "subject": "WAIKE",
+      "module": "M07",
+      "title": "胆囊结石的首选检查与影像表现",
+      "keypoints": [
+        55
+      ],
+      "question_ids": [
+        "batch055-Q136",
+        "batch055-Q139",
+        "batch055-Q153"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        468,
+        469
+      ],
+      "review_anchor": "L1837",
+      "content_chars": 1249,
+      "blueprint_weight": 3,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M07-006",
+      "display_id": "K-M07-006",
+      "subject": "WAIKE",
+      "module": "M07",
+      "title": "急性胆囊炎的处理原则",
+      "keypoints": [
+        56
+      ],
+      "question_ids": [
+        "batch055-Q137",
+        "batch055-Q141",
+        "batch055-Q148"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        472,
+        473
+      ],
+      "review_anchor": "L1862",
+      "content_chars": 1885,
+      "blueprint_weight": 3,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M07-007",
+      "display_id": "K-M07-007",
+      "subject": "WAIKE",
+      "module": "M07",
+      "title": "AOSC 的 Charcot 三联征",
+      "keypoints": [
+        57
+      ],
+      "question_ids": [
+        "batch055-Q138",
+        "batch055-Q142",
+        "batch055-Q149"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        469,
+        474
+      ],
+      "review_anchor": "L1885",
+      "content_chars": 1207,
+      "blueprint_weight": 3,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M07-008",
+      "display_id": "K-M07-008",
+      "subject": "WAIKE",
+      "module": "M07",
+      "title": "AOSC 的 Reynolds 五联征",
+      "keypoints": [
+        58
+      ],
+      "question_ids": [
+        "batch055-Q143",
+        "batch055-Q156",
+        "batch055-Q161"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        474,
+        475
+      ],
+      "review_anchor": "L1908",
+      "content_chars": 1311,
+      "blueprint_weight": 3,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M07-009",
+      "display_id": "K-M07-009",
+      "subject": "WAIKE",
+      "module": "M07",
+      "title": "AOSC 的急救核心：胆道减压引流",
+      "keypoints": [
+        59
+      ],
+      "question_ids": [
+        "batch055-Q144",
+        "batch055-Q154"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        475,
+        476
+      ],
+      "review_anchor": "L1929",
+      "content_chars": 1734,
+      "blueprint_weight": 3,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M07-010",
+      "display_id": "K-M07-010",
+      "subject": "WAIKE",
+      "module": "M07",
+      "title": "门脉高压断流手术的目的",
+      "keypoints": [
+        60
+      ],
+      "question_ids": [
+        "batch055-Q145",
+        "batch055-Q150"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        454,
+        456,
+        457
+      ],
+      "review_anchor": "L1957",
+      "content_chars": 1362,
+      "blueprint_weight": 3,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M07-011",
+      "display_id": "K-M07-011",
+      "subject": "WAIKE",
+      "module": "M07",
+      "title": "门脉高压分流手术的目的",
+      "keypoints": [
+        61
+      ],
+      "question_ids": [
+        "batch055-Q146",
+        "batch055-Q151"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        456,
+        457
+      ],
+      "review_anchor": "L1980",
+      "content_chars": 1511,
+      "blueprint_weight": 3,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M07-012",
+      "display_id": "K-M07-012",
+      "subject": "WAIKE",
+      "module": "M07",
+      "title": "食管胃底曲张静脉破裂出血的处理思路",
+      "keypoints": [
+        62
+      ],
+      "question_ids": [
+        "batch055-Q147",
+        "batch055-Q155",
+        "batch055-Q158"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        455,
+        456
+      ],
+      "review_anchor": "L2010",
+      "content_chars": 1554,
+      "blueprint_weight": 3,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M08-001",
+      "display_id": "K-M08-001",
+      "subject": "WAIKE",
+      "module": "M08",
+      "title": "急性胰腺炎的国内首要病因与发病机制",
+      "keypoints": [
+        63
+      ],
+      "question_ids": [
+        "batch055-Q162",
+        "batch055-Q166",
+        "batch055-Q167"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        487,
+        488
+      ],
+      "review_anchor": "L2092",
+      "content_chars": 1787,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M08-002",
+      "display_id": "K-M08-002",
+      "subject": "WAIKE",
+      "module": "M08",
+      "title": "血淀粉酶特点：升高程度与病情不平行",
+      "keypoints": [
+        64
+      ],
+      "question_ids": [
+        "batch055-Q163",
+        "batch055-Q164",
+        "batch055-Q165",
+        "batch055-Q168"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        488,
+        489
+      ],
+      "review_anchor": "L2116",
+      "content_chars": 1580,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M08-003",
+      "display_id": "K-M08-003",
+      "subject": "WAIKE",
+      "module": "M08",
+      "title": "重症急性胰腺炎的基础治疗原则",
+      "keypoints": [
+        65
+      ],
+      "question_ids": [
+        "batch055-Q169",
+        "batch055-Q173",
+        "batch055-Q174",
+        "batch055-Q175"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        489,
+        490
+      ],
+      "review_anchor": "L2137",
+      "content_chars": 1477,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M08-004",
+      "display_id": "K-M08-004",
+      "subject": "WAIKE",
+      "module": "M08",
+      "title": "胰头癌的特征性表现：无痛进行性黄疸",
+      "keypoints": [
+        66
+      ],
+      "question_ids": [
+        "batch055-Q170"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        493,
+        494
+      ],
+      "review_anchor": "L2162",
+      "content_chars": 1633,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M08-005",
+      "display_id": "K-M08-005",
+      "subject": "WAIKE",
+      "module": "M08",
+      "title": "Whipple 手术切除范围与重建",
+      "keypoints": [
+        67
+      ],
+      "question_ids": [
+        "batch055-Q171",
+        "batch055-Q172"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        494
+      ],
+      "review_anchor": "L2181",
+      "content_chars": 1640,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M09-001",
+      "display_id": "K-M09-001",
+      "subject": "WAIKE",
+      "module": "M09",
+      "title": "Buerger 病好发人群与病因",
+      "keypoints": [
+        68
+      ],
+      "question_ids": [
+        "batch055-Q176",
+        "batch055-Q178",
+        "batch055-Q184"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        325
+      ],
+      "review_anchor": "L2268",
+      "content_chars": 1298,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M09-002",
+      "display_id": "K-M09-002",
+      "subject": "WAIKE",
+      "module": "M09",
+      "title": "Buerger 病典型表现与鉴别",
+      "keypoints": [
+        69
+      ],
+      "question_ids": [
+        "batch055-Q179"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        321,
+        322,
+        324,
+        325,
+        326
+      ],
+      "review_anchor": "L2293",
+      "content_chars": 2421,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M09-003",
+      "display_id": "K-M09-003",
+      "subject": "WAIKE",
+      "module": "M09",
+      "title": "下肢深静脉血栓高危因素",
+      "keypoints": [
+        70
+      ],
+      "question_ids": [
+        "batch055-Q180",
+        "batch055-Q189"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        334
+      ],
+      "review_anchor": "L2332",
+      "content_chars": 1410,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M09-004",
+      "display_id": "K-M09-004",
+      "subject": "WAIKE",
+      "module": "M09",
+      "title": "下肢深静脉血栓典型表现与分型",
+      "keypoints": [
+        71
+      ],
+      "question_ids": [
+        "batch055-Q181"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        335,
+        336
+      ],
+      "review_anchor": "L2357",
+      "content_chars": 1972,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M09-005",
+      "display_id": "K-M09-005",
+      "subject": "WAIKE",
+      "module": "M09",
+      "title": "深静脉血栓风险：肺栓塞",
+      "keypoints": [
+        72
+      ],
+      "question_ids": [
+        "batch055-Q187",
+        "batch055-Q188"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        334,
+        336
+      ],
+      "review_anchor": "L2394",
+      "content_chars": 1132,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M09-006",
+      "display_id": "K-M09-006",
+      "subject": "WAIKE",
+      "module": "M09",
+      "title": "DVT 急性期禁忌挤压按摩",
+      "keypoints": [
+        73
+      ],
+      "question_ids": [
+        "batch055-Q182",
+        "batch055-Q186"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        336
+      ],
+      "review_anchor": "L2418",
+      "content_chars": 713,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M09-007",
+      "display_id": "K-M09-007",
+      "subject": "WAIKE",
+      "module": "M09",
+      "title": "急性动脉栓塞「5P」征",
+      "keypoints": [
+        74
+      ],
+      "question_ids": [
+        "batch055-Q177",
+        "batch055-Q183",
+        "batch055-Q185"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        326,
+        327
+      ],
+      "review_anchor": "L2433",
+      "content_chars": 2350,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M10-001",
+      "display_id": "K-M10-001",
+      "subject": "WAIKE",
+      "module": "M10",
+      "title": "肾损伤分型",
+      "keypoints": [
+        75
+      ],
+      "question_ids": [
+        "batch055-Q190",
+        "batch055-Q219"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        527,
+        528,
+        529
+      ],
+      "review_anchor": "L2518",
+      "content_chars": 1844,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M10-002",
+      "display_id": "K-M10-002",
+      "subject": "WAIKE",
+      "module": "M10",
+      "title": "骑跨伤与前尿道损伤",
+      "keypoints": [
+        76
+      ],
+      "question_ids": [
+        "batch055-Q197",
+        "batch055-Q208"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        533,
+        534
+      ],
+      "review_anchor": "L2551",
+      "content_chars": 1562,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M10-003",
+      "display_id": "K-M10-003",
+      "subject": "WAIKE",
+      "module": "M10",
+      "title": "骨盆骨折与后尿道损伤",
+      "keypoints": [
+        77
+      ],
+      "question_ids": [
+        "batch055-Q198",
+        "batch055-Q209",
+        "batch055-Q221"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        534,
+        535
+      ],
+      "review_anchor": "L2575",
+      "content_chars": 1647,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M10-004",
+      "display_id": "K-M10-004",
+      "subject": "WAIKE",
+      "module": "M10",
+      "title": "急性肾盂肾炎与膀胱炎鉴别",
+      "keypoints": [
+        79
+      ],
+      "question_ids": [
+        "batch055-Q200"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        540,
+        541
+      ],
+      "review_anchor": "L2603",
+      "content_chars": 1814,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M10-005",
+      "display_id": "K-M10-005",
+      "subject": "WAIKE",
+      "module": "M10",
+      "title": "尿路感染以上行感染为主",
+      "keypoints": [
+        78
+      ],
+      "question_ids": [
+        "batch055-Q196",
+        "batch055-Q199",
+        "batch055-Q214"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        540,
+        542
+      ],
+      "review_anchor": "L2631",
+      "content_chars": 1383,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M10-006",
+      "display_id": "K-M10-006",
+      "subject": "WAIKE",
+      "module": "M10",
+      "title": "上尿路结石常见成分",
+      "keypoints": [
+        80
+      ],
+      "question_ids": [
+        "batch055-Q191",
+        "batch055-Q195",
+        "batch055-Q215"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        558,
+        560
+      ],
+      "review_anchor": "L2652",
+      "content_chars": 1556,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M10-007",
+      "display_id": "K-M10-007",
+      "subject": "WAIKE",
+      "module": "M10",
+      "title": "输尿管三个生理狭窄",
+      "keypoints": [
+        81
+      ],
+      "question_ids": [
+        "batch055-Q194",
+        "batch055-Q201",
+        "batch055-Q210",
+        "batch055-Q211",
+        "batch055-Q220"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        559
+      ],
+      "review_anchor": "L2678",
+      "content_chars": 1035,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M10-008",
+      "display_id": "K-M10-008",
+      "subject": "WAIKE",
+      "module": "M10",
+      "title": "肾绞痛表现与急诊处理",
+      "keypoints": [
+        82
+      ],
+      "question_ids": [
+        "batch055-Q202",
+        "batch055-Q216"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        559,
+        561
+      ],
+      "review_anchor": "L2698",
+      "content_chars": 1161,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M10-009",
+      "display_id": "K-M10-009",
+      "subject": "WAIKE",
+      "module": "M10",
+      "title": "不同大小结石的处理原则",
+      "keypoints": [
+        83
+      ],
+      "question_ids": [
+        "batch055-Q203",
+        "batch055-Q204",
+        "batch055-Q222"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        561,
+        562
+      ],
+      "review_anchor": "L2715",
+      "content_chars": 1985,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M10-010",
+      "display_id": "K-M10-010",
+      "subject": "WAIKE",
+      "module": "M10",
+      "title": "膀胱癌首发症状",
+      "keypoints": [
+        84
+      ],
+      "question_ids": [
+        "batch055-Q205",
+        "batch055-Q212"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        568,
+        570,
+        571
+      ],
+      "review_anchor": "L2749",
+      "content_chars": 1439,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M10-011",
+      "display_id": "K-M10-011",
+      "subject": "WAIKE",
+      "module": "M10",
+      "title": "肾癌三联征",
+      "keypoints": [
+        85
+      ],
+      "question_ids": [
+        "batch055-Q206",
+        "batch055-Q213"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        564,
+        566
+      ],
+      "review_anchor": "L2768",
+      "content_chars": 1433,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M10-012",
+      "display_id": "K-M10-012",
+      "subject": "WAIKE",
+      "module": "M10",
+      "title": "肾结核最早症状",
+      "keypoints": [
+        86
+      ],
+      "question_ids": [
+        "batch055-Q193"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        547,
+        548,
+        549,
+        550,
+        551
+      ],
+      "review_anchor": "L2787",
+      "content_chars": 1861,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M10-013",
+      "display_id": "K-M10-013",
+      "subject": "WAIKE",
+      "module": "M10",
+      "title": "良性前列腺增生最早症状",
+      "keypoints": [
+        87
+      ],
+      "question_ids": [
+        "batch055-Q207",
+        "batch055-Q217"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        553,
+        554,
+        555,
+        556
+      ],
+      "review_anchor": "L2812",
+      "content_chars": 2027,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M10-014",
+      "display_id": "K-M10-014",
+      "subject": "WAIKE",
+      "module": "M10",
+      "title": "前列腺癌筛查指标 PSA",
+      "keypoints": [
+        88
+      ],
+      "question_ids": [
+        "batch055-Q192"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        575,
+        576
+      ],
+      "review_anchor": "L2836",
+      "content_chars": 1653,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M10-015",
+      "display_id": "K-M10-015",
+      "subject": "WAIKE",
+      "module": "M10",
+      "title": "隐睾处理时机",
+      "keypoints": [
+        89
+      ],
+      "question_ids": [
+        "batch055-Q218"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        526
+      ],
+      "review_anchor": "L2860",
+      "content_chars": 802,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M11-001",
+      "display_id": "K-M11-001",
+      "subject": "WAIKE",
+      "module": "M11",
+      "title": "硬膜外血肿：凸透镜影与中间清醒期",
+      "keypoints": [
+        90
+      ],
+      "question_ids": [
+        "batch055-Q223",
+        "batch055-Q225"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        195
+      ],
+      "review_anchor": "L2938",
+      "content_chars": 2013,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M11-002",
+      "display_id": "K-M11-002",
+      "subject": "WAIKE",
+      "module": "M11",
+      "title": "慢性硬膜下血肿好发人群",
+      "keypoints": [
+        91
+      ],
+      "question_ids": [
+        "batch055-Q226"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        196,
+        197
+      ],
+      "review_anchor": "L2971",
+      "content_chars": 1851,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M11-003",
+      "display_id": "K-M11-003",
+      "subject": "WAIKE",
+      "module": "M11",
+      "title": "颅底骨折脑脊液漏处理要点",
+      "keypoints": [
+        92
+      ],
+      "question_ids": [
+        "batch055-Q227",
+        "batch055-Q229",
+        "batch055-Q230"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        190,
+        191
+      ],
+      "review_anchor": "L3002",
+      "content_chars": 1754,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M11-004",
+      "display_id": "K-M11-004",
+      "subject": "WAIKE",
+      "module": "M11",
+      "title": "颅内高压首选降颅压药物",
+      "keypoints": [
+        93
+      ],
+      "question_ids": [
+        "batch055-Q224",
+        "batch055-Q228"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        182,
+        184,
+        185,
+        186,
+        187
+      ],
+      "review_anchor": "L3034",
+      "content_chars": 2257,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-001",
+      "display_id": "K-M12-001",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "骨折专有体征",
+      "keypoints": [
+        94
+      ],
+      "question_ids": [
+        "batch055-Q231",
+        "batch055-Q253",
+        "batch055-Q256",
+        "batch055-Q287"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        616
+      ],
+      "review_anchor": "L3122",
+      "content_chars": 1150,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-002",
+      "display_id": "K-M12-002",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "骨折急救顺序",
+      "keypoints": [
+        95
+      ],
+      "question_ids": [
+        "batch055-Q232",
+        "batch055-Q252",
+        "batch055-Q254"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        622
+      ],
+      "review_anchor": "L3147",
+      "content_chars": 903,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-003",
+      "display_id": "K-M12-003",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "骨折早期并发症",
+      "keypoints": [
+        96
+      ],
+      "question_ids": [
+        "batch055-Q233",
+        "batch055-Q242",
+        "batch055-Q257",
+        "batch055-Q288",
+        "batch055-Q299"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        617
+      ],
+      "review_anchor": "L3162",
+      "content_chars": 1105,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-004",
+      "display_id": "K-M12-004",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "骨折晚期并发症",
+      "keypoints": [
+        97
+      ],
+      "question_ids": [
+        "batch055-Q258",
+        "batch055-Q289"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        618
+      ],
+      "review_anchor": "L3180",
+      "content_chars": 1310,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-005",
+      "display_id": "K-M12-005",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "影响骨折愈合因素",
+      "keypoints": [
+        98
+      ],
+      "question_ids": [
+        "batch055-Q243",
+        "batch055-Q248",
+        "batch055-Q259",
+        "batch055-Q290"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        621
+      ],
+      "review_anchor": "L3202",
+      "content_chars": 1317,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-006",
+      "display_id": "K-M12-006",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "Colles 骨折特点",
+      "keypoints": [
+        99
+      ],
+      "question_ids": [
+        "batch055-Q260",
+        "batch055-Q277"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        641,
+        642
+      ],
+      "review_anchor": "L3224",
+      "content_chars": 1425,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-007",
+      "display_id": "K-M12-007",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "肱骨髁上骨折特点",
+      "keypoints": [
+        100
+      ],
+      "question_ids": [
+        "batch055-Q240",
+        "batch055-Q261"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        635
+      ],
+      "review_anchor": "L3248",
+      "content_chars": 1173,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-008",
+      "display_id": "K-M12-008",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "股骨颈骨折与股骨头坏死风险",
+      "keypoints": [
+        101
+      ],
+      "question_ids": [
+        "batch055-Q234",
+        "batch055-Q247",
+        "batch055-Q250",
+        "batch055-Q262",
+        "batch055-Q278",
+        "batch055-Q297"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        652
+      ],
+      "review_anchor": "L3269",
+      "content_chars": 1284,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-009",
+      "display_id": "K-M12-009",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "骨盆骨折最危险并发症",
+      "keypoints": [
+        102
+      ],
+      "question_ids": [
+        "batch055-Q263",
+        "batch055-Q291"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        688
+      ],
+      "review_anchor": "L3292",
+      "content_chars": 919,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-010",
+      "display_id": "K-M12-010",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "肩关节前脱位（方肩、Dugas 阳性）",
+      "keypoints": [
+        103
+      ],
+      "question_ids": [
+        "batch055-Q264",
+        "batch055-Q275"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        631,
+        632
+      ],
+      "review_anchor": "L3310",
+      "content_chars": 1238,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-011",
+      "display_id": "K-M12-011",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "髋关节后脱位畸形",
+      "keypoints": [
+        104
+      ],
+      "question_ids": [
+        "batch055-Q241",
+        "batch055-Q265",
+        "batch055-Q276"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        650
+      ],
+      "review_anchor": "L3331",
+      "content_chars": 997,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-012",
+      "display_id": "K-M12-012",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "骨筋膜室综合征好发部位",
+      "keypoints": [
+        105
+      ],
+      "question_ids": [
+        "batch055-Q235",
+        "batch055-Q266"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        618
+      ],
+      "review_anchor": "L3351",
+      "content_chars": 986,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-013",
+      "display_id": "K-M12-013",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "骨筋膜室综合征早期关键体征",
+      "keypoints": [
+        106
+      ],
+      "question_ids": [
+        "batch055-Q267"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        618
+      ],
+      "review_anchor": "L3369",
+      "content_chars": 883,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-014",
+      "display_id": "K-M12-014",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "急性血源性骨髓炎致病菌",
+      "keypoints": [
+        107
+      ],
+      "question_ids": [
+        "batch055-Q236",
+        "batch055-Q251"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        730
+      ],
+      "review_anchor": "L3384",
+      "content_chars": 926,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-015",
+      "display_id": "K-M12-015",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "急性血源性骨髓炎好发部位",
+      "keypoints": [
+        108
+      ],
+      "question_ids": [
+        "batch055-Q245",
+        "batch055-Q283"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        730
+      ],
+      "review_anchor": "L3404",
+      "content_chars": 453,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-016",
+      "display_id": "K-M12-016",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "慢性骨髓炎特点（死骨、窦道）",
+      "keypoints": [
+        109
+      ],
+      "question_ids": [
+        "batch055-Q268",
+        "batch055-Q284",
+        "batch055-Q292"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        733
+      ],
+      "review_anchor": "L3415",
+      "content_chars": 1002,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-017",
+      "display_id": "K-M12-017",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "骨软骨瘤（最常见良性）",
+      "keypoints": [
+        110
+      ],
+      "question_ids": [
+        "batch055-Q237",
+        "batch055-Q255",
+        "batch055-Q281",
+        "batch055-Q293"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        763
+      ],
+      "review_anchor": "L3430",
+      "content_chars": 928,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-018",
+      "display_id": "K-M12-018",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "骨肉瘤好发人群部位",
+      "keypoints": [
+        111
+      ],
+      "question_ids": [
+        "batch055-Q238",
+        "batch055-Q269"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        765
+      ],
+      "review_anchor": "L3450",
+      "content_chars": 937,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-019",
+      "display_id": "K-M12-019",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "骨肉瘤特征 X 线（Codman 三角、日光射线）",
+      "keypoints": [
+        112
+      ],
+      "question_ids": [
+        "batch055-Q246",
+        "batch055-Q270",
+        "batch055-Q279"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        765
+      ],
+      "review_anchor": "L3468",
+      "content_chars": 790,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-020",
+      "display_id": "K-M12-020",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "骨肉瘤转移特点",
+      "keypoints": [
+        113
+      ],
+      "question_ids": [
+        "batch055-Q294"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        765
+      ],
+      "review_anchor": "L3483",
+      "content_chars": 697,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-021",
+      "display_id": "K-M12-021",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "骨巨细胞瘤特点",
+      "keypoints": [
+        114
+      ],
+      "question_ids": [
+        "batch055-Q271",
+        "batch055-Q280",
+        "batch055-Q300"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        764
+      ],
+      "review_anchor": "L3501",
+      "content_chars": 1022,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-022",
+      "display_id": "K-M12-022",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "脊柱结核好发节段",
+      "keypoints": [
+        115
+      ],
+      "question_ids": [
+        "batch055-Q239",
+        "batch055-Q244",
+        "batch055-Q249",
+        "batch055-Q282",
+        "batch055-Q298"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        742,
+        743,
+        744
+      ],
+      "review_anchor": "L3522",
+      "content_chars": 1018,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-023",
+      "display_id": "K-M12-023",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "腰椎管狭窄（神经源性间歇性跛行）",
+      "keypoints": [
+        116
+      ],
+      "question_ids": [
+        "batch055-Q272",
+        "batch055-Q295"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        726,
+        727
+      ],
+      "review_anchor": "L3542",
+      "content_chars": 1231,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-024",
+      "display_id": "K-M12-024",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "脊髓休克表现",
+      "keypoints": [
+        117
+      ],
+      "question_ids": [
+        "batch055-Q273",
+        "batch055-Q296"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        682
+      ],
+      "review_anchor": "L3562",
+      "content_chars": 1054,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    },
+    {
+      "kc_id": "WAIKE:K-M12-025",
+      "display_id": "K-M12-025",
+      "subject": "WAIKE",
+      "module": "M12",
+      "title": "脊柱骨折搬运要求",
+      "keypoints": [
+        118
+      ],
+      "question_ids": [
+        "batch055-Q274",
+        "batch055-Q285",
+        "batch055-Q286"
+      ],
+      "secondary_question_ids": [],
+      "source_pages": [
+        679
+      ],
+      "review_anchor": "L3583",
+      "content_chars": 507,
+      "blueprint_weight": 0,
+      "status": "active",
+      "needs_content": false,
+      "aliases": [],
+      "notes": "",
+      "version": 1
+    }
+  ],
+  "provisional": [],
+  "metadata": {
+    "review_path": "复习资料\\外科学教师重点版\\外科学（二）教师重点版_TKC_主复习资料.md",
+    "questions_path": "最终产物\\batch055\\ALL_questions_FIXED.json",
+    "keypoints_path": "输入素材\\大四上\\外科学\\外科学（二）_教师重点_锚定清单_20261218.md",
+    "rules_path": "中间产物\\batch055\\pilot\\kc_mapping_rules.json",
+    "learning_value_path": "C:\\Users\\38063\\Desktop\\MedAgentWork\\中间产物\\batch040\\learning_value_v2\\items_v2_progress.json",
+    "anchor_overrides_path": "C:\\Users\\38063\\Desktop\\MedAgentWork\\中间产物\\batch040\\learning_value_v2\\anchor_overrides.json",
+    "question_overrides_path": "C:\\Users\\38063\\Desktop\\MedAgentWork\\中间产物\\batch040\\pilot\\kc_question_overrides.json",
+    "card_count": 118,
+    "provisional_count": 0,
+    "question_count": 300,
+    "keypoint_items": 118,
+    "blueprint_weights": {}
+  }
+}

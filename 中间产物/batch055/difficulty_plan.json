@@ -1,0 +1,2743 @@
+{
+ "plan": [
+  {
+   "qid": "batch055-Q001",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.6659,
+   "topic": "肋骨骨折好发部位"
+  },
+  {
+   "qid": "batch055-Q002",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3674,
+   "topic": "连枷胸与反常呼吸"
+  },
+  {
+   "qid": "batch055-Q003",
+   "type": "A1",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.2736,
+   "topic": "张力性气胸急救"
+  },
+  {
+   "qid": "batch055-Q004",
+   "type": "A1",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3655,
+   "topic": "开放性气胸急救"
+  },
+  {
+   "qid": "batch055-Q005",
+   "type": "A1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.2782,
+   "topic": "进行性血胸判断"
+  },
+  {
+   "qid": "batch055-Q006",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.584,
+   "topic": "肺癌病理分型"
+  },
+  {
+   "qid": "batch055-Q007",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.6664,
+   "topic": "食管癌病理类型"
+  },
+  {
+   "qid": "batch055-Q008",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.8,
+   "topic": "食管癌好发部位"
+  },
+  {
+   "qid": "batch055-Q009",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.5438,
+   "topic": "纵隔肿瘤分布"
+  },
+  {
+   "qid": "batch055-Q010",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.85,
+   "topic": "下列哪项积气量占该侧胸腔"
+  },
+  {
+   "qid": "batch055-Q011",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.0,
+   "topic": "锁骨上臂丛神经阻滞最常见"
+  },
+  {
+   "qid": "batch055-Q012",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.15,
+   "topic": "施行肠外营养最严重的并发"
+  },
+  {
+   "qid": "batch055-Q028",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.5054,
+   "topic": "甲状腺癌分型"
+  },
+  {
+   "qid": "batch055-Q029",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4944,
+   "topic": "乳腺疾病鉴别"
+  },
+  {
+   "qid": "batch055-Q030",
+   "type": "A1",
+   "bloom": "应用",
+   "old": "L4",
+   "new": "L3",
+   "closeness": 0.5704,
+   "topic": "妊娠期甲亢处理"
+  },
+  {
+   "qid": "batch055-Q031",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.0,
+   "topic": "甲状腺结节良恶性判断"
+  },
+  {
+   "qid": "batch055-Q032",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.27,
+   "topic": "低钙血症病因"
+  },
+  {
+   "qid": "batch055-Q033",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.25,
+   "topic": "乳腺囊性增生病"
+  },
+  {
+   "qid": "batch055-Q049",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.5202,
+   "topic": "腹股沟管管壁构成"
+  },
+  {
+   "qid": "batch055-Q050",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4091,
+   "topic": "关于腹股沟嵌顿疝手法复位"
+  },
+  {
+   "qid": "batch055-Q051",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.635,
+   "topic": "哪种腹外疝发生肠管壁疝的"
+  },
+  {
+   "qid": "batch055-Q052",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.2139,
+   "topic": "发生切口疝最主要的病因是"
+  },
+  {
+   "qid": "batch055-Q053",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3757,
+   "topic": "关于腹外疝的叙述,下列哪"
+  },
+  {
+   "qid": "batch055-Q054",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3286,
+   "topic": "下列哪项不是股疝的常见特"
+  },
+  {
+   "qid": "batch055-Q055",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3,
+   "topic": "下列哪项不是引起机械性肠"
+  },
+  {
+   "qid": "batch055-Q065",
+   "type": "A1",
+   "bloom": "应用",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.4295,
+   "topic": "继发性腹膜炎致病菌"
+  },
+  {
+   "qid": "batch055-Q066",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3181,
+   "topic": "急性化脓性腹膜炎病人术后"
+  },
+  {
+   "qid": "batch055-Q067",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.42,
+   "topic": "急性阑尾炎可发生的并发症"
+  },
+  {
+   "qid": "batch055-Q068",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3346,
+   "topic": "继发性腹膜炎时,腹痛的特"
+  },
+  {
+   "qid": "batch055-Q069",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.05,
+   "topic": "直肠指检不易发现的病变是"
+  },
+  {
+   "qid": "batch055-Q070",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.5891,
+   "topic": "继发性化脓性腹膜炎病情重"
+  },
+  {
+   "qid": "batch055-Q077",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.3849,
+   "topic": "胃十二指肠溃疡好发部位"
+  },
+  {
+   "qid": "batch055-Q078",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.3607,
+   "topic": "胃癌最好发的部位"
+  },
+  {
+   "qid": "batch055-Q079",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4297,
+   "topic": "服毒后的洗胃处理,下列哪"
+  },
+  {
+   "qid": "batch055-Q080",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3091,
+   "topic": "下列哪项不是高选择性迷走"
+  },
+  {
+   "qid": "batch055-Q081",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.2667,
+   "topic": "哪种病人不需使用全胃肠外"
+  },
+  {
+   "qid": "batch055-Q082",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3511,
+   "topic": "哪项是毕I式胃大部切除术"
+  },
+  {
+   "qid": "batch055-Q083",
+   "type": "A1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3314,
+   "topic": "关于手外伤清创术的处理原"
+  },
+  {
+   "qid": "batch055-Q098",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.8,
+   "topic": "肠梗阻分类"
+  },
+  {
+   "qid": "batch055-Q099",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.5769,
+   "topic": "左右半结肠癌差异"
+  },
+  {
+   "qid": "batch055-Q100",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.3267,
+   "topic": "结肠癌首发表现"
+  },
+  {
+   "qid": "batch055-Q101",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4964,
+   "topic": "肛裂三联征"
+  },
+  {
+   "qid": "batch055-Q102",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4136,
+   "topic": "有关肠梗阻的叙述,下列哪"
+  },
+  {
+   "qid": "batch055-Q103",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.5227,
+   "topic": "急性阑尾炎发病已四天,腹"
+  },
+  {
+   "qid": "batch055-Q104",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.1333,
+   "topic": "克罗恩(Crohn)病最"
+  },
+  {
+   "qid": "batch055-Q105",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4724,
+   "topic": "有关外科感染,下列哪项不"
+  },
+  {
+   "qid": "batch055-Q106",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.5102,
+   "topic": "下列可协助诊断急性阑尾炎"
+  },
+  {
+   "qid": "batch055-Q107",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.2579,
+   "topic": "下列哪项叙述不符合小儿急"
+  },
+  {
+   "qid": "batch055-Q108",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3622,
+   "topic": "处理妊娠期急性阑尾炎的措"
+  },
+  {
+   "qid": "batch055-Q109",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.6667,
+   "topic": "乙状结肠扭转时钡剂灌肠X"
+  },
+  {
+   "qid": "batch055-Q133",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.4902,
+   "topic": "细菌性肝脓肿感染途径"
+  },
+  {
+   "qid": "batch055-Q134",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.647,
+   "topic": "肝癌大体病理分型"
+  },
+  {
+   "qid": "batch055-Q135",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.6663,
+   "topic": "Calot 三角构成"
+  },
+  {
+   "qid": "batch055-Q136",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4223,
+   "topic": "胆囊结石首选检查"
+  },
+  {
+   "qid": "batch055-Q137",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4108,
+   "topic": "下列哪项疾病不适合行胆囊"
+  },
+  {
+   "qid": "batch055-Q138",
+   "type": "A1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.0,
+   "topic": "急性梗阻性化脓性胆管炎的"
+  },
+  {
+   "qid": "batch055-Q139",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3233,
+   "topic": "治疗胆囊结石,方法正确又"
+  },
+  {
+   "qid": "batch055-Q162",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.3843,
+   "topic": "急性胰腺炎病因"
+  },
+  {
+   "qid": "batch055-Q163",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4327,
+   "topic": "血淀粉酶特点"
+  },
+  {
+   "qid": "batch055-Q164",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4701,
+   "topic": "下列关于正常人胰液的叙述"
+  },
+  {
+   "qid": "batch055-Q165",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.2667,
+   "topic": "在我国,急性胰腺炎的病因"
+  },
+  {
+   "qid": "batch055-Q166",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.2889,
+   "topic": "下列关于急性胰腺炎病因的"
+  },
+  {
+   "qid": "batch055-Q176",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.4925,
+   "topic": "Buerger 病好发人群"
+  },
+  {
+   "qid": "batch055-Q177",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3857,
+   "topic": "急性动脉栓塞 5P 征"
+  },
+  {
+   "qid": "batch055-Q178",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4965,
+   "topic": "下列关于疾病与疼痛类型关"
+  },
+  {
+   "qid": "batch055-Q190",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.4777,
+   "topic": "肾损伤病因分型"
+  },
+  {
+   "qid": "batch055-Q191",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.7518,
+   "topic": "上尿路结石成分"
+  },
+  {
+   "qid": "batch055-Q192",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.6844,
+   "topic": "前列腺癌筛查指标"
+  },
+  {
+   "qid": "batch055-Q193",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3875,
+   "topic": "肾结核最早症状"
+  },
+  {
+   "qid": "batch055-Q194",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4718,
+   "topic": "关于胆石症,哪项是正确的"
+  },
+  {
+   "qid": "batch055-Q195",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.615,
+   "topic": "下列哪类胆囊结石在行X线"
+  },
+  {
+   "qid": "batch055-Q196",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.5712,
+   "topic": "鉴别尿路感染与尿道综合征"
+  },
+  {
+   "qid": "batch055-Q223",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.549,
+   "topic": "硬膜外血肿CT表现"
+  },
+  {
+   "qid": "batch055-Q224",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3137,
+   "topic": "对蛛网膜下腔阻滞麻醉(腰"
+  },
+  {
+   "qid": "batch055-Q231",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3429,
+   "topic": "骨折专有体征"
+  },
+  {
+   "qid": "batch055-Q232",
+   "type": "A1",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L3",
+   "closeness": 0.3179,
+   "topic": "骨折急救顺序"
+  },
+  {
+   "qid": "batch055-Q233",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L4",
+   "new": "L3",
+   "closeness": 0.3214,
+   "topic": "骨折早期并发症"
+  },
+  {
+   "qid": "batch055-Q234",
+   "type": "A1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.5819,
+   "topic": "股骨颈骨折外旋畸形"
+  },
+  {
+   "qid": "batch055-Q235",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.525,
+   "topic": "骨筋膜室综合征好发部位"
+  },
+  {
+   "qid": "batch055-Q236",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.532,
+   "topic": "急性骨髓炎致病菌"
+  },
+  {
+   "qid": "batch055-Q237",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.6667,
+   "topic": "骨软骨瘤性质"
+  },
+  {
+   "qid": "batch055-Q238",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.507,
+   "topic": "骨肉瘤好发人群部位"
+  },
+  {
+   "qid": "batch055-Q239",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.8125,
+   "topic": "脊柱结核好发节段"
+  },
+  {
+   "qid": "batch055-Q240",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L3",
+   "closeness": 0.551,
+   "topic": "关于骨折的合并症,下列哪"
+  },
+  {
+   "qid": "batch055-Q241",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L1",
+   "closeness": 0.3929,
+   "topic": "关于先天性髋脱位的检查,"
+  },
+  {
+   "qid": "batch055-Q242",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L1",
+   "closeness": 0.15,
+   "topic": "下列哪项不是骨折的并发症"
+  },
+  {
+   "qid": "batch055-Q243",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L1",
+   "closeness": 0.2542,
+   "topic": "骨折临床愈合的标准,下列"
+  },
+  {
+   "qid": "batch055-Q244",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L1",
+   "closeness": 0.0762,
+   "topic": "硅肺的特征病变是"
+  },
+  {
+   "qid": "batch055-Q245",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L1",
+   "closeness": 0.1845,
+   "topic": "关于急性血源性骨髓炎的治"
+  },
+  {
+   "qid": "batch055-Q246",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L1",
+   "closeness": 0.2786,
+   "topic": "关于骨巨细胞瘤,下列哪项"
+  },
+  {
+   "qid": "batch055-Q247",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L3",
+   "closeness": 0.45,
+   "topic": "下列各项中,哪项更有助于"
+  },
+  {
+   "qid": "batch055-Q248",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L1",
+   "closeness": 0.4095,
+   "topic": "前臂断肢再植手术成功后,"
+  },
+  {
+   "qid": "batch055-Q249",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L3",
+   "closeness": 0.3491,
+   "topic": "下列关于梅毒树胶肿的叙述"
+  },
+  {
+   "qid": "batch055-Q250",
+   "type": "A1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L3",
+   "closeness": 0.5378,
+   "topic": "由于外伤破坏局部血供,导"
+  },
+  {
+   "qid": "batch055-Q251",
+   "type": "A1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4633,
+   "topic": "化脓性关节炎早期诊断中,"
+  },
+  {
+   "qid": "batch055-Q252",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L3",
+   "closeness": 0.6536,
+   "topic": "组织修复过程中,再生能力"
+  },
+  {
+   "qid": "batch055-Q253",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L3",
+   "closeness": 0.6207,
+   "topic": "下列细胞中,再生能力最弱"
+  },
+  {
+   "qid": "batch055-Q254",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L3",
+   "closeness": 0.5544,
+   "topic": "桡骨远端骨折,骨折线经关"
+  },
+  {
+   "qid": "batch055-Q255",
+   "type": "A1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.7274,
+   "topic": "男性,22岁,右膝内侧肿"
+  },
+  {
+   "qid": "batch055-Q256",
+   "type": "A1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L3",
+   "closeness": 0.7089,
+   "topic": "胫骨平台及腓骨上端骨折,"
+  },
+  {
+   "qid": "batch055-Q013",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4445,
+   "topic": "开放性气胸识别与急救"
+  },
+  {
+   "qid": "batch055-Q014",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.6167,
+   "topic": "肺癌类型与部位"
+  },
+  {
+   "qid": "batch055-Q015",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4611,
+   "topic": "食管癌临床表现"
+  },
+  {
+   "qid": "batch055-Q016",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4429,
+   "topic": "胸腺瘤与重症肌无力"
+  },
+  {
+   "qid": "batch055-Q017",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.6524,
+   "topic": "肺癌压迫症状"
+  },
+  {
+   "qid": "batch055-Q034",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.7017,
+   "topic": "甲状腺手术神经损伤"
+  },
+  {
+   "qid": "batch055-Q035",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.7017,
+   "topic": "甲状腺手术神经损伤"
+  },
+  {
+   "qid": "batch055-Q036",
+   "type": "A2",
+   "bloom": "理解",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4247,
+   "topic": "乳腺癌体征机制"
+  },
+  {
+   "qid": "batch055-Q037",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3995,
+   "topic": "乳腺癌临床表现"
+  },
+  {
+   "qid": "batch055-Q038",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3812,
+   "topic": "甲状旁腺损伤与低钙血症"
+  },
+  {
+   "qid": "batch055-Q056",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.6445,
+   "topic": "斜疝与直疝鉴别"
+  },
+  {
+   "qid": "batch055-Q057",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4383,
+   "topic": "股疝临床特点"
+  },
+  {
+   "qid": "batch055-Q058",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4959,
+   "topic": "Richter 疝定义"
+  },
+  {
+   "qid": "batch055-Q059",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3749,
+   "topic": "婴幼儿腹股沟疝处理"
+  },
+  {
+   "qid": "batch055-Q071",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3112,
+   "topic": "腹膜炎典型体征"
+  },
+  {
+   "qid": "batch055-Q072",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.535,
+   "topic": "盆腔脓肿临床表现"
+  },
+  {
+   "qid": "batch055-Q073",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.6923,
+   "topic": "膈下脓肿部位与原发病"
+  },
+  {
+   "qid": "batch055-Q084",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4488,
+   "topic": "急性穿孔临床表现"
+  },
+  {
+   "qid": "batch055-Q085",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.5581,
+   "topic": "溃疡大出血临床表现"
+  },
+  {
+   "qid": "batch055-Q086",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4878,
+   "topic": "瘢痕性幽门梗阻表现"
+  },
+  {
+   "qid": "batch055-Q087",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.34,
+   "topic": "急性穿孔辅助检查"
+  },
+  {
+   "qid": "batch055-Q088",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.58,
+   "topic": "Borrmann分型识别"
+  },
+  {
+   "qid": "batch055-Q110",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.6273,
+   "topic": "肠梗阻类型判断"
+  },
+  {
+   "qid": "batch055-Q111",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4429,
+   "topic": "肠梗阻最常见病因"
+  },
+  {
+   "qid": "batch055-Q112",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4848,
+   "topic": "小肠扭转临床特点"
+  },
+  {
+   "qid": "batch055-Q113",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.5231,
+   "topic": "阑尾炎典型腹痛"
+  },
+  {
+   "qid": "batch055-Q114",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3329,
+   "topic": "妊娠期阑尾炎处理"
+  },
+  {
+   "qid": "batch055-Q115",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3606,
+   "topic": "阑尾周围脓肿处理"
+  },
+  {
+   "qid": "batch055-Q116",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4255,
+   "topic": "直肠指检价值"
+  },
+  {
+   "qid": "batch055-Q117",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.5464,
+   "topic": "低位直肠癌术式选择"
+  },
+  {
+   "qid": "batch055-Q118",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.1929,
+   "topic": "内痔临床表现"
+  },
+  {
+   "qid": "batch055-Q140",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4841,
+   "topic": "肝癌普查方案"
+  },
+  {
+   "qid": "batch055-Q141",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.3864,
+   "topic": "急性胆囊炎处理原则"
+  },
+  {
+   "qid": "batch055-Q142",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.475,
+   "topic": "Charcot 三联征"
+  },
+  {
+   "qid": "batch055-Q143",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3689,
+   "topic": "Reynolds 五联征"
+  },
+  {
+   "qid": "batch055-Q144",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3511,
+   "topic": "AOSC 急救核心"
+  },
+  {
+   "qid": "batch055-Q145",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4355,
+   "topic": "断流手术目的"
+  },
+  {
+   "qid": "batch055-Q146",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4176,
+   "topic": "分流手术目的"
+  },
+  {
+   "qid": "batch055-Q147",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4016,
+   "topic": "曲张静脉出血药物治疗"
+  },
+  {
+   "qid": "batch055-Q167",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.426,
+   "topic": "胆源性胰腺炎识别"
+  },
+  {
+   "qid": "batch055-Q168",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.5241,
+   "topic": "胰酶检查判读"
+  },
+  {
+   "qid": "batch055-Q169",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4058,
+   "topic": "重症胰腺炎基础治疗"
+  },
+  {
+   "qid": "batch055-Q170",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4782,
+   "topic": "胰头癌临床表现"
+  },
+  {
+   "qid": "batch055-Q179",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4553,
+   "topic": "Buerger 病临床表现"
+  },
+  {
+   "qid": "batch055-Q180",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3099,
+   "topic": "深静脉血栓形成高危因素"
+  },
+  {
+   "qid": "batch055-Q181",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4594,
+   "topic": "下肢深静脉血栓形成表现"
+  },
+  {
+   "qid": "batch055-Q182",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.3646,
+   "topic": "深静脉血栓禁忌挤压按摩"
+  },
+  {
+   "qid": "batch055-Q183",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.5393,
+   "topic": "急性动脉栓塞临床表现"
+  },
+  {
+   "qid": "batch055-Q197",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.7335,
+   "topic": "骑跨伤与前尿道损伤"
+  },
+  {
+   "qid": "batch055-Q198",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.6365,
+   "topic": "骨盆骨折与后尿道损伤"
+  },
+  {
+   "qid": "batch055-Q199",
+   "type": "A2",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.7375,
+   "topic": "尿路感染感染途径"
+  },
+  {
+   "qid": "batch055-Q200",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4928,
+   "topic": "肾盂肾炎与膀胱炎鉴别"
+  },
+  {
+   "qid": "batch055-Q201",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4422,
+   "topic": "输尿管生理狭窄"
+  },
+  {
+   "qid": "batch055-Q202",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4768,
+   "topic": "肾绞痛临床表现"
+  },
+  {
+   "qid": "batch055-Q203",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3626,
+   "topic": "小结石处理原则"
+  },
+  {
+   "qid": "batch055-Q204",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4671,
+   "topic": "大结石手术方式选择"
+  },
+  {
+   "qid": "batch055-Q205",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4195,
+   "topic": "膀胱癌首发症状"
+  },
+  {
+   "qid": "batch055-Q206",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.5621,
+   "topic": "肾癌三联征"
+  },
+  {
+   "qid": "batch055-Q207",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4183,
+   "topic": "BPH最早症状"
+  },
+  {
+   "qid": "batch055-Q225",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.5773,
+   "topic": "硬膜外血肿识别"
+  },
+  {
+   "qid": "batch055-Q226",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.5334,
+   "topic": "慢性硬脑膜下血肿"
+  },
+  {
+   "qid": "batch055-Q227",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.3922,
+   "topic": "脑脊液漏处理"
+  },
+  {
+   "qid": "batch055-Q257",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4062,
+   "topic": "脂肪栓塞综合征病例"
+  },
+  {
+   "qid": "batch055-Q258",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4391,
+   "topic": "缺血性肌挛缩"
+  },
+  {
+   "qid": "batch055-Q259",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.5063,
+   "topic": "影响骨折愈合局部因素"
+  },
+  {
+   "qid": "batch055-Q260",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4396,
+   "topic": "Colles骨折病例"
+  },
+  {
+   "qid": "batch055-Q261",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.5367,
+   "topic": "肱骨髁上骨折病例"
+  },
+  {
+   "qid": "batch055-Q262",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.64,
+   "topic": "股骨颈骨折病例"
+  },
+  {
+   "qid": "batch055-Q263",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3,
+   "topic": "骨盆骨折腹膜后血肿"
+  },
+  {
+   "qid": "batch055-Q264",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4717,
+   "topic": "肩关节前脱位病例"
+  },
+  {
+   "qid": "batch055-Q265",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.6037,
+   "topic": "髋关节后脱位病例"
+  },
+  {
+   "qid": "batch055-Q266",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3563,
+   "topic": "骨筋膜室综合征病例"
+  },
+  {
+   "qid": "batch055-Q267",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.3567,
+   "topic": "骨筋膜室早期体征与减压"
+  },
+  {
+   "qid": "batch055-Q268",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.6277,
+   "topic": "慢性骨髓炎病例"
+  },
+  {
+   "qid": "batch055-Q269",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.606,
+   "topic": "骨肉瘤病例"
+  },
+  {
+   "qid": "batch055-Q270",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.5655,
+   "topic": "骨肉瘤X线表现"
+  },
+  {
+   "qid": "batch055-Q271",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4642,
+   "topic": "骨巨细胞瘤病例"
+  },
+  {
+   "qid": "batch055-Q272",
+   "type": "A2",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4459,
+   "topic": "腰椎管狭窄病例"
+  },
+  {
+   "qid": "batch055-Q273",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3191,
+   "topic": "脊髓震荡病例"
+  },
+  {
+   "qid": "batch055-Q274",
+   "type": "A2",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3974,
+   "topic": "脊柱骨折搬运"
+  },
+  {
+   "qid": "batch055-Q018",
+   "type": "B1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.67,
+   "topic": "开放性气胸"
+  },
+  {
+   "qid": "batch055-Q019",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.67,
+   "topic": "张力性气胸"
+  },
+  {
+   "qid": "batch055-Q039",
+   "type": "B1",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4367,
+   "topic": "甲状腺癌分型"
+  },
+  {
+   "qid": "batch055-Q040",
+   "type": "B1",
+   "bloom": "记忆",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3253,
+   "topic": "甲状腺癌分型"
+  },
+  {
+   "qid": "batch055-Q060",
+   "type": "B1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.5138,
+   "topic": "腹股沟疝修补术式"
+  },
+  {
+   "qid": "batch055-Q061",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3558,
+   "topic": "股疝修补术式"
+  },
+  {
+   "qid": "batch055-Q089",
+   "type": "B1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.49,
+   "topic": "Borrmann Ⅰ型"
+  },
+  {
+   "qid": "batch055-Q090",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.6186,
+   "topic": "Borrmann Ⅲ型"
+  },
+  {
+   "qid": "batch055-Q091",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.5357,
+   "topic": "早期倾倒综合征表现"
+  },
+  {
+   "qid": "batch055-Q092",
+   "type": "B1",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4057,
+   "topic": "碱性反流性胃炎表现"
+  },
+  {
+   "qid": "batch055-Q119",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.75,
+   "topic": "麻痹性肠梗阻"
+  },
+  {
+   "qid": "batch055-Q120",
+   "type": "B1",
+   "bloom": "分析",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.6,
+   "topic": "肠扭转特点"
+  },
+  {
+   "qid": "batch055-Q121",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.225,
+   "topic": "肛裂临床表现"
+  },
+  {
+   "qid": "batch055-Q122",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.1929,
+   "topic": "内痔好发部位"
+  },
+  {
+   "qid": "batch055-Q148",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.6639,
+   "topic": "急性胆囊炎诊断"
+  },
+  {
+   "qid": "batch055-Q149",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.6306,
+   "topic": "急性胆管炎诊断"
+  },
+  {
+   "qid": "batch055-Q150",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3675,
+   "topic": "断流术识别"
+  },
+  {
+   "qid": "batch055-Q151",
+   "type": "B1",
+   "bloom": "分析",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3675,
+   "topic": "分流术识别"
+  },
+  {
+   "qid": "batch055-Q171",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3752,
+   "topic": "胰腺癌手术方式"
+  },
+  {
+   "qid": "batch055-Q172",
+   "type": "B1",
+   "bloom": "理解",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4225,
+   "topic": "胰体尾癌手术方式"
+  },
+  {
+   "qid": "batch055-Q184",
+   "type": "B1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4853,
+   "topic": "血栓闭塞性脉管炎诊断"
+  },
+  {
+   "qid": "batch055-Q185",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.5393,
+   "topic": "急性动脉栓塞诊断"
+  },
+  {
+   "qid": "batch055-Q208",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.5036,
+   "topic": "前尿道损伤"
+  },
+  {
+   "qid": "batch055-Q209",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.5464,
+   "topic": "后尿道损伤"
+  },
+  {
+   "qid": "batch055-Q210",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4422,
+   "topic": "输尿管生理狭窄"
+  },
+  {
+   "qid": "batch055-Q211",
+   "type": "B1",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4668,
+   "topic": "输尿管生理狭窄"
+  },
+  {
+   "qid": "batch055-Q212",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4385,
+   "topic": "膀胱癌首发症状"
+  },
+  {
+   "qid": "batch055-Q213",
+   "type": "B1",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4444,
+   "topic": "肾癌三联征"
+  },
+  {
+   "qid": "batch055-Q275",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.85,
+   "topic": "肩关节前脱位诊断"
+  },
+  {
+   "qid": "batch055-Q276",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.875,
+   "topic": "髋关节后脱位诊断"
+  },
+  {
+   "qid": "batch055-Q277",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4815,
+   "topic": "Colles骨折诊断"
+  },
+  {
+   "qid": "batch055-Q278",
+   "type": "B1",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.518,
+   "topic": "股骨颈骨折诊断"
+  },
+  {
+   "qid": "batch055-Q279",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.6131,
+   "topic": "骨肉瘤X线诊断"
+  },
+  {
+   "qid": "batch055-Q280",
+   "type": "B1",
+   "bloom": "理解",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.5633,
+   "topic": "骨巨细胞瘤诊断"
+  },
+  {
+   "qid": "batch055-Q281",
+   "type": "B1",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.5107,
+   "topic": "骨软骨瘤诊断"
+  },
+  {
+   "qid": "batch055-Q282",
+   "type": "B1",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.325,
+   "topic": "脊柱结核诊断"
+  },
+  {
+   "qid": "batch055-Q283",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.6277,
+   "topic": "急性骨髓炎诊断"
+  },
+  {
+   "qid": "batch055-Q284",
+   "type": "B1",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.6277,
+   "topic": "慢性骨髓炎诊断"
+  },
+  {
+   "qid": "batch055-Q285",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4841,
+   "topic": "脊柱骨折搬运方法"
+  },
+  {
+   "qid": "batch055-Q286",
+   "type": "B1",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4535,
+   "topic": "脊柱骨折错误搬运"
+  },
+  {
+   "qid": "batch055-Q020",
+   "type": "判断",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "肋骨骨折好发部位"
+  },
+  {
+   "qid": "batch055-Q021",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "张力性气胸急救"
+  },
+  {
+   "qid": "batch055-Q022",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "开放性气胸急救"
+  },
+  {
+   "qid": "batch055-Q023",
+   "type": "判断",
+   "bloom": "记忆",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4,
+   "topic": "进行性血胸判断"
+  },
+  {
+   "qid": "batch055-Q024",
+   "type": "判断",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "食管癌病理类型"
+  },
+  {
+   "qid": "batch055-Q041",
+   "type": "判断",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "甲状腺癌预后"
+  },
+  {
+   "qid": "batch055-Q042",
+   "type": "判断",
+   "bloom": "记忆",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4,
+   "topic": "甲状腺癌分型"
+  },
+  {
+   "qid": "batch055-Q043",
+   "type": "判断",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "乳腺癌体征机制"
+  },
+  {
+   "qid": "batch055-Q062",
+   "type": "判断",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "滑动疝性质"
+  },
+  {
+   "qid": "batch055-Q063",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4,
+   "topic": "股疝好发人群与嵌顿"
+  },
+  {
+   "qid": "batch055-Q074",
+   "type": "判断",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "继发性腹膜炎病因"
+  },
+  {
+   "qid": "batch055-Q075",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "盆腔脓肿特点"
+  },
+  {
+   "qid": "batch055-Q093",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "溃疡好发部位对应"
+  },
+  {
+   "qid": "batch055-Q094",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4,
+   "topic": "早期胃癌确诊手段"
+  },
+  {
+   "qid": "batch055-Q095",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4,
+   "topic": "晚期倾倒综合征机制"
+  },
+  {
+   "qid": "batch055-Q123",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "阑尾炎转移性腹痛"
+  },
+  {
+   "qid": "batch055-Q124",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4,
+   "topic": "妊娠期阑尾炎体征"
+  },
+  {
+   "qid": "batch055-Q125",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4,
+   "topic": "阑尾周围脓肿处理原则"
+  },
+  {
+   "qid": "batch055-Q126",
+   "type": "判断",
+   "bloom": "记忆",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.4,
+   "topic": "结肠癌首发表现"
+  },
+  {
+   "qid": "batch055-Q127",
+   "type": "判断",
+   "bloom": "理解",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4,
+   "topic": "肛裂三联征构成"
+  },
+  {
+   "qid": "batch055-Q128",
+   "type": "判断",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4,
+   "topic": "肛管直肠环意义"
+  },
+  {
+   "qid": "batch055-Q152",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.4,
+   "topic": "肝脓肿感染途径判断"
+  },
+  {
+   "qid": "batch055-Q153",
+   "type": "判断",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "胆囊结石检查判断"
+  },
+  {
+   "qid": "batch055-Q154",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4,
+   "topic": "AOSC 处理判断"
+  },
+  {
+   "qid": "batch055-Q155",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4,
+   "topic": "曲张出血急救判断"
+  },
+  {
+   "qid": "batch055-Q156",
+   "type": "判断",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4,
+   "topic": "Reynolds 五联征判断"
+  },
+  {
+   "qid": "batch055-Q173",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4,
+   "topic": "重症胰腺炎手术指征"
+  },
+  {
+   "qid": "batch055-Q186",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "深静脉血栓禁忌挤压按摩"
+  },
+  {
+   "qid": "batch055-Q187",
+   "type": "判断",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4,
+   "topic": "肺栓塞危重程度"
+  },
+  {
+   "qid": "batch055-Q188",
+   "type": "判断",
+   "bloom": "分析",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4,
+   "topic": "肺栓塞临床表现"
+  },
+  {
+   "qid": "batch055-Q214",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "尿路感染感染途径"
+  },
+  {
+   "qid": "batch055-Q215",
+   "type": "判断",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4,
+   "topic": "上尿路结石成分"
+  },
+  {
+   "qid": "batch055-Q216",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4,
+   "topic": "肾绞痛表现"
+  },
+  {
+   "qid": "batch055-Q217",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "BPH最早症状"
+  },
+  {
+   "qid": "batch055-Q218",
+   "type": "判断",
+   "bloom": "分析",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4,
+   "topic": "隐睾处理时机"
+  },
+  {
+   "qid": "batch055-Q219",
+   "type": "判断",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4,
+   "topic": "肾损伤血尿特点"
+  },
+  {
+   "qid": "batch055-Q228",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.4,
+   "topic": "颅内高压降颅压药物"
+  },
+  {
+   "qid": "batch055-Q229",
+   "type": "判断",
+   "bloom": "分析",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4,
+   "topic": "脑脊液漏禁忌"
+  },
+  {
+   "qid": "batch055-Q287",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "骨折专有体征判断"
+  },
+  {
+   "qid": "batch055-Q288",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "早期并发症归类"
+  },
+  {
+   "qid": "batch055-Q289",
+   "type": "判断",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "晚期并发症归类"
+  },
+  {
+   "qid": "batch055-Q290",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4,
+   "topic": "不当治疗对愈合影响"
+  },
+  {
+   "qid": "batch055-Q291",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "骨盆骨折合并症"
+  },
+  {
+   "qid": "batch055-Q292",
+   "type": "判断",
+   "bloom": "分析",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "慢性骨髓炎手术时机"
+  },
+  {
+   "qid": "batch055-Q293",
+   "type": "判断",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "骨软骨瘤性质判断"
+  },
+  {
+   "qid": "batch055-Q294",
+   "type": "判断",
+   "bloom": "记忆",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.4,
+   "topic": "骨肉瘤转移特点"
+  },
+  {
+   "qid": "batch055-Q295",
+   "type": "判断",
+   "bloom": "理解",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "腰椎管狭窄表现"
+  },
+  {
+   "qid": "batch055-Q296",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L1",
+   "new": "L1",
+   "closeness": 0.4,
+   "topic": "脊髓震荡预后"
+  },
+  {
+   "qid": "batch055-Q297",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4,
+   "topic": "外旋角度鉴别"
+  },
+  {
+   "qid": "batch055-Q298",
+   "type": "判断",
+   "bloom": "应用",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.4,
+   "topic": "脊柱结核节段判断"
+  },
+  {
+   "qid": "batch055-Q025",
+   "type": "X",
+   "bloom": "记忆",
+   "old": "L2",
+   "new": "L2",
+   "closeness": 0.3314,
+   "topic": "肺癌病理类型"
+  },
+  {
+   "qid": "batch055-Q026",
+   "type": "X",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.16,
+   "topic": "开胸探查指征"
+  },
+  {
+   "qid": "batch055-Q027",
+   "type": "X",
+   "bloom": "记忆",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.0,
+   "topic": "不属于骨关节炎导致的畸形"
+  },
+  {
+   "qid": "batch055-Q044",
+   "type": "X",
+   "bloom": "理解",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3333,
+   "topic": "乳腺囊性增生病"
+  },
+  {
+   "qid": "batch055-Q045",
+   "type": "X",
+   "bloom": "理解",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.4333,
+   "topic": "乳头内陷鉴别"
+  },
+  {
+   "qid": "batch055-Q046",
+   "type": "X",
+   "bloom": "理解",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.56,
+   "topic": "甲状旁腺损伤"
+  },
+  {
+   "qid": "batch055-Q047",
+   "type": "X",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.5,
+   "topic": "急性乳腺炎处理"
+  },
+  {
+   "qid": "batch055-Q048",
+   "type": "X",
+   "bloom": "记忆",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.7275,
+   "topic": "可用甲状腺素治疗的甲状腺"
+  },
+  {
+   "qid": "batch055-Q064",
+   "type": "X",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4334,
+   "topic": "特殊类型疝鉴别"
+  },
+  {
+   "qid": "batch055-Q076",
+   "type": "X",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.3889,
+   "topic": "腹腔脓肿好发部位"
+  },
+  {
+   "qid": "batch055-Q096",
+   "type": "X",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.28,
+   "topic": "胃大部切除术后远期并发症"
+  },
+  {
+   "qid": "batch055-Q097",
+   "type": "X",
+   "bloom": "记忆",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4,
+   "topic": "幽门梗阻患者术前应做的准"
+  },
+  {
+   "qid": "batch055-Q129",
+   "type": "X",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.5711,
+   "topic": "直肠癌术式适应证"
+  },
+  {
+   "qid": "batch055-Q130",
+   "type": "X",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.4945,
+   "topic": "内痔表现与分度"
+  },
+  {
+   "qid": "batch055-Q131",
+   "type": "X",
+   "bloom": "记忆",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.55,
+   "topic": "下列肛门部疾患中,可便鲜"
+  },
+  {
+   "qid": "batch055-Q132",
+   "type": "X",
+   "bloom": "理解",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.3286,
+   "topic": "下列关于肛裂的叙述,正确"
+  },
+  {
+   "qid": "batch055-Q157",
+   "type": "X",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.32,
+   "topic": "肝脓肿感染途径多选"
+  },
+  {
+   "qid": "batch055-Q158",
+   "type": "X",
+   "bloom": "应用",
+   "old": "L4",
+   "new": "L4",
+   "closeness": 0.3165,
+   "topic": "曲张静脉出血处理多选"
+  },
+  {
+   "qid": "batch055-Q159",
+   "type": "X",
+   "bloom": "记忆",
+   "old": "L4",
+   "new": "L2",
+   "closeness": 0.3,
+   "topic": "下列属于Calot三角边"
+  },
+  {
+   "qid": "batch055-Q160",
+   "type": "X",
+   "bloom": "记忆",
+   "old": "L4",
+   "new": "L2",
+   "closeness": 0.0,
+   "topic": "属于化脓性炎的疾病有"
+  },
+  {
+   "qid": "batch055-Q161",
+   "type": "X",
+   "bloom": "记忆",
+   "old": "L4",
+   "new": "L2",
+   "closeness": 0.2,
+   "topic": "胆道疾病的常见并发症有"
+  },
+  {
+   "qid": "batch055-Q174",
+   "type": "X",
+   "bloom": "分析",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.1778,
+   "topic": "胰腺炎非手术治疗"
+  },
+  {
+   "qid": "batch055-Q175",
+   "type": "X",
+   "bloom": "记忆",
+   "old": "L4",
+   "new": "L2",
+   "closeness": 0.4925,
+   "topic": "支持重症急性胰腺炎的实验"
+  },
+  {
+   "qid": "batch055-Q189",
+   "type": "X",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3871,
+   "topic": "深静脉血栓形成高危因素"
+  },
+  {
+   "qid": "batch055-Q220",
+   "type": "X",
+   "bloom": "分析",
+   "old": "L4",
+   "new": "L3",
+   "closeness": 0.3,
+   "topic": "输尿管生理狭窄"
+  },
+  {
+   "qid": "batch055-Q221",
+   "type": "X",
+   "bloom": "理解",
+   "old": "L4",
+   "new": "L2",
+   "closeness": 0.2667,
+   "topic": "胸腰椎骨折的临床表现包括"
+  },
+  {
+   "qid": "batch055-Q222",
+   "type": "X",
+   "bloom": "理解",
+   "old": "L4",
+   "new": "L2",
+   "closeness": 0.5,
+   "topic": "胆道出血的原因有"
+  },
+  {
+   "qid": "batch055-Q230",
+   "type": "X",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3667,
+   "topic": "脑脊液漏处理要点"
+  },
+  {
+   "qid": "batch055-Q299",
+   "type": "X",
+   "bloom": "应用",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.0,
+   "topic": "骨折早期并发症列举"
+  },
+  {
+   "qid": "batch055-Q300",
+   "type": "X",
+   "bloom": "分析",
+   "old": "L3",
+   "new": "L3",
+   "closeness": 0.3308,
+   "topic": "骨巨细胞瘤特点"
+  }
+ ],
+ "type_counts": {
+  "A2": [
+   0,
+   15,
+   47,
+   18
+  ],
+  "A1": [
+   22,
+   53,
+   25,
+   0
+  ],
+  "B1": [
+   0,
+   15,
+   19,
+   6
+  ],
+  "判断": [
+   5,
+   23,
+   14,
+   8
+  ],
+  "X": [
+   0,
+   7,
+   12,
+   11
+  ]
+ },
+ "moved": 25,
+ "global": [
+  0.09,
+  0.37666666666666665,
+  0.39,
+  0.14333333333333334
+ ]
+}

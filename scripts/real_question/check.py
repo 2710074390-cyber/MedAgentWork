@@ -264,17 +264,25 @@ def run_check(
         for fam in ("kaoyan", "zhiyi"):
             ratio = family_counts[fam] / total
             st = plan_status.get(fam, {}) if plan else {}
+            # plan 里 quota_status 若被写成字符串（{"kaoyan": "met"}），下面 st.get 会炸成
+            # AttributeError，terminal 只看到 UNPARSABLE、看不到真正原因。这里先落成 dict。
+            st_dict = st if isinstance(st, dict) else {}
             # 未提供 plan 时只做实际占比校验（旧调用兼容）；提供 plan 才校验配额状态语义。
             issues = _quota_status_issues(fam, st, plan) if plan else []
             if issues:
                 quota_status_issues.extend(issues)
                 failures.append(f"{fam}_quota_status_invalid")
             # 只有「候选不足（减量/取消/按 HC-28 延后核验）」才允许低于 15%
-            shortfall_ok = st.get("status") in SHORTFALL_STATUSES and not issues
+            shortfall_ok = st_dict.get("status") in SHORTFALL_STATUSES and not issues
+            # disabled = 本批没给这一族配额（requested=0，由用户裁定剔除该题源）。
+            # 没有目标就没有「占比不达标」，不该拿 15% 下限判它——否则任何
+            # 「只取一族真题」的批次都会在终审被这条卡死（batch055：考研 25% / 执医 0%，2026-12-18）。
+            disabled_ok = (st_dict.get("status") == "disabled"
+                           and st_dict.get("requested") == 0 and not issues)
             # 2026-11-03：配额仍默认强制（用户裁定配额保留）；
             # 仅授权/版权门禁被取消。比例照常统计并写入报告。
             if enforce_quota:
-                if ratio < require_ratio and not shortfall_ok:
+                if ratio < require_ratio and not (shortfall_ok or disabled_ok):
                     failures.append(f"{fam}_ratio_below_{require_ratio}")
                 if ratio > max_ratio:
                     failures.append(f"{fam}_ratio_above_{max_ratio}")

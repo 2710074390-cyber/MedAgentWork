@@ -405,7 +405,9 @@ def _find_keypoints(batch_id: str, batch_data: dict):
                  f"输入素材/**/{subject}*重点*.md"]
     pats += [f"输入素材/{subject}/**/*教师重点*.md"] if subject else []
     for pat in pats:
-        hits = sorted([Path(p) for p in glob.glob(str(BASE / pat))])
+        # 2026-12-18: 模式里用了 **，此前未传 recursive=True，导致「输入素材/<科目>/xxx.md」
+        # 这类两级路径永远匹配不到（batch055 实测：教师重点清单明明存在却判「无输入」→ KP 门禁被 SKIP）。
+        hits = sorted([Path(p) for p in glob.glob(str(BASE / pat), recursive=True)])
         if hits:
             return hits[0]
     return None
@@ -877,6 +879,14 @@ def boundary_a5(ctx):
         return [_result("GATE-A5", "SKIP", code="DRY_RUN", evidence={"md": str(md), "dry_run": True})]
     if kp is not None:
         argv = _py("scripts/check_keypoint_coverage.py", "--keypoints", kp, "--md", md, "--json")
+        # 2026-12-18: 锚定清单可能存在配套豁免清单（<清单名>_allowlist*.txt），
+        # 用于豁免清单自身元数据被硬事实抽取器误切出的条目（batch055：09周、94.5%）。
+        # 此前 driver 从不传 --allowlist，导致人工核定的豁免在门禁上失效。
+        _kp = Path(kp)
+        _allow = sorted(_kp.parent.glob(f"{_kp.stem}_allowlist*.txt")) or \
+                 sorted(_kp.parent.glob("*allowlist*.txt"))
+        if _allow:
+            argv += ["--allowlist", str(_allow[0])]
         rc, text, ms = _run(argv, ctx.timeout)
         status = _mapped("check_keypoint_coverage", rc)
         if status == "SKIP":

@@ -1,0 +1,169 @@
+{
+  "report_metadata": {
+    "batch_id": "batch055",
+    "stage": "A3",
+    "source_file": "中间产物/batch055/ALL_questions.json",
+    "source_sha256": "f39f4af309b3d515bd9c424663dbd0bad630bae1f2451be8ca1c40c35ec200bf",
+    "generated_at": "2026-12-18T22:13:55",
+    "gate_decision": "PASS",
+    "reviewer": "MedQC",
+    "overall_score": 8.7,
+    "upstream_receipt": "a2 阶段 driver check PASS（回执见 最终产物/batch055/_gate_ledger.json）"
+  },
+  "batch": "batch055",
+  "subject": "外科学",
+  "stage": "A3",
+  "agent": "MedQC",
+  "total": 300,
+  "overall_score": 8.7,
+  "dimensions": [
+    {
+      "dimension": "D1_题干与选项质量",
+      "score": 10.0,
+      "note": "题干/选项空值或重复 0 题；解析过短 0 题"
+    },
+    {
+      "dimension": "D2_答案唯一性",
+      "score": 10.0,
+      "note": "答案字母非法/单选正确项≠1/多选<2 项 0 题"
+    },
+    {
+      "dimension": "D3_解析完备性",
+      "score": 10.0,
+      "note": "逐项 why 重复 0 题、过短 0 题、总述过短 0 题"
+    },
+    {
+      "dimension": "D4_教师重点覆盖",
+      "score": 9.7,
+      "note": "题目 keypoint_ref 覆盖 114/118 条教师重点；未出题 第3条,第8条,第14条,第16条"
+    },
+    {
+      "dimension": "D5_难度分层",
+      "score": 4.3,
+      "note": "题型内难度 TVD 均值 0.199（≤0.30 视为可接受）；L1/L2/L3/L4 = 27/113/116/44"
+    },
+    {
+      "dimension": "D6_干扰项机制",
+      "score": 10.0,
+      "note": "未标干扰项机制/误认的题 0 题"
+    },
+    {
+      "dimension": "D7_选项位置分布",
+      "score": 10.0,
+      "note": "单选正确项字母分布 {'A': 20.0, 'B': 20.0, 'C': 20.0, 'D': 20.0, 'E': 20.0}"
+    },
+    {
+      "dimension": "D8_多选题组合分布",
+      "score": 6.7,
+      "note": "正确项个数分布 {2: 10, 3: 12, 4: 8}（共 30 题）"
+    },
+    {
+      "dimension": "D9_判断题真值平衡",
+      "score": 7.3,
+      "note": "真值 A:B = 27:23（54% 判对为正确选项）"
+    },
+    {
+      "dimension": "D10_章节分布一致性",
+      "score": 8.2,
+      "note": "12 个模块，题量 {'M01': 27, 'M02': 21, 'M03': 16, 'M04': 12, 'M05': 21, 'M06': 35, 'M07': 29, 'M08': 14, 'M09': 14, 'M10': 33, 'M11': 8, 'M12': 70}"
+    },
+    {
+      "dimension": "D20_B1型题专项",
+      "score": 10.0,
+      "note": "B1 20 组 40 题；组内≥2题=True 组内选项一致=True 组名唯一=True 答案不全同=True；组内答案分布 {'A': 18, 'C': 7, 'B': 14, 'E': 1}"
+    }
+  ],
+  "bloom_distribution": {
+    "actual": {
+      "记忆": 24.7,
+      "理解": 18.7,
+      "应用": 41.0,
+      "分析": 15.7
+    },
+    "counts": {
+      "记忆": 74,
+      "理解": 56,
+      "应用": 123,
+      "分析": 47
+    },
+    "target": {
+      "记忆": 20,
+      "理解": 20,
+      "应用": 45,
+      "分析": 15
+    },
+    "deviation_pct": {
+      "记忆": 4.7,
+      "理解": -1.3,
+      "应用": -4.0,
+      "分析": 0.7
+    },
+    "max_deviation_pct": 4.7,
+    "gate_note": "Bloom 与 target_bloom 最大偏差 4.7% ≤ 15%"
+  },
+  "type_distribution": {
+    "actual": {
+      "A1": 100,
+      "A2": 80,
+      "B1": 40,
+      "判断": 50,
+      "X": 30
+    },
+    "target": {
+      "A1": 100,
+      "A2": 80,
+      "B1": 40,
+      "判断": 50,
+      "X": 30
+    }
+  },
+  "difficulty_distribution": {
+    "L1": 27,
+    "L2": 113,
+    "L3": 116,
+    "L4": 44
+  },
+  "multi_n_correct": {
+    "2": 10,
+    "3": 12,
+    "4": 8
+  },
+  "judge_truth": {
+    "A": 27,
+    "B": 23
+  },
+  "option_position_pct": {
+    "A": 20.0,
+    "B": 20.0,
+    "C": 20.0,
+    "D": 20.0,
+    "E": 20.0
+  },
+  "checks": {
+    "duplicate_stems": 0,
+    "missing_explanation": 0,
+    "missing_learning_value": 0,
+    "missing_source_page": 0,
+    "keypoint_coverage": "114/118",
+    "keypoint_gaps": [
+      "第3条",
+      "第8条",
+      "第14条",
+      "第16条"
+    ],
+    "bank_conformance": "PASS",
+    "validate_full_fail": 0,
+    "validate_full_warn": 130,
+    "learning_value": "PASS 271 / WARN 29 / FAIL 0"
+  },
+  "issues": [],
+  "gate_decision": "PASS",
+  "conclusion": "PASS",
+  "note": "A3 实测：validate 300 题 fail=0 warn=130；批次规则由 driver 侧独立判定；check_bank_conformance PASS；学习价值 PASS 271 / WARN 29 / FAIL 0；逐项 why 重复 0 题；Bloom 最大偏差 4.7%；D20=10.0。教师重点未单独出题：第3条,第8条,第14条,第16条（题量 300 为交付口径，这 4 条以选项/解析形式间接覆盖，复习资料侧 118/118 全落点）。",
+  "evidence": {
+    "validate_report": "reports/validate/validate_options_report_batch055.json",
+    "bank_conformance": "reports/bank_conformance_batch055.json",
+    "learning_value": "reports/learning_value_batch055.json",
+    "generator": "中间产物/batch055/make_a3.py"
+  }
+}
