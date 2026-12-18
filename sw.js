@@ -12,8 +12,16 @@
    设为 no-store；bump 版本让老客户端立刻换掉带旧徽章逻辑的应用壳。
    2026-10-31：v5 —— 技能包链接由 releases/tag/v2.1 改指向仓库主页；
    bump 版本让老客户端换掉带旧链接的应用壳。
+   2026-12-08：v9 —— 大四上新增「妇产科学（案例分析专项）」PDF 入口；
+   bump 版本让老客户端换掉不含该入口的应用壳。
+   2026-12-08：v10 —— 大四上新增「妇产科学（教师重点版·TKC）」PDF 入口；
+   bump 版本让老客户端换掉不含该入口的应用壳。
+   2026-12-08：v11 —— 「妇产科学（案例分析专项）」归入教师重点类并置顶；
+   bump 版本让老客户端换掉旧排序的应用壳。
+   2026-12-08：v12 —— 案例分析 PDF 换为五色荧光标记版（病史/症状/生命体征/体征/实验室影像）；
+   bump 版本让老客户端换掉旧文件卡片。
 */
-const VERSION = 'maw-v8';
+const VERSION = 'maw-v12';
 const SHELL_CACHE = VERSION + '-shell';
 const ASSET_CACHE = VERSION + '-assets';
 const SHELL = ['/', '/index.html', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png'];

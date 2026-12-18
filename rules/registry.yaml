@@ -725,6 +725,16 @@ rules:
     source_refs: ["SOUL.md:333"]
     status: active
 
+  - id: HC-32
+    aliases: []
+    title: 复习资料体例统一为教材浓缩版（TKC v1.0）
+    kind: process
+    severity: hard
+    detector: {type: command, cmd: "python scripts/check_review_detail.py --md <md> --mode condensed --profile release_teacher_keypoint_condensed"}
+    notes: "新产出/重做的主复习资料只用教材浓缩版体例；禁用 BPA 蓝图版、旧九槽位模板与复习手册体例。必须并入 HC-31 核验结果；存量产物不追溯。"
+    source_refs: ["SOUL.md:350", "docs/教师重点浓缩版_生成规则_v1.0.md"]
+    status: active
+
   # ── 概念标注（HC-27）────────────────────────────────────────
   - id: R-CONCEPT-SOURCE
     aliases: [HC-27]

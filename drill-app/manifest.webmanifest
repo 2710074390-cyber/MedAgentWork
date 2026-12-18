@@ -1,0 +1,17 @@
+{
+  "name": "MedKit · 医学题库工坊",
+  "short_name": "MedKit",
+  "description": "MedKit 医学题库工坊网页版：内置校内大纲题库，点选项即判分，判错自动进错题本，间隔复习，AI 出题 / 答疑用你自己的 Key。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#141311",
+  "theme_color": "#2b5c4b",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "brand/medkit-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "brand/medkit-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "brand/medkit-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
