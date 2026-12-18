@@ -1,0 +1,574 @@
+[
+ {
+  "bank_id": "batch055-Q098",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "A1",
+  "topic": "肠梗阻分类",
+  "stem": "肠梗阻按梗阻原因分类，临床上最为常见的类型是",
+  "answer": "E",
+  "answer_text": "机械性肠梗阻",
+  "spec_take": "按原因分：机械、动力、血运；机械最常见。",
+  "spec_exp": "肠梗阻按原因分为机械性、动力性、血运性；按血运分为单纯性与绞窄性；其中机械性最常见。",
+  "spec_quote": "机械性肠梗阻：各种原因引起肠腔狭小或不通",
+  "spec_page": 391,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q099",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "A1",
+  "topic": "左右半结肠癌差异",
+  "stem": "关于左、右半结肠癌临床表现的差异，正确的是",
+  "answer": "B",
+  "answer_text": "右半结肠肠腔大，以隆起型多见，易出现腹痛、腹部肿块和全身症状",
+  "spec_take": "右半看肿块全身，左半看梗阻排便。",
+  "spec_exp": "右半结肠腔大、隆起型多见，以腹痛、腹块和全身症状为主；左半结肠腔小、浸润型多见，以梗阻和排便习惯改变为主。",
+  "spec_quote": "一般右半结肠肠腔大，以隆起型多见",
+  "spec_page": 420,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q100",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "A1",
+  "topic": "结肠癌首发表现",
+  "stem": "结肠癌最早出现的症状常为",
+  "answer": "E",
+  "answer_text": "排便习惯与粪便性状的改变",
+  "spec_take": "结肠癌首发：排便习惯与性状改变。",
+  "spec_exp": "结肠癌早期常无特殊症状，排便习惯与粪便性状改变常为最早出现的症状，其后可出现腹痛、腹块、梗阻和全身症状。",
+  "spec_quote": "排便习惯与粪便性状的改变　常为最早出现的症状",
+  "spec_page": 419,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q101",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "A1",
+  "topic": "肛裂三联征",
+  "stem": "肛裂典型“三联征”包括",
+  "answer": "B",
+  "answer_text": "裂口、前哨痔、肛乳头肥大",
+  "spec_take": "肛裂三联征：裂口+前哨痔+肛乳头肥大。",
+  "spec_exp": "慢性肛裂时裂口、前哨痔、肛乳头肥大常同时存在，称为肛裂三联征，是肛裂的典型临床表现。",
+  "spec_quote": "因裂口、前哨痔、肛乳头肥大常同时存在，故称肛裂",
+  "spec_page": 429,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q110",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "A2",
+  "topic": "肠梗阻类型判断",
+  "stem": "男，60岁。腹部手术后第5天出现腹胀、持续性隐痛，呕吐频繁。查体：全腹均匀膨隆，肠鸣音减弱，腹部压痛轻、无固定压痛及腹膜刺激征。该肠梗阻最属于",
+  "answer": "D",
+  "answer_text": "麻痹性（动力性）肠梗阻",
+  "spec_take": "术后全腹胀+肠鸣音消失=麻痹性肠梗阻。",
+  "spec_exp": "麻痹性肠梗阻属动力性，多发生在腹腔手术后、腹部创伤或弥漫性腹膜炎后；表现为全腹均匀腹胀、肠鸣音减弱或消失，无阵发性绞痛。",
+  "spec_quote": "动力性肠梗阻：又分为麻痹性与痉挛性两类",
+  "spec_page": 391,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q111",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "A2",
+  "topic": "肠梗阻最常见病因",
+  "stem": "男，55岁。10年前因胃穿孔行胃大部切除术，近期反复阵发性腹痛伴腹胀、呕吐，排气排便减少。腹部平片见多个阶梯状液气平面。最可能的肠梗阻病因是",
+  "answer": "E",
+  "answer_text": "粘连性肠梗阻",
+  "spec_take": "腹部手术史+梗阻=粘连性肠梗阻。",
+  "spec_exp": "临床上粘连性肠梗阻最为常见，多发生于既往有腹部手术、损伤或炎症病史的病人；平片可见阶梯状液气平面。",
+  "spec_quote": "粘连性肠梗阻是肠梗阻最常见的一种类型",
+  "spec_page": 395,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q112",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "A2",
+  "topic": "小肠扭转临床特点",
+  "stem": "男，42岁。饱餐后突发剧烈腹部绞痛，持续性疼痛阵发性加剧，疼痛放射至腰背部，呕吐频繁。查体：腹胀不对称，可扪及有压痛的扩张肠袢，肠鸣音减弱。最可能的诊断是",
+  "answer": "D",
+  "answer_text": "小肠扭转（闭袢绞窄型）",
+  "spec_take": "饱餐后绞痛+腰背放射+腹胀不对称=肠扭转。",
+  "spec_exp": "肠扭转是闭袢性肠梗阻加绞窄性肠梗阻，发病急骤、发展迅速；小肠扭转多在饱餐后发作，疼痛放射腰背部，腹胀不对称。",
+  "spec_quote": "肠扭转是闭袢性肠梗阻加绞窄性肠梗阻",
+  "spec_page": 396,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q113",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "A2",
+  "topic": "阑尾炎典型腹痛",
+  "stem": "男，28岁。进食后出现上腹部隐痛，随后疼痛固定于右下腹，伴恶心。查体：麦氏点固定压痛，轻度反跳痛。最符合的腹痛经过是",
+  "answer": "B",
+  "answer_text": "始于上腹，经脐部再转移至右下腹",
+  "spec_take": "转移性腹痛：上腹→脐周→右下腹。",
+  "spec_exp": "典型阑尾炎腹痛发作始于上腹，逐渐移向脐部，数小时后转移并局限右下腹；麦氏点固定压痛是常见重要体征。",
+  "spec_quote": "典型的腹痛发作始于上腹，逐渐移向脐部",
+  "spec_page": 403,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q114",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "A2",
+  "topic": "妊娠期阑尾炎处理",
+  "stem": "女，26岁，妊娠20周。转移性右下腹痛伴发热2天，查体：右下腹压痛、轻度肌紧张，胎心正常。关于其处理原则，正确的是",
+  "answer": "A",
+  "answer_text": "以早期阑尾切除术为主，妊娠后期感染难以控制更应早期手术",
+  "spec_take": "妊娠期阑尾炎：早期切除，不是保守到分娩。",
+  "spec_exp": "妊娠中期子宫增大使阑尾推向右上腹，腹膜刺激征不明显、腹膜炎不易局限；治疗以早期阑尾切除为主，围手术期加用黄体酮。",
+  "spec_quote": "妊娠后期的腹腔感染难以控制，更应早期手术",
+  "spec_page": 408,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q115",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "A2",
+  "topic": "阑尾周围脓肿处理",
+  "stem": "男，35岁。右下腹痛1周，发热38.5℃。查体：右下腹饱满，可扪及一边界不清、固定的压痛性肿块。影像提示阑尾周围积液包块。恰当的处理是",
+  "answer": "C",
+  "answer_text": "在超声引导下穿刺抽脓冲洗或置管引流，必要时切开引流",
+  "spec_take": "阑尾周围脓肿：先引流，三月后择期切阑尾。",
+  "spec_exp": "阑尾周围脓肿先穿刺抽脓冲洗或置管引流，必要时切开引流；治愈后约3个月择期手术切除阑尾，效果优于急诊手术。",
+  "spec_quote": "一经诊断即应在超声引导下穿刺抽脓冲洗或置管引流",
+  "spec_page": 407,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q116",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "A2",
+  "topic": "直肠指检价值",
+  "stem": "男，62岁。间断大便带血2个月，伴排便次数增多。直肠指诊在距肛缘4cm处触及一菜花状肿物，质硬，指套染血。该检查对发现低位直肠癌的价值是",
+  "answer": "D",
+  "answer_text": "是诊断低位直肠癌最重要的体格检查",
+  "spec_take": "低位直肠癌靠指诊，指诊阴性还要查肠镜。",
+  "spec_exp": "直肠指诊简单而重要，约70%直肠癌可在指诊时发现；指诊阴性不能排除近端病变，便血者应进一步行肠镜检查。",
+  "spec_quote": "直肠指诊是诊断低位直肠癌最重要的体格检查",
+  "spec_page": 422,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q117",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "A2",
+  "topic": "低位直肠癌术式选择",
+  "stem": "男，58岁。大便变细、带血3个月，肠镜见肿瘤距肛缘3cm，病理腺癌。查体：肿瘤已侵犯肛管外括约肌，肛门括约肌张力差，既往肛门失禁。最适宜的根治术式是",
+  "answer": "A",
+  "answer_text": "腹会阴切除术（Miles 手术）",
+  "spec_take": "括约肌受累/失禁→Miles；括约肌完好→Dixon。",
+  "spec_exp": "直肠癌侵犯外括约肌或肛提肌、合并肛门失禁时行 Miles 手术，于左下腹永久性乙状结肠造口；括约肌未受累且无失禁者可行 Dixon 保肛。",
+  "spec_quote": "腹会阴切除术（Miles 手术）",
+  "spec_page": 423,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q118",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "A2",
+  "topic": "内痔临床表现",
+  "stem": "女，35岁。间歇性便后滴血1个月，色鲜红，排便时痔核脱出，便后可自行还纳，无明显肛门剧痛。最可能的诊断是",
+  "answer": "E",
+  "answer_text": "内痔",
+  "spec_take": "无痛性便后滴血+脱出=内痔。",
+  "spec_exp": "内痔主要表现为出血和脱出；好发截石位3、7、11点；未血栓嵌顿时无疼痛，脱出程度可分四度。",
+  "spec_quote": "内痔的主要临床表现是出血和脱出",
+  "spec_page": 435,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q119",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "B1",
+  "topic": "麻痹性肠梗阻",
+  "stem": "患者，男，48岁，弥漫性腹膜炎后全腹均匀腹胀，肠鸣音减弱或消失，无阵发性绞痛。最可能的类型是",
+  "answer": "B",
+  "answer_text": "麻痹性肠梗阻",
+  "spec_take": "弥漫腹膜炎后腹胀+肠鸣消失=麻痹性。",
+  "spec_exp": "麻痹性肠梗阻表现为全腹均匀腹胀、肠鸣音减弱或消失，无阵发性绞痛；机械性梗阻则肠鸣音亢进。",
+  "spec_quote": "单纯性肠梗阻：仅有肠内容物通过受阻，无肠管血运障碍",
+  "spec_page": 392,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q120",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "B1",
+  "topic": "肠扭转特点",
+  "stem": "患者，男，40岁，饱餐后突发剧烈绞痛，腹痛放射至腰背部，腹部隆起不均匀对称，可扪及压痛扩张肠袢。最可能的类型是",
+  "answer": "E",
+  "answer_text": "闭袢性肠扭转",
+  "spec_take": "饱餐后腰背放射+不对称腹胀=肠扭转。",
+  "spec_exp": "肠扭转好发小肠和乙状结肠，属闭袢绞窄性梗阻，起病急骤、发展迅速，腹胀不对称是其特点。",
+  "spec_quote": "腹部隆起不均匀对称，是肠扭转等闭袢性肠梗阻的特点",
+  "spec_page": 393,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q121",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "B1",
+  "topic": "肛裂临床表现",
+  "stem": "患者，男，30岁，便秘后排便时刀割样剧痛，便后间歇再次剧痛，肛管后正中见条形溃疡，伴前哨痔和肥大肛乳头。最可能的诊断是",
+  "answer": "B",
+  "answer_text": "肛裂",
+  "spec_take": "周期性疼痛+后正中溃疡=肛裂。",
+  "spec_exp": "肛裂多位于肛管后正中，表现为周期性疼痛、便后少量鲜血；慢性期裂口、前哨痔、肛乳头肥大构成三联征。",
+  "spec_quote": "下端皮肤因炎症、水肿及静脉、淋巴回流受阻，形成袋状皮垂向下突出于肛门外",
+  "spec_page": 429,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q122",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "B1",
+  "topic": "内痔好发部位",
+  "stem": "患者，女，32岁，间歇性便时滴血，排便时痔核脱出可自行还纳，好发于截石位3点、7点、11点。最可能的诊断是",
+  "answer": "A",
+  "answer_text": "内痔",
+  "spec_take": "无痛滴血+脱出+3/7/11点=内痔。",
+  "spec_exp": "内痔主要临床表现为出血和脱出，好发截石位3、7、11点位；根据脱出程度分为四度。",
+  "spec_quote": "内痔的好发部位为截石位3 点、7 点、11 点位",
+  "spec_page": 435,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q123",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "判断",
+  "topic": "阑尾炎转移性腹痛",
+  "stem": "急性阑尾炎的腹痛一开始即局限在右下腹，呈持续性剧痛，不经过脐周。",
+  "answer": "B",
+  "answer_text": "错误",
+  "spec_take": "阑尾炎腹痛走：上腹→脐周→右下腹。",
+  "spec_exp": "典型阑尾炎腹痛始于上腹，逐渐移向脐部，6～8小时后转移并局限右下腹；部分病例发病开始即右下腹痛。",
+  "spec_quote": "约70%～80% 的病人具有这种典型的转移性腹痛的特点",
+  "spec_page": 403,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   },
+   {
+    "rule": "R16",
+    "detail": "source_quote 未能在 teacher_anchor 中逐字命中（禁止自报 exact）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q124",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "判断",
+  "topic": "妊娠期阑尾炎体征",
+  "stem": "妊娠中期盲肠和阑尾被增大的子宫推挤向右上腹移位，压痛部位随之上移。",
+  "answer": "A",
+  "answer_text": "正确",
+  "spec_take": "孕中期阑尾上移到右上腹，体征偏轻。",
+  "spec_exp": "妊娠中期阑尾随子宫增大向右上腹移位，压痛上移；大网膜难以包裹，腹膜炎不易局限而易扩散。",
+  "spec_quote": "妊娠中期子宫增大较快，盲肠和阑尾被增大的子宫推挤向右上腹移位",
+  "spec_page": 408,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q125",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "判断",
+  "topic": "阑尾周围脓肿处理原则",
+  "stem": "阑尾周围脓肿确诊后应立即急诊手术，一期切除阑尾并彻底清理脓腔。",
+  "answer": "B",
+  "answer_text": "错误",
+  "spec_take": "周围脓肿先引流，三月后择期切阑尾。",
+  "spec_exp": "阑尾周围脓肿以引流为主，炎症控制后择期切除阑尾；急诊手术并非周围脓肿的首选处理。",
+  "spec_quote": "应在治愈后3 个月左右择期手术切除阑尾",
+  "spec_page": 407,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q126",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "判断",
+  "topic": "结肠癌首发表现",
+  "stem": "排便习惯与粪便性状的改变常为结肠癌最早出现的症状。",
+  "answer": "A",
+  "answer_text": "正确",
+  "spec_take": "结肠癌首发：排便习惯与性状改变。",
+  "spec_exp": "结肠癌早期常无特殊症状，排便习惯与粪便性状改变常为最早出现的症状，其后可出现腹痛、腹块、梗阻和全身症状。",
+  "spec_quote": "排便习惯与粪便性状的改变　常为最早出现的症状",
+  "spec_page": 419,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q127",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "判断",
+  "topic": "肛裂三联征构成",
+  "stem": "慢性肛裂下端袋状皮垂称为前哨痔，与裂口、肥大肛乳头共同构成肛裂三联征。",
+  "answer": "A",
+  "answer_text": "正确",
+  "spec_take": "前哨痔=肛裂三联征之一。",
+  "spec_exp": "慢性肛裂裂口上端肛乳头肥大、下端前哨痔，裂口、前哨痔、肛乳头肥大合称肛裂三联征。",
+  "spec_quote": "因裂口、前哨痔、肛乳头肥大常同时存在，故称肛裂",
+  "spec_page": 429,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q128",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "判断",
+  "topic": "肛管直肠环意义",
+  "stem": "手术中不慎完全切断肛管直肠环，不会影响肛门的排便控制功能。",
+  "answer": "B",
+  "answer_text": "错误",
+  "spec_take": "肛管直肠环切断→大便失禁。",
+  "spec_exp": "肛管直肠环由内括约肌、直肠壁纵肌下部、外括约肌浅深部及耻骨直肠肌组成，是括约肛管的重要结构。",
+  "spec_quote": "此环是括约肛管的重要结构，如手术时不慎完全切断，可引起大便失禁",
+  "spec_page": 411,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q130",
+  "spec": "spec_m06",
+  "module": "M06",
+  "qtype": "X",
+  "topic": "内痔表现与分度",
+  "stem": "关于内痔的临床表现与分度，正确的有",
+  "answer": "BE",
+  "answer_text": "",
+  "spec_take": "内痔=出血脱出+3/7/11点；分度看脱出能否还纳。",
+  "spec_exp": "内痔表现为出血和脱出，好发3/7/11点；Ⅰ度无脱出，Ⅱ度自行还纳，Ⅲ度手助还纳，Ⅳ度不能还纳。",
+  "spec_quote": "内痔的主要临床表现是出血和脱出",
+  "spec_page": 435,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ }
+]

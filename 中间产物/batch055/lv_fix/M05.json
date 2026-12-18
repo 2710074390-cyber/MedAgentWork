@@ -1,0 +1,368 @@
+[
+ {
+  "id": "batch055-Q077",
+  "module": "M05",
+  "type": "A1",
+  "topic": "胃十二指肠溃疡好发部位",
+  "stem": "胃溃疡的典型好发部位是",
+  "answer": "C",
+  "answer_text": "胃小弯，常见于胃角附近",
+  "key_takeaway_now": "胃溃疡靠小弯胃角，十二指肠溃疡靠球部。",
+  "source_quote_now": "胃溃疡多发生在小弯，常见于胃角附近",
+  "source_page": "P379",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q078",
+  "module": "M05",
+  "type": "A1",
+  "topic": "胃癌最好发的部位",
+  "stem": "胃癌最好发的部位是",
+  "answer": "B",
+  "answer_text": "胃窦部",
+  "key_takeaway_now": "胃癌胃窦最多，贲门胃底次之。",
+  "source_quote_now": "胃癌好发部位以胃窦部为主，约占一半",
+  "source_page": "P373",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q079",
+  "module": "M05",
+  "type": "A1",
+  "topic": "服毒后的洗胃处理,下列哪",
+  "stem": "服毒后的洗胃处理,下列哪项不正确?",
+  "answer": "E",
+  "answer_text": "超过6小时多数洗胃已无必要",
+  "key_takeaway_now": "本题考服毒后的洗胃处理,下列哪项不：正确口径是“超过6小时多数洗胃已无必要”。",
+  "source_quote_now": "消化道穿孔",
+  "source_page": "P32",
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q083",
+  "module": "M05",
+  "type": "A1",
+  "topic": "关于手外伤清创术的处理原",
+  "stem": "关于手外伤清创术的处理原则,下列哪项不正确?",
+  "answer": "E",
+  "answer_text": "软组织缺损较大有骨外露时,最好用游离植皮术",
+  "key_takeaway_now": "本题考关于手外伤清创术的处理原则,：正确口径是“软组织缺损较大有骨外露时,最好用游离植皮术”。",
+  "source_quote_now": "上消化道出血",
+  "source_page": "P34",
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q084",
+  "module": "M05",
+  "type": "A2",
+  "topic": "急性穿孔临床表现",
+  "stem": "男，42岁。有反复上腹痛病史，饱餐后突发上腹部刀割样剧烈腹痛，迅速波及全腹。查体：腹肌紧张呈板状，全腹压痛、反跳痛，肝浊音界消失，立位腹平片见膈下游离气体。最可能的诊断是",
+  "answer": "A",
+  "answer_text": "胃十二指肠溃疡急性穿孔",
+  "key_takeaway_now": "刀割样痛+板状腹+膈下游离气体=穿孔。",
+  "source_quote_now": "病人突发上腹部刀割样剧烈腹痛，迅速波及全腹",
+  "source_page": "P380",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q085",
+  "module": "M05",
+  "type": "A2",
+  "topic": "溃疡大出血临床表现",
+  "stem": "男，55岁。有溃疡病史，3小时来呕吐暗红色血液1次，解柏油样黑便2次，伴头晕、心悸、出冷汗。查体：BP 92/60mmHg，P 112次/分，面色苍白，腹软、无明显压痛，肠鸣音活跃。最可能的诊断是",
+  "answer": "E",
+  "answer_text": "胃十二指肠溃疡大出血",
+  "key_takeaway_now": "呕血黑便+心率快血压低=溃疡大出血。",
+  "source_quote_now": "胃十二指肠溃疡大出血是因胃或十二指肠溃疡引发的呕血、大量柏油样黑便",
+  "source_page": "P380",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q086",
+  "module": "M05",
+  "type": "A2",
+  "topic": "瘢痕性幽门梗阻表现",
+  "stem": "男，38岁。反复上腹痛5年，近1个月腹胀，进食后加重，频繁呕吐，呕吐物为不含胆汁的宿食，有腐败酸臭味。查体：上腹部可见胃型，可闻及振水音，皮肤干燥、弹性差。最可能的诊断是",
+  "answer": "E",
+  "answer_text": "胃十二指肠溃疡瘢痕性幽门梗阻",
+  "key_takeaway_now": "吐宿食+胃型+振水音=瘢痕幽门梗阻。",
+  "source_quote_now": "呕吐物为不含胆汁的宿食，有腐败酸臭味",
+  "source_page": "P381",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q087",
+  "module": "M05",
+  "type": "A2",
+  "topic": "急性穿孔辅助检查",
+  "stem": "男，30岁。溃疡病史2年，突发上腹痛2小时后就诊。查体：表情痛苦、屈曲体位，腹式呼吸减弱，全腹压痛、反跳痛，叩诊肝浊音界缩小。为明确诊断，最有价值的辅助检查是",
+  "answer": "B",
+  "answer_text": "立位腹部X线检查见膈下游离气体",
+  "key_takeaway_now": "穿孔确诊靠立位腹平片膈下游离气体。",
+  "source_quote_now": "立位腹部X线检查可见膈下新月形游离气体影",
+  "source_page": "P380",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q088",
+  "module": "M05",
+  "type": "A2",
+  "topic": "Borrmann分型识别",
+  "stem": "女，56岁。上腹隐痛、消瘦半年，胃镜示胃壁僵硬、胃腔缩窄，病变沿胃壁全周浸润生长，边界不清，活检病理为腺癌。其Borrmann分型属于",
+  "answer": "C",
+  "answer_text": "Ⅳ型弥漫浸润型",
+  "key_takeaway_now": "全周浸润、皮革胃=Borrmann Ⅳ型。",
+  "source_quote_now": "癌肿沿胃壁各层全周性浸润生长，边界不清",
+  "source_page": "P373",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q089",
+  "module": "M05",
+  "type": "B1",
+  "topic": "Borrmann Ⅰ型",
+  "stem": "胃镜见边界清楚、突入胃腔的块状癌灶，表面呈结节样隆起。其Borrmann分型为",
+  "answer": "A",
+  "answer_text": "Ⅰ型息肉型肿块型",
+  "key_takeaway_now": "突入胃腔块状癌灶=Ⅰ型肿块型。",
+  "source_quote_now": "为边界清楚、突入胃腔的块状癌灶",
+  "source_page": "P373",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q090",
+  "module": "M05",
+  "type": "B1",
+  "topic": "Borrmann Ⅲ型",
+  "stem": "癌灶为边界模糊不清的溃疡，癌组织向周围胃壁浸润生长。其Borrmann分型为",
+  "answer": "C",
+  "answer_text": "Ⅲ型溃疡浸润型",
+  "key_takeaway_now": "边界不清的溃疡向周围浸润=Ⅲ型。",
+  "source_quote_now": "边界模糊不清的溃疡，癌灶向周围浸润",
+  "source_page": "P373",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q091",
+  "module": "M05",
+  "type": "B1",
+  "topic": "早期倾倒综合征表现",
+  "stem": "毕Ⅱ式胃大部切除术后，进食后半小时出现心悸、出冷汗、乏力、面色苍白，伴腹部绞痛和腹泻。最可能的并发症是",
+  "answer": "A",
+  "answer_text": "早期倾倒综合征",
+  "key_takeaway_now": "餐后半小时心悸冷汗=早期倾倒综合征。",
+  "source_quote_now": "早期倾倒综合征：进食后半小时出现心悸、出冷汗、乏力、面色苍白",
+  "source_page": "P383",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q092",
+  "module": "M05",
+  "type": "B1",
+  "topic": "碱性反流性胃炎表现",
+  "stem": "胃大部切除术后，呕吐物含胆汁，胸骨后及上腹部烧灼痛，抑酸药治疗无效。最可能的并发症是",
+  "answer": "C",
+  "answer_text": "碱性反流性胃炎",
+  "key_takeaway_now": "胆汁呕吐+烧灼痛+抑酸无效=反流胃炎。",
+  "source_quote_now": "碱性肠液反流至残胃",
+  "source_page": "P383",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q093",
+  "module": "M05",
+  "type": "判断",
+  "topic": "溃疡好发部位对应",
+  "stem": "十二指肠溃疡多见于球部，胃溃疡多发生在胃小弯、常见于胃角附近。",
+  "answer": "A",
+  "answer_text": "正确",
+  "key_takeaway_now": "胃溃小弯胃角，十二指球部。",
+  "source_quote_now": "十二指肠溃疡多见于球部",
+  "source_page": "P379",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q094",
+  "module": "M05",
+  "type": "判断",
+  "topic": "早期胃癌确诊手段",
+  "stem": "确诊早期胃癌最可靠的手段是X线钡餐检查，发现龛影即可诊断。",
+  "answer": "B",
+  "answer_text": "错误",
+  "key_takeaway_now": "胃癌确诊靠胃镜活检，不靠钡餐。",
+  "source_quote_now": "是诊断胃癌的最有效方法",
+  "source_page": "P375",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q095",
+  "module": "M05",
+  "type": "判断",
+  "topic": "晚期倾倒综合征机制",
+  "stem": "晚期倾倒综合征发生在进食后2～4小时，主要表现为反应性低血糖。",
+  "answer": "A",
+  "answer_text": "正确",
+  "key_takeaway_now": "晚期倾倒=2～4小时反应性低血糖。",
+  "source_quote_now": "反应性低血糖，故又称为低血糖综合征",
+  "source_page": "P383",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q096",
+  "module": "M05",
+  "type": "X",
+  "topic": "胃大部切除术后远期并发症",
+  "stem": "胃大部切除术后属于远期并发症的有",
+  "answer": "ACE",
+  "answer_text": "",
+  "key_takeaway_now": "远期：倾倒、反流胃炎、复发；早期：出血、胃瘫、残端漏。",
+  "source_quote_now": "胃大部切除术后，由于失去了幽门的节制功能",
+  "source_page": "P383",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ }
+]

@@ -124,7 +124,13 @@ def normalize_topic(topic: str, stem: str = "") -> str:
 
 # ---------------------------------------------------------------- parsers
 def parse_review_cards(md_text: str) -> list[dict]:
-    """解析 `### K-Mxx-xxx｜标题（教师重点第X条｜P..）` 卡片。"""
+    """解析两种卡片标题：
+
+    1. 九槽位 BPA：`### K-Mxx-xxx｜标题（教师重点第X条｜P..）`
+    2. 教师重点浓缩版（TKC）：`#### 🔴 【掌握级】标题（第1、2条｜教材P9-P10）`
+       TKC 卡不写 KC 编号，display_id 留空，卡片归属由所在模块决定；
+       `#### 🔬 展开` / `#### 📖 深讲` 是卡内小节，不是新卡。
+    """
     lines = md_text.splitlines()
     cards: list[dict] = []
     module = None
@@ -179,20 +185,59 @@ def parse_review_cards(md_text: str) -> list[dict]:
                 current["keypoints"].add(int(m.group(1)))
             for p in re.findall(r"（P(\d+)）", line):
                 current["pages"].append(int(p))
+        tkc = re.match(r"^#### (?:(?:🔴|🟡|🟢|🔵|⚪)\s*)?【(掌握|熟悉|了解)级】(.+)$", line)
+        if tkc:
+            if current:
+                finalize(i)
+            rest = tkc.group(2)
+            kps = set()
+            km = re.search(r"第([0-9、,，/]+)条", rest)
+            if km:
+                for x in re.split(r"[、,，/]", km.group(1)):
+                    if x.strip().isdigit():
+                        kps.add(int(x.strip()))
+            title = re.split(r"（第", rest)[0].strip()
+            pages = [int(x) for x in re.findall(r"P(\d+)", rest)]
+            current = {
+                "display_id": "",
+                "level": tkc.group(1),
+                "module": module or "M00",
+                "title": title,
+                "keypoints": kps,
+                "pages": pages,
+                "line_start": i + 1,
+                "card_format": "tkc",
+            }
+            body_start = i
+            continue
+        if current and re.match(r"^### |^## |^#### ", line) and not re.match(r"^#### (?:🔬|📖|📚|🩺)", line):
+            # TKC 卡的卡内小节是 🔬/📖/📚/🩺 标题；其余同级标题意味着卡片结束
+            finalize(i)
+            continue
     if current:
         finalize(len(lines))
     return cards
 
 
 def parse_keypoint_items(text: str) -> dict[int, dict]:
-    """解析锚定清单第四节 1..125 连续条目。"""
-    start = text.find("## 四、统一锚定清单")
+    """解析锚定清单的连续条目。
+
+    两种模板：
+      A. `## 四、统一锚定清单` + `1. 【源①】正文`
+      B. `## 统一锚定清单` + `1. 正文`（传染病学 2026 秋版，条目不标来源）
+    """
+    start = max(text.find("## 四、统一锚定清单"), text.find("## 统一锚定清单"))
     end = text.find("## 五、原始标号对照", start if start >= 0 else 0)
     seg = text[start:end] if start >= 0 and end > start else text
     items: dict[int, dict] = {}
     for line in seg.splitlines():
         m = re.match(r"^(\d+)\.\s*【([^】]+)】(.+)$", line)
         if not m:
+            m2 = re.match(r"^(\d+)\.\s*(\S.*)$", line)
+            if not m2:
+                continue
+            items[int(m2.group(1))] = {"id": int(m2.group(1)), "source": "",
+                                       "text": re.sub(r"〔[^〕]+〕\s*$", "", m2.group(2)).strip()}
             continue
         n = int(m.group(1))
         body = re.sub(r"〔[^〕]+〕\s*$", "", m.group(3)).strip()
@@ -241,6 +286,11 @@ def normalize_refs(question: dict) -> tuple[set[int], list[str]]:
 
 
 def parse_blueprint_weights(md_text: str) -> dict[str, int]:
+    """从卷面「模块权重表」解析 Mxx → 百分比。
+
+    找不到权重表就返回 {}（调用方据此把偏差指标记为不适用），
+    不要回落到别的学科的 MODULE_WEIGHTS——那会把「没写权重」误判成「权重偏差 420%」。
+    """
     weights: dict[str, int] = {}
     for line in md_text.splitlines():
         # 只匹配“| M03 鼻科学 | 24% | ...”这种科目标题行；
@@ -251,7 +301,7 @@ def parse_blueprint_weights(md_text: str) -> dict[str, int]:
         p = re.search(r"(\d+)%", line)
         if p:
             weights[m.group(1)] = int(p.group(1))
-    return weights or dict(MODULE_WEIGHTS)
+    return weights
 
 
 # ---------------------------------------------------------------- mapping
@@ -461,6 +511,13 @@ def build_registry(subject: str, batch: str, review_path: Path, questions_path: 
                     q["kc_path"] = extra["kc_path"]
 
     subject_code = subject.upper()
+    # TKC 卡不带 KC 编号：按模块内出现顺序补 K-Mxx-nnn，保证 kc_id 唯一（2026-12-17）
+    _mod_seq: dict[str, int] = {}
+    for card in cards_raw:
+        if not card.get("display_id"):
+            mod = card.get("module") or "M00"
+            _mod_seq[mod] = _mod_seq.get(mod, 0) + 1
+            card["display_id"] = f"K-{mod}-{_mod_seq[mod]:03d}"
     for card in cards_raw:
         card["kc_id"] = f"{subject_code}:{card['display_id']}"
         card["title_clean"] = card.get("title_clean") or clean_title(card["title"])

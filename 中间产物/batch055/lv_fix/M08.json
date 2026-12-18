@@ -1,0 +1,268 @@
+[
+ {
+  "id": "batch055-Q162",
+  "module": "M08",
+  "type": "A1",
+  "topic": "急性胰腺炎病因",
+  "stem": "我国急性胰腺炎最常见的致病危险因素是",
+  "answer": "D",
+  "answer_text": "胆道疾病等胆源性病因",
+  "key_takeaway_now": "国内胰腺炎首因：胆道疾病（胆源性）。",
+  "source_quote_now": "胆道疾病　占50% 以上，称胆源性胰腺炎",
+  "source_page": "P487",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q163",
+  "module": "M08",
+  "type": "A1",
+  "topic": "血淀粉酶特点",
+  "stem": "关于急性胰腺炎血淀粉酶升高幅度，正确的是",
+  "answer": "E",
+  "answer_text": "升高幅度与病变严重程度不呈正相关",
+  "key_takeaway_now": "淀粉酶高低≠病情轻重。",
+  "source_quote_now": "升高幅度和病变严重程度不呈正相关",
+  "source_page": "P489",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q164",
+  "module": "M08",
+  "type": "A1",
+  "topic": "下列关于正常人胰液的叙述",
+  "stem": "下列关于正常人胰液的叙述,哪一项是错误的?",
+  "answer": "C",
+  "answer_text": "胰液的分泌以神经调节为主",
+  "key_takeaway_now": "本题考下列关于正常人胰液的叙述,哪：正确口径是“胰液的分泌以神经调节为主”。",
+  "source_quote_now": "胰蛋白酶糜蛋白酶",
+  "source_page": "P487",
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q165",
+  "module": "M08",
+  "type": "A1",
+  "topic": "在我国,急性胰腺炎的病因",
+  "stem": "在我国,急性胰腺炎的病因主要是",
+  "answer": "D",
+  "answer_text": "胆结石",
+  "key_takeaway_now": "本题考在我国,急性胰腺炎的病因主要：正确口径是“胆结石”。",
+  "source_quote_now": "胆结石",
+  "source_page": "P495",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q166",
+  "module": "M08",
+  "type": "A1",
+  "topic": "下列关于急性胰腺炎病因的",
+  "stem": "下列关于急性胰腺炎病因的叙述,错误的是",
+  "answer": "A",
+  "answer_text": "与高脂血症关系不清",
+  "key_takeaway_now": "本题考下列关于急性胰腺炎病因的叙述：正确口径是“与高脂血症关系不清”。",
+  "source_quote_now": "引起Oddi括约肌痉挛",
+  "source_page": "P473",
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q167",
+  "module": "M08",
+  "type": "A2",
+  "topic": "胆源性胰腺炎识别",
+  "stem": "女，52岁。有胆囊结石病史5年，晚餐进食油腻食物后突发左上腹持续性剧痛，向左腰背部放射，伴频繁呕吐，呕吐后腹痛不缓解。查体上腹压痛，无明显肌紧张。血淀粉酶明显升高。最可能的病因是",
+  "answer": "D",
+  "answer_text": "胆道结石致胆汁反流激活胰酶",
+  "key_takeaway_now": "胆囊结石+油腻餐后左上腹痛=胆源性胰腺炎。",
+  "source_quote_now": "胆道疾病　占50% 以上，称胆源性胰腺炎",
+  "source_page": "P487",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q168",
+  "module": "M08",
+  "type": "A2",
+  "topic": "胰酶检查判读",
+  "stem": "男，48岁。暴饮暴食后上腹痛12小时，伴恶心呕吐。查体上腹轻压痛，无休克及腹膜刺激征。血淀粉酶为正常值5倍，腹部增强CT未见胰腺坏死。关于该病人胰酶检查，判断正确的是",
+  "answer": "E",
+  "answer_text": "淀粉酶升高幅度与病情轻重不平行",
+  "key_takeaway_now": "淀粉酶不平行于病情，脂肪酶特异度更高。",
+  "source_quote_now": "血清脂肪酶升高作为诊断指标的特异度更高",
+  "source_page": "P489",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q169",
+  "module": "M08",
+  "type": "A2",
+  "topic": "重症胰腺炎基础治疗",
+  "stem": "男，55岁。重症急性胰腺炎入院，血压偏低，腹胀明显，呕吐频繁。在转入ICU前，基础治疗措施应优先采取",
+  "answer": "A",
+  "answer_text": "禁食减压并静脉补液防治休克",
+  "key_takeaway_now": "胰腺炎基础治疗：禁食减压+补液防休克。",
+  "source_quote_now": "持续胃肠减压可防止呕吐、减轻腹胀、降低腹内压",
+  "source_page": "P490",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q170",
+  "module": "M08",
+  "type": "A2",
+  "topic": "胰头癌临床表现",
+  "stem": "男，64岁。上腹饱胀不适伴腰背隐痛2个月，进行性皮肤巩膜黄染1个月，小便浓茶色，大便呈白陶土样，伴皮肤瘙痒。查体胆囊肿大、无压痛，消瘦。最可能的诊断是",
+  "answer": "A",
+  "answer_text": "胰头癌压迫浸润胆总管",
+  "key_takeaway_now": "无痛进行性黄疸+Courvoisier征=胰头癌。",
+  "source_quote_now": "黄疸　是胰头癌最突出的临床表现，通常呈进行性加重",
+  "source_page": "P493",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q171",
+  "module": "M08",
+  "type": "B1",
+  "topic": "胰腺癌手术方式",
+  "stem": "可切除胰头癌的根治性切除方式是",
+  "answer": "A",
+  "answer_text": "Whipple胰十二指肠切除范围",
+  "key_takeaway_now": "胰头癌 Whipple；胰体尾癌 远端切脾。",
+  "source_quote_now": "胰十二指肠切除术（Whipple 手术）是治疗胰头癌的经典手术方式",
+  "source_page": "P494",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q172",
+  "module": "M08",
+  "type": "B1",
+  "topic": "胰体尾癌手术方式",
+  "stem": "胰体尾癌根治性切除常采用的方式是",
+  "answer": "B",
+  "answer_text": "远端胰腺切除联合脾切除",
+  "key_takeaway_now": "胰体尾癌：远端胰腺切除联合脾切除。",
+  "source_quote_now": "对于胰体尾癌，常采用胰腺远端切除联合脾切除术",
+  "source_page": "P494",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q173",
+  "module": "M08",
+  "type": "判断",
+  "topic": "重症胰腺炎手术指征",
+  "stem": "重症急性胰腺炎一经确诊，即应尽早手术清除胰腺坏死组织。",
+  "answer": "B",
+  "answer_text": "错误",
+  "key_takeaway_now": "重症胰腺炎先非手术，坏死感染才手术。",
+  "source_quote_now": "非手术治疗　适应于轻症急性胰腺炎及尚无外科干预指征的中重症和重症急性胰腺炎",
+  "source_page": "P490",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "id": "batch055-Q174",
+  "module": "M08",
+  "type": "X",
+  "topic": "胰腺炎非手术治疗",
+  "stem": "重症急性胰腺炎的非手术基础治疗包括",
+  "answer": "ABCE",
+  "answer_text": "",
+  "key_takeaway_now": "基础治疗：减压、补液、镇痛抑酶、营养支持。",
+  "source_quote_now": "持续胃肠减压可防止呕吐、减轻腹胀、降低腹内压",
+  "source_page": "P490",
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ }
+]

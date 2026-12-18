@@ -1,0 +1,27 @@
+{
+  "report_metadata": {
+    "batch_id": "batch055",
+    "stage": "A4",
+    "source_file": "最终产物/batch055/ALL_questions_FIXED.json",
+    "source_sha256": "f39f4af309b3d515bd9c424663dbd0bad630bae1f2451be8ca1c40c35ec200bf",
+    "a2_input_file": "中间产物/batch055/ALL_questions.json",
+    "a2_input_sha256": "f39f4af309b3d515bd9c424663dbd0bad630bae1f2451be8ca1c40c35ec200bf",
+    "a3_report_file": "质检报告/batch055/A3_质检报告.json",
+    "a3_report_sha256": "4bfef91dd3bf7a48fed327f72146415a453abc22331d043941de0a05cc17a4eb",
+    "generated_at": "2026-12-18T22:14:01",
+    "agent": "MedFix",
+    "prompt_version": "MedFix_current_prompt"
+  },
+  "source_file_synced": true,
+  "noop": true,
+  "noop_reason": "A2 阶段已完成全部内容修复：66 道考研题逐项解析重写并去重（X11 全库 0 重复）、难度按题型重排（A1 [22,53,25,0]、X [0,7,12,11]，各题型 TVD≤0.30）、选项位置 shuffle（X1 各 18%–22%）、B1 组内备选项统一并补齐 M12 六个配伍组号、题干残留 Markdown 加粗清除、答案与解析一致性核校（乙状结肠扭转征象 ans 由 B 修 C）；validate 全量 0 FAIL、批次规则全 PASS、check_bank_conformance PASS，A4 无需再打补丁。",
+  "fixed_count": 0,
+  "patches": [],
+  "verification": {
+    "validate_enforce": "PASS（FAIL 0）",
+    "batch_rules": "PASS（driver a2 阶段全规则通过）",
+    "check_bank_conformance": "PASS",
+    "md_lines": 9004,
+    "byte_identical_to_a2": true
+  }
+}

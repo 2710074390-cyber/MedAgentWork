@@ -1,0 +1,816 @@
+{
+  "schema_version": "1.0",
+  "batch": "batch052",
+  "created_at": "2026-11-26T19:37:17",
+  "head": "sha256:9a1d163fe775968e036afa669db33de48dbeac8260aebcbc5133453a7b7e9207",
+  "stamps": [
+    {
+      "seq": 1,
+      "stage": "a2",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:37:17",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "中间产物/batch052/ALL_questions.json",
+          "sha256": "ed0fc027e7c466bc9223a23f9c061e3bae8e8344b8007b026837976e2f44d13d",
+          "bytes": 1625715
+        }
+      ],
+      "gate_reports": [
+        {
+          "path": "reports/validate/validate_options_report_batch052.json",
+          "sha256": "8e5478051fed8c3b1298a39ecde7d396e466b9f9d35344f2e71d98db333965b6"
+        }
+      ],
+      "gates": [
+        "GATE-A2"
+      ],
+      "note": null,
+      "chain_prev": null,
+      "hash": "sha256:b2816e0ec7030cc942f21b20a92f6b8054236286cd41a2c1d457516326f34683"
+    },
+    {
+      "seq": 2,
+      "stage": "a2",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:40:52",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "中间产物/batch052/ALL_questions.json",
+          "sha256": "857883ba0ad940ef8a5e9b4d27580d228608708bb2cf7e6f303440fb60b75a21",
+          "bytes": 1627209
+        }
+      ],
+      "gate_reports": [
+        {
+          "path": "reports/validate/validate_options_report_batch052.json",
+          "sha256": "7f55cdce2ea7b0a94329c1d10ae0befd62a920067ba7a6d6c328552a41fe5f1c"
+        }
+      ],
+      "gates": [
+        "GATE-A2"
+      ],
+      "note": null,
+      "chain_prev": "sha256:b2816e0ec7030cc942f21b20a92f6b8054236286cd41a2c1d457516326f34683",
+      "hash": "sha256:084a58bfe7352bc137a57d7749547f094ca9da3341d6b788d2eb42e9f08b82ff"
+    },
+    {
+      "seq": 3,
+      "stage": "a3",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:42:07",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "质检报告/batch052/A3_质检报告.json",
+          "sha256": "b1a077b8bd5ec3983a26580d0979c4dceb7390fd95b792070307f55303bc0bb9",
+          "bytes": 3890
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "SHAPE-BLOOM",
+        "GATE-A3"
+      ],
+      "note": null,
+      "chain_prev": "sha256:084a58bfe7352bc137a57d7749547f094ca9da3341d6b788d2eb42e9f08b82ff",
+      "hash": "sha256:2f761889b6a394b546d0a6fe7a96492732fa7e3d53dd577c981477bfa28a3bea"
+    },
+    {
+      "seq": 4,
+      "stage": "a4",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:42:49",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch052/ALL_questions_FIXED.json",
+          "sha256": "857883ba0ad940ef8a5e9b4d27580d228608708bb2cf7e6f303440fb60b75a21",
+          "bytes": 1627209
+        },
+        {
+          "path": "最终产物/batch052/ALL_questions_FIXED.md",
+          "sha256": "0a0adeff920a14fc019e00a3f4472dd93f0a5907b3d4a5a0b5aa8ccc25eac187",
+          "bytes": 339653
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "SHAPE-SYNCED",
+        "GATE-A4-PATCH",
+        "GATE-A4",
+        "GATE-A4-CONFORM"
+      ],
+      "note": null,
+      "chain_prev": "sha256:2f761889b6a394b546d0a6fe7a96492732fa7e3d53dd577c981477bfa28a3bea",
+      "hash": "sha256:08ea18aee514110e689a82a0bf42c975a9de2a445cb0d31548a1012641af8258"
+    },
+    {
+      "seq": 5,
+      "stage": "a2",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:44:11",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "中间产物/batch052/ALL_questions.json",
+          "sha256": "88ee77e488fe861d920fd7292d985b0e39ef0d70d6069208f71dab778978925d",
+          "bytes": 1637217
+        }
+      ],
+      "gate_reports": [
+        {
+          "path": "reports/validate/validate_options_report_batch052.json",
+          "sha256": "21ef299c37ca4835ce1b76a7c813d8d867ede878f17dd8c0269176b5a9284d93"
+        }
+      ],
+      "gates": [
+        "GATE-A2"
+      ],
+      "note": null,
+      "chain_prev": "sha256:08ea18aee514110e689a82a0bf42c975a9de2a445cb0d31548a1012641af8258",
+      "hash": "sha256:a345904977f2981a6533a8ee4c42524be06eca3e9c93c127109cb00f15d3042c"
+    },
+    {
+      "seq": 6,
+      "stage": "a3",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:44:27",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "质检报告/batch052/A3_质检报告.json",
+          "sha256": "8278815a769bbb4b12d6ff10f139b241f2ed2474f218bced65df33c639f3f54d",
+          "bytes": 3890
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "SHAPE-BLOOM",
+        "GATE-A3"
+      ],
+      "note": null,
+      "chain_prev": "sha256:a345904977f2981a6533a8ee4c42524be06eca3e9c93c127109cb00f15d3042c",
+      "hash": "sha256:4bbc091bed7151c7837f879e9c5e0a87186a914f36897ff24c73d6d57256e93f"
+    },
+    {
+      "seq": 7,
+      "stage": "a4",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:44:34",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch052/ALL_questions_FIXED.json",
+          "sha256": "88ee77e488fe861d920fd7292d985b0e39ef0d70d6069208f71dab778978925d",
+          "bytes": 1637217
+        },
+        {
+          "path": "最终产物/batch052/ALL_questions_FIXED.md",
+          "sha256": "45ee2e37194106e5a8d6bcf50a7e36abe13490aeba699811a09da053ef136058",
+          "bytes": 340738
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "SHAPE-SYNCED",
+        "GATE-A4-PATCH",
+        "GATE-A4",
+        "GATE-A4-CONFORM"
+      ],
+      "note": null,
+      "chain_prev": "sha256:4bbc091bed7151c7837f879e9c5e0a87186a914f36897ff24c73d6d57256e93f",
+      "hash": "sha256:7d43fd1eed1727cd48f951478f7cd6cdb7d4063b96e5d97b13a023ff74675af5"
+    },
+    {
+      "seq": 8,
+      "stage": "lv",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:44:38",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch052/ALL_questions_FIXED.json",
+          "sha256": "88ee77e488fe861d920fd7292d985b0e39ef0d70d6069208f71dab778978925d",
+          "bytes": 1637217
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "GATE-LV",
+        "GATE-LV"
+      ],
+      "note": null,
+      "chain_prev": "sha256:7d43fd1eed1727cd48f951478f7cd6cdb7d4063b96e5d97b13a023ff74675af5",
+      "hash": "sha256:f234ed782a1af4771b3b21d0d19f0bcc5abda89384f76d71e2aa82120e8405db"
+    },
+    {
+      "seq": 9,
+      "stage": "a2",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:50:41",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "中间产物/batch052/ALL_questions.json",
+          "sha256": "f0421ee1df2351a6b9c121733127de1cf1c75309fece9d5876f8dc876a870c60",
+          "bytes": 1638228
+        }
+      ],
+      "gate_reports": [
+        {
+          "path": "reports/validate/validate_options_report_batch052.json",
+          "sha256": "eaf41a653bf7042f65f9914a7c9940d9f5a92b76e194e128d6272a2ae38b6caa"
+        }
+      ],
+      "gates": [
+        "GATE-A2"
+      ],
+      "note": null,
+      "chain_prev": "sha256:f234ed782a1af4771b3b21d0d19f0bcc5abda89384f76d71e2aa82120e8405db",
+      "hash": "sha256:b2a14d84b8ab9bf5543bc3ed9b97450baa9e740cd59e6c42e44c7369142829a5"
+    },
+    {
+      "seq": 10,
+      "stage": "a3",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:50:43",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "质检报告/batch052/A3_质检报告.json",
+          "sha256": "cee1050892408cae73efbed58778ca949a0f74bf21a71f46bce6df746c6bd9ac",
+          "bytes": 3890
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "SHAPE-BLOOM",
+        "GATE-A3"
+      ],
+      "note": null,
+      "chain_prev": "sha256:b2a14d84b8ab9bf5543bc3ed9b97450baa9e740cd59e6c42e44c7369142829a5",
+      "hash": "sha256:f6d65795455016c739c0ac226dd93a484e49425089765642e5db3da4a078895f"
+    },
+    {
+      "seq": 11,
+      "stage": "a4",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:50:50",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch052/ALL_questions_FIXED.json",
+          "sha256": "f0421ee1df2351a6b9c121733127de1cf1c75309fece9d5876f8dc876a870c60",
+          "bytes": 1638228
+        },
+        {
+          "path": "最终产物/batch052/ALL_questions_FIXED.md",
+          "sha256": "7b5c48ad3c96ff49373fc218154339fbf3b0c4db046889a2a46706329bd64115",
+          "bytes": 340738
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "SHAPE-SYNCED",
+        "GATE-A4-PATCH",
+        "GATE-A4",
+        "GATE-A4-CONFORM"
+      ],
+      "note": null,
+      "chain_prev": "sha256:f6d65795455016c739c0ac226dd93a484e49425089765642e5db3da4a078895f",
+      "hash": "sha256:28c4f868ca072c0035f17de7abf310353fa3ba2a935eee002f6ab26e9f5aaf0b"
+    },
+    {
+      "seq": 12,
+      "stage": "lv",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:50:52",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch052/ALL_questions_FIXED.json",
+          "sha256": "f0421ee1df2351a6b9c121733127de1cf1c75309fece9d5876f8dc876a870c60",
+          "bytes": 1638228
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "GATE-LV",
+        "GATE-LV"
+      ],
+      "note": null,
+      "chain_prev": "sha256:28c4f868ca072c0035f17de7abf310353fa3ba2a935eee002f6ab26e9f5aaf0b",
+      "hash": "sha256:71091670f27bd10ad151933a74ceb3442e0efc15ffe0377e0eaa5ace3d56ebde"
+    },
+    {
+      "seq": 13,
+      "stage": "r2",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:53:28",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [
+        {
+          "path": "reports/gate/quality_gate_batch052_r2_20261126T195307.json",
+          "sha256": "0f32d98c673fa374428dede5ef1baa08a6e88f00a1a03f3e0a2ff516b6a50721"
+        }
+      ],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "CHAIN-lv",
+        "QUALITY-R2"
+      ],
+      "note": null,
+      "chain_prev": "sha256:71091670f27bd10ad151933a74ceb3442e0efc15ffe0377e0eaa5ace3d56ebde",
+      "hash": "sha256:d8ccb67393137799cf468bc7401b9b10d248999d897d00ed2e5f1221222a84aa"
+    },
+    {
+      "seq": 14,
+      "stage": "a2",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:56:59",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "中间产物/batch052/ALL_questions.json",
+          "sha256": "520dd921bb7528e2b027eefe314fc8fb4bf146b388534629320d54976ee57e9a",
+          "bytes": 1638248
+        }
+      ],
+      "gate_reports": [
+        {
+          "path": "reports/validate/validate_options_report_batch052.json",
+          "sha256": "b97e59ca19c1cbed4b62c913484b1c3b10bb2c9fe02ac77b0b4007cfa2d4331f"
+        }
+      ],
+      "gates": [
+        "GATE-A2"
+      ],
+      "note": null,
+      "chain_prev": "sha256:d8ccb67393137799cf468bc7401b9b10d248999d897d00ed2e5f1221222a84aa",
+      "hash": "sha256:82250677c1aaed0015d965bad0e232dd5567d2ed9fe03f607612db850f966094"
+    },
+    {
+      "seq": 15,
+      "stage": "a3",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:57:01",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "质检报告/batch052/A3_质检报告.json",
+          "sha256": "754f186e838ac5194a754baab6712d6d6810c12ca21c83f499fc04ca5b5f0e95",
+          "bytes": 3890
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "SHAPE-BLOOM",
+        "GATE-A3"
+      ],
+      "note": null,
+      "chain_prev": "sha256:82250677c1aaed0015d965bad0e232dd5567d2ed9fe03f607612db850f966094",
+      "hash": "sha256:8d3cce7b630185e8170081894d2e9c34ffe2455fc9dd4e8fe15ea8c1004df3ab"
+    },
+    {
+      "seq": 16,
+      "stage": "a4",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:57:03",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch052/ALL_questions_FIXED.json",
+          "sha256": "520dd921bb7528e2b027eefe314fc8fb4bf146b388534629320d54976ee57e9a",
+          "bytes": 1638248
+        },
+        {
+          "path": "最终产物/batch052/ALL_questions_FIXED.md",
+          "sha256": "7b5c48ad3c96ff49373fc218154339fbf3b0c4db046889a2a46706329bd64115",
+          "bytes": 340738
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "SHAPE-SYNCED",
+        "GATE-A4-PATCH",
+        "GATE-A4",
+        "GATE-A4-CONFORM"
+      ],
+      "note": null,
+      "chain_prev": "sha256:8d3cce7b630185e8170081894d2e9c34ffe2455fc9dd4e8fe15ea8c1004df3ab",
+      "hash": "sha256:70f1107f96612b682102230e4e74908071a6d7fc5194d5e0ab6ac9795502ea56"
+    },
+    {
+      "seq": 17,
+      "stage": "lv",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:57:04",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch052/ALL_questions_FIXED.json",
+          "sha256": "520dd921bb7528e2b027eefe314fc8fb4bf146b388534629320d54976ee57e9a",
+          "bytes": 1638248
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "GATE-LV",
+        "GATE-LV"
+      ],
+      "note": null,
+      "chain_prev": "sha256:70f1107f96612b682102230e4e74908071a6d7fc5194d5e0ab6ac9795502ea56",
+      "hash": "sha256:7631f6a7b4a134d91ba41ab49a235d874d18877ec33f9d41b94ae7d5b1663e3d"
+    },
+    {
+      "seq": 18,
+      "stage": "a4",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:57:44",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch052/ALL_questions_FIXED.json",
+          "sha256": "520dd921bb7528e2b027eefe314fc8fb4bf146b388534629320d54976ee57e9a",
+          "bytes": 1638248
+        },
+        {
+          "path": "最终产物/batch052/ALL_questions_FIXED.md",
+          "sha256": "0306e46c5199ba4d01d7defa17f4aef27092de743a04f461cb460bc8ddcbea31",
+          "bytes": 340738
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "SHAPE-SYNCED",
+        "GATE-A4-PATCH",
+        "GATE-A4",
+        "GATE-A4-CONFORM"
+      ],
+      "note": null,
+      "chain_prev": "sha256:7631f6a7b4a134d91ba41ab49a235d874d18877ec33f9d41b94ae7d5b1663e3d",
+      "hash": "sha256:f340a75343d64f3c53e68a3c0019d899383e08defad47038d4296976c03d6447"
+    },
+    {
+      "seq": 19,
+      "stage": "lv",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:57:45",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch052/ALL_questions_FIXED.json",
+          "sha256": "520dd921bb7528e2b027eefe314fc8fb4bf146b388534629320d54976ee57e9a",
+          "bytes": 1638248
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "GATE-LV",
+        "GATE-LV"
+      ],
+      "note": null,
+      "chain_prev": "sha256:f340a75343d64f3c53e68a3c0019d899383e08defad47038d4296976c03d6447",
+      "hash": "sha256:19b04ccc6d0226ba6f520934585ce7a157a68f86135e74b12703bd1e5fbd6408"
+    },
+    {
+      "seq": 20,
+      "stage": "r2",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:58:36",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [
+        {
+          "path": "reports/gate/quality_gate_batch052_r2_20261126T195814.json",
+          "sha256": "93a8114541ec573a56e902b4f925ac0b78fe685026be2c6df731c688dffc2900"
+        }
+      ],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "CHAIN-lv",
+        "QUALITY-R2"
+      ],
+      "note": null,
+      "chain_prev": "sha256:19b04ccc6d0226ba6f520934585ce7a157a68f86135e74b12703bd1e5fbd6408",
+      "hash": "sha256:a4ebae612aaea713794b6eb40b88b88d1c60d00fcbd27e78ca76d335982d086b"
+    },
+    {
+      "seq": 21,
+      "stage": "r3",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T19:58:43",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [
+        {
+          "path": "reports/gate/quality_gate_batch052_r3_20261126T195840.json",
+          "sha256": "d2c782247ecf804a9d1cadb2f303676c83ef9a1f0d7766b8525725ecbc588a27"
+        }
+      ],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "CHAIN-lv",
+        "QUALITY-R3"
+      ],
+      "note": null,
+      "chain_prev": "sha256:a4ebae612aaea713794b6eb40b88b88d1c60d00fcbd27e78ca76d335982d086b",
+      "hash": "sha256:6d928bfd7e4123304bb9622fbc1feed56c7edf29a83baca18359bd4bf5a027a4"
+    },
+    {
+      "seq": 22,
+      "stage": "a2",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T20:01:13",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "中间产物/batch052/ALL_questions.json",
+          "sha256": "e3e44d33696027bf4e19ed72d29ec1e701f0f5d494d38e41c942bdc685c5b8ba",
+          "bytes": 1639936
+        }
+      ],
+      "gate_reports": [
+        {
+          "path": "reports/validate/validate_options_report_batch052.json",
+          "sha256": "b8fc504fd59297b6576c18ca14e2f7ebffbadd4e0cc9750548db97927eb7baf4"
+        }
+      ],
+      "gates": [
+        "GATE-A2"
+      ],
+      "note": null,
+      "chain_prev": "sha256:6d928bfd7e4123304bb9622fbc1feed56c7edf29a83baca18359bd4bf5a027a4",
+      "hash": "sha256:7a1eab0254218e093c41b02f25066f7c50f427e960715f6a7045b797e97fdab9"
+    },
+    {
+      "seq": 23,
+      "stage": "a3",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T20:01:14",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "质检报告/batch052/A3_质检报告.json",
+          "sha256": "1fa666ea65561d8af7888d53019b78f051370d301736ab67f214f0e567efd88f",
+          "bytes": 3890
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "SHAPE-BLOOM",
+        "GATE-A3"
+      ],
+      "note": null,
+      "chain_prev": "sha256:7a1eab0254218e093c41b02f25066f7c50f427e960715f6a7045b797e97fdab9",
+      "hash": "sha256:53c0aff2fdd2a861e59e572aa67bc5e7bacb9911126cb71d59db8d50e74531ea"
+    },
+    {
+      "seq": 24,
+      "stage": "a4",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T20:01:22",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch052/ALL_questions_FIXED.json",
+          "sha256": "e3e44d33696027bf4e19ed72d29ec1e701f0f5d494d38e41c942bdc685c5b8ba",
+          "bytes": 1639936
+        },
+        {
+          "path": "最终产物/batch052/ALL_questions_FIXED.md",
+          "sha256": "3f7d0ff422a88268ac3da67897f5ee7c60afc2fc5015f6f7e85d2bbf0c829c6f",
+          "bytes": 340738
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "SHAPE-SYNCED",
+        "GATE-A4-PATCH",
+        "GATE-A4",
+        "GATE-A4-CONFORM"
+      ],
+      "note": null,
+      "chain_prev": "sha256:53c0aff2fdd2a861e59e572aa67bc5e7bacb9911126cb71d59db8d50e74531ea",
+      "hash": "sha256:2b260f9baf743552077de746ebeb9f860c93d025b55bd658d0e6061db02716be"
+    },
+    {
+      "seq": 25,
+      "stage": "lv",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T20:01:24",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch052/ALL_questions_FIXED.json",
+          "sha256": "e3e44d33696027bf4e19ed72d29ec1e701f0f5d494d38e41c942bdc685c5b8ba",
+          "bytes": 1639936
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "GATE-LV",
+        "GATE-LV"
+      ],
+      "note": null,
+      "chain_prev": "sha256:2b260f9baf743552077de746ebeb9f860c93d025b55bd658d0e6061db02716be",
+      "hash": "sha256:17fc2328fec46176b130eab3d6fd77e881fc44c28fa2a062b8020e199dcaffe6"
+    },
+    {
+      "seq": 26,
+      "stage": "r2",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T20:02:03",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [
+        {
+          "path": "reports/gate/quality_gate_batch052_r2_20261126T200141.json",
+          "sha256": "17c1b9feb5b2df43e427788da5bbf4fb595d64dec98ef0136025fc3efc95f727"
+        }
+      ],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "CHAIN-lv",
+        "QUALITY-R2"
+      ],
+      "note": null,
+      "chain_prev": "sha256:17fc2328fec46176b130eab3d6fd77e881fc44c28fa2a062b8020e199dcaffe6",
+      "hash": "sha256:2911e4483275c279cbb5cc9a0703e6d2123eda97581a7c97e9633a9dfec672d7"
+    },
+    {
+      "seq": 27,
+      "stage": "r3",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T20:02:06",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [
+        {
+          "path": "reports/gate/quality_gate_batch052_r3_20261126T200203.json",
+          "sha256": "86d831964736fa23a986f6fbf555e6e4177a3869b283ba31171caa64721b32af"
+        }
+      ],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "CHAIN-lv",
+        "QUALITY-R3"
+      ],
+      "note": null,
+      "chain_prev": "sha256:2911e4483275c279cbb5cc9a0703e6d2123eda97581a7c97e9633a9dfec672d7",
+      "hash": "sha256:b48dfad71f275d2ee8386082f98204b93ea317292c0012cc4daaa631f6f2ea00"
+    },
+    {
+      "seq": 28,
+      "stage": "final",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T20:02:12",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch052/ALL_questions_FIXED.json",
+          "sha256": "e3e44d33696027bf4e19ed72d29ec1e701f0f5d494d38e41c942bdc685c5b8ba",
+          "bytes": 1639936
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "CHAIN-lv",
+        "GATE-REALQ",
+        "GATE-FINAL"
+      ],
+      "note": null,
+      "chain_prev": "sha256:b48dfad71f275d2ee8386082f98204b93ea317292c0012cc4daaa631f6f2ea00",
+      "hash": "sha256:558e4d315deb4f61068b7b8104a0937d3e748c85f9083f95b120f03ffd86742a"
+    },
+    {
+      "seq": 29,
+      "stage": "r4",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T20:02:18",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [
+        {
+          "path": "reports/gate/quality_gate_batch052_r4_20261126T200218.json",
+          "sha256": "2333dc190d2e1a871e0e3415033bf66d25f860e3a5284c847dc174bca8030a09"
+        }
+      ],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "CHAIN-lv",
+        "CHAIN-final",
+        "QUALITY-R4"
+      ],
+      "note": null,
+      "chain_prev": "sha256:558e4d315deb4f61068b7b8104a0937d3e748c85f9083f95b120f03ffd86742a",
+      "hash": "sha256:32343938e34a32eb75bfb170c72c284e427a99f421df9bc2974fbc16ae450b58"
+    },
+    {
+      "seq": 30,
+      "stage": "r4",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-11-26T20:16:56",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [
+        {
+          "path": "reports/gate/quality_gate_batch052_r4_20261126T201656.json",
+          "sha256": "0b2024da6820e06f8a3b05cb11970e6aabc4907fc3214080fe364cbe28ae5f78"
+        }
+      ],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "CHAIN-lv",
+        "CHAIN-final",
+        "QUALITY-R4"
+      ],
+      "note": null,
+      "chain_prev": "sha256:32343938e34a32eb75bfb170c72c284e427a99f421df9bc2974fbc16ae450b58",
+      "hash": "sha256:9a1d163fe775968e036afa669db33de48dbeac8260aebcbc5133453a7b7e9207"
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+[
+ {
+  "bank_id": "batch055-Q001",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "A1",
+  "topic": "肋骨骨折好发部位",
+  "stem": "成人肋骨骨折最常发生的部位是",
+  "answer": "A",
+  "answer_text": "第4～7肋骨",
+  "spec_take": "记肋骨骨折好发部位：4～7肋最长最薄，首当其冲。",
+  "spec_exp": "第4～7肋骨较长而纤薄，易发生骨折；第1～3肋有锁骨、肩胛骨保护，第8～10肋形成肋弓，第11～12肋前端游离，均不易骨折。",
+  "spec_quote": "第4～7肋骨较长而纤薄，易发生骨折",
+  "spec_page": 257,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   },
+   {
+    "rule": "R16",
+    "detail": "source_quote 未能在 teacher_anchor 中逐字命中（禁止自报 exact）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q002",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "A1",
+  "topic": "连枷胸与反常呼吸",
+  "stem": "多根多处肋骨骨折导致反常呼吸运动的病理基础是",
+  "answer": "A",
+  "answer_text": "胸壁软化区吸气内陷、呼气外凸",
+  "spec_take": "反常呼吸的根子是胸壁软化，不是胸膜腔漏气。",
+  "spec_exp": "多根多处肋骨骨折后，局部胸壁失去完整肋骨支撑而软化，形成连枷胸；吸气时软化区内陷、呼气时外凸，即反常呼吸运动，可导致严重缺氧和二氧化碳潴留。",
+  "spec_quote": "反常呼吸运动",
+  "spec_page": 257,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q003",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "A1",
+  "topic": "张力性气胸急救",
+  "stem": "张力性气胸现场急救最关键的措施是",
+  "answer": "A",
+  "answer_text": "患侧锁骨中线第2肋间粗针穿刺排气",
+  "spec_take": "张力性气胸先粗针减压，再闭式引流。",
+  "spec_exp": "张力性气胸时胸膜腔内压持续升高，压迫肺组织并使静脉回流受阻，可迅速致死；急救首选患侧锁骨中线第2肋间粗针穿刺排气，随后行胸腔闭式引流。",
+  "spec_quote": "在患侧胸部锁骨中线第2肋间插入大口径的针头",
+  "spec_page": 67,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q004",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "A1",
+  "topic": "开放性气胸急救",
+  "stem": "开放性气胸现场急救的首要处理是",
+  "answer": "A",
+  "answer_text": "无菌敷料封闭胸壁伤口，使胸膜腔闭合",
+  "spec_take": "开放性气胸先封口，张力性气胸先排气。",
+  "spec_exp": "开放性气胸时胸膜腔与外界相通，呼吸过程中纵隔左右扑动，严重影响静脉回流；急救首要措施是用无菌敷料封闭胸壁伤口，使其变为闭合性气胸。",
+  "spec_quote": "在胸壁缺损处使用无菌敷料进行封闭",
+  "spec_page": 67,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q006",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "A1",
+  "topic": "肺癌病理分型",
+  "stem": "关于原发性支气管肺癌病理分型的特点，正确的是",
+  "answer": "C",
+  "answer_text": "腺癌多为周围型，鳞癌多为中央型",
+  "spec_take": "鳞癌靠中央、腺癌靠周围，小细胞最恶。",
+  "spec_exp": "肺癌组织学类型中，鳞癌多为中央型，腺癌多为周围型；小细胞癌恶性程度最高、转移早，手术机会少。",
+  "spec_quote": "腺癌",
+  "spec_page": 282,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q007",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "A1",
+  "topic": "食管癌病理类型",
+  "stem": "我国食管癌最常见的组织学类型是",
+  "answer": "E",
+  "answer_text": "食管鳞状细胞癌",
+  "spec_take": "我国食管癌：鳞癌为主，胸中段多见。",
+  "spec_exp": "我国食管癌以鳞状细胞癌最常见，好发于胸中段；腺癌相对少见，多与Barrett食管相关。",
+  "spec_quote": "鳞状细胞癌",
+  "spec_page": 290,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q008",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "A1",
+  "topic": "食管癌好发部位",
+  "stem": "食管癌最常见的发生部位是",
+  "answer": "A",
+  "answer_text": "胸中段食管",
+  "spec_take": "食管癌好发胸中段，记住“中段最多”。",
+  "spec_exp": "食管癌好发于胸中段，其次为胸下段，胸上段较少；不同部位的手术方式和淋巴结清扫范围不同。",
+  "spec_quote": "胸中段",
+  "spec_page": 290,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q009",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "A1",
+  "topic": "纵隔肿瘤分布",
+  "stem": "前纵隔最常见的肿瘤是",
+  "answer": "C",
+  "answer_text": "纵隔胸腺瘤",
+  "spec_take": "前胸腺、中淋巴、后神经，纵隔分区记牢。",
+  "spec_exp": "纵隔肿瘤的分布有规律：前纵隔以胸腺瘤、畸胎瘤、甲状腺肿多见；中纵隔以淋巴瘤、支气管囊肿多见；后纵隔以神经源性肿瘤多见。",
+  "spec_quote": "胸腺瘤",
+  "spec_page": 296,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q013",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "A2",
+  "topic": "开放性气胸识别与急救",
+  "stem": "男，28岁。右胸部被锐器刺伤后呼吸困难进行性加重。查体：R 34次/分，BP 90/60mmHg，右侧胸壁伤口随呼吸可闻及吸吮样声音，患侧叩诊鼓音，气管向左侧移位。现场急救首先应",
+  "answer": "A",
+  "answer_text": "无菌敷料封闭胸壁伤口",
+  "spec_take": "吸吮样伤口=开放性气胸，先封口再引流。",
+  "spec_exp": "开放性气胸的急救首要措施是用无菌敷料封闭胸壁伤口，使其变为闭合性气胸；随后行胸腔闭式引流并转运。",
+  "spec_quote": "在胸壁缺损处使用无菌敷料进行封闭",
+  "spec_page": 67,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q014",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "A2",
+  "topic": "肺癌类型与部位",
+  "stem": "男，60岁。刺激性干咳伴痰中带血3个月，吸烟40年。胸部CT示右肺上叶周围型肿块，支气管镜未见腔内病变。最可能的病理类型是",
+  "answer": "D",
+  "answer_text": "肺腺癌",
+  "spec_take": "周围型肿块先想腺癌，中央型先想鳞癌。",
+  "spec_exp": "腺癌多为周围型，常见于不吸烟或吸烟女性，也可发生于吸烟者；鳞癌多为中央型，与小细胞癌一样与吸烟关系密切。",
+  "spec_quote": "腺癌",
+  "spec_page": 282,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q015",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "A2",
+  "topic": "食管癌临床表现",
+  "stem": "女，58岁。进行性吞咽困难半年，初期进干食困难，近1个月进流食亦困难，伴消瘦。食管钡餐示胸中段食管充盈缺损、管腔狭窄。最可能的诊断是",
+  "answer": "E",
+  "answer_text": "食管癌（鳞癌）",
+  "spec_take": "进行性吞咽困难+胸中段狭窄=食管癌。",
+  "spec_exp": "食管癌典型症状为进行性吞咽困难，先固体后液体；好发于胸中段，钡餐可见充盈缺损、管腔狭窄。",
+  "spec_quote": "进行性吞咽困难",
+  "spec_page": 291,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q016",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "A2",
+  "topic": "胸腺瘤与重症肌无力",
+  "stem": "男，45岁。双眼睑下垂、四肢乏力，晨轻暮重2个月。胸部CT示前纵隔肿块。最可能的纵隔肿瘤是",
+  "answer": "B",
+  "answer_text": "胸腺瘤",
+  "spec_take": "前纵隔肿块+重症肌无力=胸腺瘤。",
+  "spec_exp": "胸腺瘤是前纵隔最常见肿瘤，约1/3患者合并重症肌无力；表现为眼睑下垂、四肢乏力、晨轻暮重。",
+  "spec_quote": "重症肌无力",
+  "spec_page": 297,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q017",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "A2",
+  "topic": "肺癌压迫症状",
+  "stem": "女，50岁。右肺上叶中央型肺癌，出现声音嘶哑。其原因是肿瘤侵犯或压迫",
+  "answer": "B",
+  "answer_text": "喉返神经",
+  "spec_take": "肺癌声音嘶哑=喉返神经受压；Horner=交感链受压。",
+  "spec_exp": "肺癌纵隔淋巴结转移可压迫喉返神经，引起声带麻痹和声音嘶哑；压迫交感神经链则出现Horner综合征。",
+  "spec_quote": "喉返神经",
+  "spec_page": 284,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q018",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "B1",
+  "topic": "开放性气胸",
+  "stem": "患者，男，25岁，车祸后胸壁伤口随呼吸发出吸吮样声音。最可能的诊断是",
+  "answer": "A",
+  "answer_text": "开放性气胸",
+  "spec_take": "吸吮样伤口是开放性气胸的标志。",
+  "spec_exp": "开放性气胸的胸壁伤口与胸膜腔相通，呼吸时气体进出伤口产生吸吮样声音，并可引起纵隔扑动。",
+  "spec_quote": "开放性气胸",
+  "spec_page": 258,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q019",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "B1",
+  "topic": "张力性气胸",
+  "stem": "患者，男，30岁，胸部闭合伤后呼吸困难进行性加重，患侧叩诊鼓音，气管向健侧移位，胸腔穿刺有高压气体冲出。最可能的诊断是",
+  "answer": "A",
+  "answer_text": "张力性气胸",
+  "spec_take": "穿刺高压气体冲出=张力性气胸。",
+  "spec_exp": "张力性气胸时胸膜腔压力持续高于大气压，穿刺有高压气体冲出，需立即粗针排气减压。",
+  "spec_quote": "张力性气胸",
+  "spec_page": 259,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q020",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "判断",
+  "topic": "肋骨骨折好发部位",
+  "stem": "第1～3肋骨粗短，且有锁骨、肩胛骨保护，不易发生骨折。",
+  "answer": "A",
+  "answer_text": "正确",
+  "spec_take": "1～3肋有保护不易折，4～7肋最易折。",
+  "spec_exp": "第1～3肋骨粗短，有锁骨、肩胛骨保护，不易发生骨折；第4～7肋骨长而纤薄，最易骨折。",
+  "spec_quote": "第1～3肋骨粗短",
+  "spec_page": 257,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   },
+   {
+    "rule": "R16",
+    "detail": "source_quote 未能在 teacher_anchor 中逐字命中（禁止自报 exact）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q021",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "判断",
+  "topic": "张力性气胸急救",
+  "stem": "张力性气胸现场急救应首选胸腔闭式引流。",
+  "answer": "B",
+  "answer_text": "错误",
+  "spec_take": "张力性气胸：先粗针，后闭式引流。",
+  "spec_exp": "张力性气胸胸膜腔内压持续升高，现场急救首选粗针穿刺排气，随后再行胸腔闭式引流。",
+  "spec_quote": "粗针",
+  "spec_page": 259,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q022",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "判断",
+  "topic": "开放性气胸急救",
+  "stem": "开放性气胸现场急救应先用无菌敷料封闭胸壁伤口。",
+  "answer": "A",
+  "answer_text": "正确",
+  "spec_take": "开放性气胸先封口。",
+  "spec_exp": "开放性气胸时胸膜腔与外界相通，呼吸时纵隔扑动；急救首要措施是用无菌敷料封闭伤口。",
+  "spec_quote": "封闭",
+  "spec_page": 258,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q023",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "判断",
+  "topic": "进行性血胸判断",
+  "stem": "胸腔闭式引流量每小时超过200ml并持续3小时，应警惕进行性血胸。",
+  "answer": "A",
+  "answer_text": "正确",
+  "spec_take": "200ml/h×3h=进行性血胸。",
+  "spec_exp": "进行性血胸的判断标准包括引流量每小时>200ml持续3小时，以及血压、血红蛋白进行性下降。",
+  "spec_quote": "200ml",
+  "spec_page": 260,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q024",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "判断",
+  "topic": "食管癌病理类型",
+  "stem": "我国食管癌最常见的组织学类型是腺癌。",
+  "answer": "B",
+  "answer_text": "错误",
+  "spec_take": "我国食管癌是鳞癌的天下。",
+  "spec_exp": "我国食管癌以鳞状细胞癌最常见，好发于胸中段；腺癌多与Barrett食管相关，发生率较低。",
+  "spec_quote": "鳞状细胞癌",
+  "spec_page": 290,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q025",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "X",
+  "topic": "肺癌病理类型",
+  "stem": "原发性支气管肺癌的常见病理类型包括",
+  "answer": "ABCE",
+  "answer_text": "",
+  "spec_take": "肺癌四大类型：鳞、腺、小、大。",
+  "spec_exp": "肺癌常见病理类型为鳞状细胞癌、腺癌、小细胞癌和大细胞癌；类癌少见。",
+  "spec_quote": "鳞状细胞癌",
+  "spec_page": 282,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q026",
+  "spec": "spec_m01",
+  "module": "M01",
+  "qtype": "X",
+  "topic": "开胸探查指征",
+  "stem": "胸部损伤后需考虑开胸探查的情况包括",
+  "answer": "ABCD",
+  "answer_text": "",
+  "spec_take": "开胸指征记“进行性血胸、大血管、肺气管、食管、胸腹联合”。",
+  "spec_exp": "开胸探查指征包括进行性血胸、心脏大血管损伤、严重肺裂伤或气管支气管损伤、食管破裂、胸腹联合伤、胸壁大块缺损、胸内较大异物存留。",
+  "spec_quote": "开胸探查",
+  "spec_page": 260,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ }
+]

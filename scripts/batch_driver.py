@@ -294,7 +294,7 @@ def _gate_report_paths(results):
 def boundary_artifacts(ctx, boundary):
     """该 boundary 的交付物（写回执时按字节绑定）；a5 是复习资料 md。"""
     if boundary == "a5":
-        md = _find_review_md(ctx.data)
+        md = _find_review_md(ctx.data, ctx.batch)
         return [md] if md else []
     return gs.expected_artifacts(ctx.batch, boundary, ctx.base)
 
@@ -405,18 +405,37 @@ def _find_keypoints(batch_id: str, batch_data: dict):
                  f"输入素材/**/{subject}*重点*.md"]
     pats += [f"输入素材/{subject}/**/*教师重点*.md"] if subject else []
     for pat in pats:
-        hits = sorted([Path(p) for p in glob.glob(str(BASE / pat))])
+        # 2026-12-18: 模式里用了 **，此前未传 recursive=True，导致「输入素材/<科目>/xxx.md」
+        # 这类两级路径永远匹配不到（batch055 实测：教师重点清单明明存在却判「无输入」→ KP 门禁被 SKIP）。
+        hits = sorted([Path(p) for p in glob.glob(str(BASE / pat), recursive=True)])
         if hits:
             return hits[0]
     return None
 
 
-def _find_review_md(batch_data: dict):
+def _find_review_md(batch_data: dict, batch_id: str = None):
+    # 先认本批自己的交付副本（最终产物/<batch>/*主复习资料*.md），
+    # 否则多批次同科目时会按字母序误绑到历史批次的旧产物或教学计划版母本。
+    if batch_id:
+        hits = sorted([Path(p) for p in glob.glob(str(BASE / "最终产物" / batch_id / "*主复习资料*.md"))])
+        if hits:
+            return hits[0]
     subject = str(batch_data.get("subject") or "")
     if not subject:
         return None
     hits = sorted([Path(p) for p in glob.glob(str(BASE / "复习资料" / "**" / f"{subject}*主复习资料.md"), recursive=True)])
     return hits[0] if hits else None
+
+
+def _review_profile(md) -> str:
+    """TKC v1.0 产物走 condensed 档；历史 BPA 产物继续走旧 profile。"""
+    try:
+        head = Path(md).read_text(encoding="utf-8", errors="replace")[:3000]
+    except Exception:
+        head = ""
+    if "教师重点浓缩版" in head or "TKC" in head:
+        return "release_teacher_keypoint_condensed"
+    return "release_teacher_keypoint"
 
 
 # ── 归一化器（SA-5 形状契约，纯函数，可 selftest）─────────────
@@ -534,9 +553,19 @@ def parse_quality_gate(payload):
             code = str(c.get("id") or "QUALITY_CHECK")
             break
     status = "PASS" if st == "PASS" else ("FAIL" if st == "BLOCKED" else ("WARN" if st == "WARN" else "FAIL"))
-    return [_result(f"QUALITY-{payload.get('stage', '?').upper()}", status, code=code,
+    mode = str(payload.get("mode") or "").lower()
+    advisory_warn = ""
+    if status == "WARN" and mode == "advisory" and not blocking and code is None:
+        # 与 GATE-A2 同口径（见 parse_validate_report 的 2026-11-16 说明）：
+        # advisory 模式下的「无阻断项的 WARN」是评分卡/后续阶段缺口留下的告警，
+        # 不该让批次永远拿不到回执。回执记为 PASS，告警原样留在 evidence 里可审计。
+        status = "PASS"
+        advisory_warn = "ADVISORY_WARN"
+    return [_result(f"QUALITY-{payload.get('stage', '?').upper()}", status,
+                    code=code or advisory_warn or None,
                     owner="orchestrator", fix_hint=_hint(code) if code else None,
-                    evidence={"blocking": blocking, "warnings": payload.get("warnings") or []},
+                    evidence={"blocking": blocking, "warnings": payload.get("warnings") or [],
+                              "mode": mode, "advisory_warn": bool(advisory_warn)},
                     raw="; ".join(blocking)[:2000])]
 
 
@@ -559,7 +588,13 @@ def parse_validate_report(payload):
                         locator=locator, fix_hint=_hint(code or "R"), evidence={"summary": summary},
                         raw=json.dumps(summary, ensure_ascii=False))]
     if warn:
-        return [_result("GATE-A2", "WARN", code=code, owner="MedGen", evidence={"summary": summary})]
+        # 2026-11-16：validate_options 的既有口径是「WARN 不阻断」（见
+        # scripts/validate/__main__.py::exit_code：仅 fail>0 返回非 0）。driver 此前把
+        # advisory WARN 映射成 SKIP，导致这类批次永远无法写 a2 回执，只能在首次建链时
+        # 补录；补录后再改产物就陷入 ARTIFACT_MISMATCH 死锁。这里按校验器口径记为
+        # PASS，警告保留在 evidence.summary.warn 中，可审计但不阻断回执。
+        return [_result("GATE-A2", "PASS", code="ADVISORY_WARN", owner="MedGen",
+                        evidence={"summary": summary, "advisory_warnings": warn})]
     return [_result("GATE-A2", "PASS", evidence={"summary": summary})]
 
 
@@ -784,7 +819,31 @@ def boundary_a4(ctx):
     # A4 允许改 options（ALLOWED_FIELDS 含 options），所以 A2 过了不等于交付态干净：
     # batch049 的 13 个被污染选项就是 A4 阶段补上去的。这里再判一次。
     _attach_batch_rules(res, fixed, ctx, suffix="_a4")
+    res.append(_conformance(fixed, ctx))
     return res
+
+
+def _conformance(fixed, ctx):
+    """交付态题库合规：题型配比 vs workflow_state、选项位置 X1/X7/X10、判断题真值比例、多选正确项个数。
+    2026-11-26 新增（batch052 教训）：此前 A2 只跑 R1–R13，配置里写了 type_distribution 却没人核对
+    实际分布，选项位置也只在 advisory 的批规则里出现 → 题库 76/58/76/20/20 与 A 占 66% 仍能过门禁。"""
+    out = ctx.tmp / "bank_conformance.json"
+    argv = _py("scripts/check_bank_conformance.py", "--file", fixed,
+               "--batch", ctx.batch, "--json", out)
+    rc, text, ms = _run(argv, ctx.timeout)
+    payload = _load_json(out)
+    if payload is None:
+        return _result("GATE-A4-CONFORM", "FAIL", code="UNPARSABLE", owner="MedFix",
+                       evidence={"exit_code": rc, "duration_ms": ms}, raw=text[-1500:])
+    issues = payload.get("issues") or []
+    if rc == 0 and payload.get("status") == "PASS":
+        return _result("GATE-A4-CONFORM", "PASS", evidence={"summary": {k: payload.get(k) for k in
+                        ("type_distribution", "option_positions", "judge_truth", "multi_counts")}})
+    return _result("GATE-A4-CONFORM", "FAIL", code="BANK_CONFORM", owner="MedFix",
+                   fix_hint="按 workflow_state.type_distribution 重排题型；选项位置用 "
+                            "scripts/shuffle_option_positions.py --in-place；判断题真值 30%–70%；"
+                            "多选正确项个数 2/3/4 混合（任一档 ≤50%）",
+                   evidence={"issues": issues, "summary": payload}, raw="; ".join(issues)[:2000])
 
 
 def boundary_lv(ctx):
@@ -811,7 +870,7 @@ def boundary_lv(ctx):
 
 def boundary_a5(ctx):
     res = []
-    md = _find_review_md(ctx.data)
+    md = _find_review_md(ctx.data, ctx.batch)
     kp = _find_keypoints(ctx.batch, ctx.data)
     if md is None:
         return [_result("GATE-A5", "FAIL", code="MISSING_REVIEW_MD", owner="MedReview",
@@ -820,6 +879,14 @@ def boundary_a5(ctx):
         return [_result("GATE-A5", "SKIP", code="DRY_RUN", evidence={"md": str(md), "dry_run": True})]
     if kp is not None:
         argv = _py("scripts/check_keypoint_coverage.py", "--keypoints", kp, "--md", md, "--json")
+        # 2026-12-18: 锚定清单可能存在配套豁免清单（<清单名>_allowlist*.txt），
+        # 用于豁免清单自身元数据被硬事实抽取器误切出的条目（batch055：09周、94.5%）。
+        # 此前 driver 从不传 --allowlist，导致人工核定的豁免在门禁上失效。
+        _kp = Path(kp)
+        _allow = sorted(_kp.parent.glob(f"{_kp.stem}_allowlist*.txt")) or \
+                 sorted(_kp.parent.glob("*allowlist*.txt"))
+        if _allow:
+            argv += ["--allowlist", str(_allow[0])]
         rc, text, ms = _run(argv, ctx.timeout)
         status = _mapped("check_keypoint_coverage", rc)
         if status == "SKIP":
@@ -835,7 +902,7 @@ def boundary_a5(ctx):
                            evidence={"reason": "无教师重点输入"}))
     out = ctx.tmp / "review_detail.json"
     argv = _py("scripts/check_review_detail.py", "--md", md, "--mode", "auto",
-               "--profile", "release_teacher_keypoint", "--json-out", out)
+               "--profile", _review_profile(md), "--json-out", out)
     rc, text, ms = _run(argv, ctx.timeout)
     payload = _load_json(out)
     status = _mapped("check_review_detail", rc)
@@ -854,8 +921,15 @@ def boundary_quality(ctx, stage):
     if ctx.dry_run:
         return [_result(f"QUALITY-{stage.upper()}", "SKIP", code="DRY_RUN", evidence={"dry_run": True})]
     mode = "enforce" if stage == "r3" else "advisory"
-    profile = "release_teacher_keypoint" if stage == "r3" else "pilot"
-    out = ctx.tmp / f"quality_{stage}.json"
+    md = _find_review_md(ctx.data, ctx.batch)
+    profile = (_review_profile(md) if (stage == "r3" and md) else
+               ("release_teacher_keypoint" if stage == "r3" else "pilot"))
+    # 报告必须落进 reports/gate/：gate_check.check_quality_stages（HC-25）在 final 阶段
+    # 只认 quality_gate_{batch}_{stage}_*.json，写到临时目录等于没跑过。
+    stamp = datetime.now().strftime("%Y%m%dT%H%M%S")
+    gdir = BASE / "reports" / "gate"
+    gdir.mkdir(parents=True, exist_ok=True)
+    out = gdir / f"quality_gate_{ctx.batch}_{stage}_{stamp}.json"
     argv = _py("scripts/quality_gate.py", "--stage", stage, "--batch", ctx.batch,
                "--profile", profile, "--mode", mode, "--out", out)
     if stage == "r2":
@@ -889,9 +963,12 @@ def boundary_final(ctx):
         else:
             failures = payload.get("failures") or []
             if failures:
-                code = str(failures[0].get("code") or "HC22")
+                first = failures[0]
+                code = str(first.get("code") if isinstance(first, dict) else first)
                 res.append(_result("GATE-REALQ", "FAIL", code=code, owner="orchestrator",
-                                   fix_hint=_hint(code), evidence={"failures": failures[:5]},
+                                   fix_hint=_hint(code),
+                                   evidence={"failures": failures[:5],
+                                             "duplicate_pairs": payload.get("duplicate_pairs") or []},
                                    raw=json.dumps(failures[:5], ensure_ascii=False)))
             else:
                 res.append(_result("GATE-REALQ", "PASS", evidence={"duration_ms": ms}))
@@ -989,7 +1066,7 @@ def _stage_io(batch_id, stage, data):
     }
     ins, outs = table.get(stage, ([], []))
     if stage == "a5":
-        md = _find_review_md(data or {})
+        md = _find_review_md(data or {}, b)
         outs = [gs.rel(md, BASE)] if md else ["复习资料/<科目>教学计划版/<科目>_主复习资料.md"]
     # 保留全部声明的输入（不因文件暂未入库而删条目）：契约要回答「该阶段该读什么」，
     # 干净检出里中间产物不存在只是 exists=false，不能让 bundle 形状随环境变化。

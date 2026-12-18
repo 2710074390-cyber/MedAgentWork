@@ -1,0 +1,946 @@
+[
+ {
+  "bank_id": "batch055-Q010",
+  "spec": "spec_ky",
+  "module": "M01",
+  "qtype": "A1",
+  "topic": "下列哪项积气量占该侧胸腔",
+  "stem": "下列哪项积气量占该侧胸腔容量百分值的自发性气胸患者需进行治疗？",
+  "answer": "B",
+  "answer_text": "20\\%以上",
+  "spec_take": "本题考下列哪项积气量占该侧胸腔容量：正确口径是“20\\%以上”。",
+  "spec_exp": "自发性气胸患者,当积气量占该侧胸腔容量20%以上时需进行治疗。",
+  "spec_quote": "气胸",
+  "spec_page": 20,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q011",
+  "spec": "spec_ky",
+  "module": "M01",
+  "qtype": "A1",
+  "topic": "锁骨上臂丛神经阻滞最常见",
+  "stem": "锁骨上臂丛神经阻滞最常见的并发症是",
+  "answer": "A",
+  "answer_text": "气胸",
+  "spec_take": "本题考锁骨上臂丛神经阻滞最常见的并：正确口径是“气胸”。",
+  "spec_exp": "①臂丛神经阻滞分3个路径:肌间沟径路、锁骨上径路和腋径路。因第一肋内缘就是胸膜顶和肺尖,锁骨上区接近肺尖。锁骨上径路的穿刺点就在锁骨中点上1cm处,故锁骨上径路臂丛神经阻滞时容易损伤肺尖,导致气胸。锁骨上径路还有其他并发症,如膈神经麻痹、喉",
+  "spec_quote": "气胸",
+  "spec_page": 20,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q027",
+  "spec": "spec_ky",
+  "module": "M01",
+  "qtype": "X",
+  "topic": "不属于骨关节炎导致的畸形",
+  "stem": "不属于骨关节炎导致的畸形变有",
+  "answer": "BCD",
+  "answer_text": "",
+  "spec_take": "本题考不属于骨关节炎导致的畸形变有：正确口径是“杵状指”。",
+  "spec_exp": "①骨关节炎患者在远端指间关节出现结节称为Heberden结节，在近端指间关节出现结节称为Bouchard结节，故不答B。②杵状指可能与肢体末端慢性缺氧、代谢障碍、中毒性损害有关，常见于慢性肺脓肿、支气管扩张症、支气管肺癌、发绀型先天性心脏病",
+  "spec_quote": "杵状指",
+  "spec_page": 266,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q050",
+  "spec": "spec_ky",
+  "module": "M03",
+  "qtype": "A1",
+  "topic": "关于腹股沟嵌顿疝手法复位",
+  "stem": "关于腹股沟嵌顿疝手法复位的叙述中下列哪项不正确?",
+  "answer": "D",
+  "answer_text": "手法复位方法简便,避免了手术之苦,应该大力推荐",
+  "spec_take": "本题考关于腹股沟嵌顿疝手法复位的叙：正确口径是“手法复位方法简便,避免了手术之苦,应该大力推荐”。",
+  "spec_exp": "腹股沟嵌顿疝手法复位的前提是嵌顿肠管无坏死,否则将已坏死的肠管还纳回腹腔将导致严重后果。嵌顿时间在3\\4小时内,疝块大、疝环较松弛,无腹膜刺激征者,肠管坏死的可能性小,可试行手法复位。但复位后仍要继续观察腹部情况,以防将已经坏死的肠管送回了",
+  "spec_quote": "Richter",
+  "spec_page": 343,
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q051",
+  "spec": "spec_ky",
+  "module": "M03",
+  "qtype": "A1",
+  "topic": "哪种腹外疝发生肠管壁疝的",
+  "stem": "哪种腹外疝发生肠管壁疝的机会较多?",
+  "answer": "D",
+  "answer_text": "股疝",
+  "spec_take": "本题考哪种腹外疝发生肠管壁疝的机会：正确口径是“股疝”。",
+  "spec_exp": "①最易嵌顿的疝是股疝,嵌顿的内容物多为肠管。②最常见的腹外疝是腹股沟斜疝。",
+  "spec_quote": "股疝",
+  "spec_page": 342,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q052",
+  "spec": "spec_ky",
+  "module": "M03",
+  "qtype": "A1",
+  "topic": "发生切口疝最主要的病因是",
+  "stem": "发生切口疝最主要的病因是",
+  "answer": "C",
+  "answer_text": "切口发生感染",
+  "spec_take": "本题考发生切口疝最主要的病因是：正确口径是“切口发生感染”。",
+  "spec_exp": "切口疝最常见的病因为切口感染，占50\\%。其他各项都是可能病因，但不是最主要病因。",
+  "spec_quote": "切口发生感染",
+  "spec_page": 350,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q055",
+  "spec": "spec_ky",
+  "module": "M03",
+  "qtype": "A1",
+  "topic": "下列哪项不是引起机械性肠",
+  "stem": "下列哪项不是引起机械性肠梗阻的原因？",
+  "answer": "B",
+  "answer_text": "铅中毒",
+  "spec_take": "本题考下列哪项不是引起机械性肠梗阻：正确口径是“铅中毒”。",
+  "spec_exp": "①慢性铅中毒引起的肠痉挛为动力性肠梗阻,而不是机械性肠梗阻。②肠管扭转、肿瘤压迫肠管、先天性肠道闭锁、嵌顿疝所引起的肠梗阻,均属于机械性肠梗阻。",
+  "spec_quote": "铅中毒",
+  "spec_page": 391,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q066",
+  "spec": "spec_ky",
+  "module": "M04",
+  "qtype": "A1",
+  "topic": "急性化脓性腹膜炎病人术后",
+  "stem": "急性化脓性腹膜炎病人术后采取半卧位的目的,哪项是错误的?",
+  "answer": "E",
+  "answer_text": "渗出物流至盆腔,吸收快,避免形成盆腔脓肿",
+  "spec_take": "本题考急性化脓性腹膜炎病人术后采取：正确口径是“渗出物流至盆腔,吸收快,避免形成盆腔脓肿”。",
+  "spec_exp": "盆腔腹膜少,吸收慢,因此可减轻毒素吸收。即使在盆腔形成脓肿,处理也较膈下脓肿简便,可经直肠直接穿刺抽脓。",
+  "spec_quote": "急性化脓性腹膜炎",
+  "spec_page": 363,
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   },
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q067",
+  "spec": "spec_ky",
+  "module": "M04",
+  "qtype": "A1",
+  "topic": "急性阑尾炎可发生的并发症",
+  "stem": "急性阑尾炎可发生的并发症不包括下列哪项？",
+  "answer": "E",
+  "answer_text": "腹腔内出血",
+  "spec_take": "本题考急性阑尾炎可发生的并发症不包：正确口径是“腹腔内出血”。",
+  "spec_exp": "应注意区分“急性阑尾炎的并发症”和“阑尾切除术后并发症”。①急性阑尾炎的并发症包括腹腔脓肿、内外瘘、门静脉炎。②阑尾切除术后并发症包括腹腔内出血、切口感染、粘连性肠梗阻、阑尾残株炎、粪瘘。腹腔内出血为阑尾切除术后并发症，而不是急性阑尾炎的并",
+  "spec_quote": "腹腔内出血",
+  "spec_page": 25,
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q069",
+  "spec": "spec_ky",
+  "module": "M04",
+  "qtype": "A1",
+  "topic": "直肠指检不易发现的病变是",
+  "stem": "直肠指检不易发现的病变是",
+  "answer": "B",
+  "answer_text": "内痔",
+  "spec_take": "本题考直肠指检不易发现的病变是：正确口径是“内痔”。",
+  "spec_exp": "①内痔是齿状线上方直肠上静脉丛曲张团块形成。由于是“曲张的静脉丛”，故肛诊时不能扪及。②其他如肛瘘的瘘管、直肠息肉、肛管直肠癌、盆腔脓肿等做直肠指检时，均可有阳性发现。",
+  "spec_quote": "内痔",
+  "spec_page": 414,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q079",
+  "spec": "spec_ky",
+  "module": "M05",
+  "qtype": "A1",
+  "topic": "服毒后的洗胃处理,下列哪",
+  "stem": "服毒后的洗胃处理,下列哪项不正确?",
+  "answer": "E",
+  "answer_text": "超过6小时多数洗胃已无必要",
+  "spec_take": "本题考服毒后的洗胃处理,下列哪项不：正确口径是“超过6小时多数洗胃已无必要”。",
+  "spec_exp": "①洗胃一般在服毒后6小时内进行,但即使超过6小时,由于部分毒物仍可滞留胃内,故多数仍有洗胃的必要。②插胃管时,吞服强腐蚀性毒物者可能引起胃穿孔,惊厥患者可能诱发再次惊厥,昏迷患者可能导致吸入性肺炎,因此洗胃都应慎重进行或是禁忌证。",
+  "spec_quote": "消化道穿孔",
+  "spec_page": 32,
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q083",
+  "spec": "spec_ky",
+  "module": "M05",
+  "qtype": "A1",
+  "topic": "关于手外伤清创术的处理原",
+  "stem": "关于手外伤清创术的处理原则,下列哪项不正确?",
+  "answer": "E",
+  "answer_text": "软组织缺损较大有骨外露时,最好用游离植皮术",
+  "spec_take": "本题考关于手外伤清创术的处理原则,：正确口径是“软组织缺损较大有骨外露时,最好用游离植皮术”。",
+  "spec_exp": "手外伤清创术应于伤后6\\8小时内进行。为控制术中大出血,最好使用气囊止血带。不能在有张力的情况下勉强缝合伤口,否则术后影响手的正常屈伸功能。为了避免因瘢痕挛缩影响手指的伸屈功能,当创口越过关节或与指蹼边缘平行时,应采用“Z”字成形术。软组织",
+  "spec_quote": "上消化道出血",
+  "spec_page": 34,
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q104",
+  "spec": "spec_ky",
+  "module": "M06",
+  "qtype": "A1",
+  "topic": "克罗恩(Crohn)病最",
+  "stem": "克罗恩(Crohn)病最常见的并发症是",
+  "answer": "D",
+  "answer_text": "肠梗阻",
+  "spec_take": "本题考克罗恩(Crohn)病最常见：正确口径是“肠梗阻”。",
+  "spec_exp": "克罗恩病最常见的并发症为肠梗阻(占25%),其次为腹腔内脓肿,偶可并发急性穿孔或大量便血。直肠或结肠黏膜受累者可发生癌变。吸收不良综合征多见于小肠病变,而克罗恩病好发于末端回肠及结肠。参阅【2004NO121、122】。",
+  "spec_quote": "肠梗阻",
+  "spec_page": 4,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q105",
+  "spec": "spec_ky",
+  "module": "M06",
+  "qtype": "A1",
+  "topic": "有关外科感染,下列哪项不",
+  "stem": "有关外科感染,下列哪项不正确?",
+  "answer": "E",
+  "answer_text": "病程在2个月之内者均属急性感染",
+  "spec_take": "本题考有关外科感染,下列哪项不正确：正确口径是“病程在2个月之内者均属急性感染”。",
+  "spec_exp": "①外科感染是常见病,占所有外科疾病的1/3\\sim1/2。②非特异性感染是指一种细菌可以引起多种感染性疾病,或一种感染性疾病可由多种细菌引起,如疖、丹毒、急性阑尾炎等。③外科感染按病程分:急性感染病程在3周以内;亚急性感染病程3周\\2个月;",
+  "spec_quote": "性感染病程在3周",
+  "spec_page": 49,
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q106",
+  "spec": "spec_ky",
+  "module": "M06",
+  "qtype": "A1",
+  "topic": "下列可协助诊断急性阑尾炎",
+  "stem": "下列可协助诊断急性阑尾炎的体征中,哪项不正确?",
+  "answer": "E",
+  "answer_text": "结肠充气试验阴性可排除阑尾炎诊断",
+  "spec_take": "本题考下列可协助诊断急性阑尾炎的体：正确口径是“结肠充气试验阴性可排除阑尾炎诊断”。",
+  "spec_exp": "①结肠充气试验阳性对急性阑尾炎具有辅助诊断价值,因此,该试验阳性并不能确诊急性阑尾炎,阴性也不能排除急性阑尾炎。②右下腹固定压痛是阑尾炎的主要体征。右下腹腹膜刺激征阳性说明阑尾炎症已波及壁层腹膜,不是急性阑尾炎的早期阶段。当阑尾炎症波及腰大",
+  "spec_quote": "急性阑尾炎的早期阶段",
+  "spec_page": 407,
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q107",
+  "spec": "spec_ky",
+  "module": "M06",
+  "qtype": "A1",
+  "topic": "下列哪项叙述不符合小儿急",
+  "stem": "下列哪项叙述不符合小儿急性阑尾炎的临床特点?",
+  "answer": "A",
+  "answer_text": "有右下腹明显压痛和肌紧张的典型体征",
+  "spec_take": "本题考下列哪项叙述不符合小儿急性阑：正确口径是“有右下腹明显压痛和肌紧张的典型体征”。",
+  "spec_exp": "小儿急性阑尾炎的临床特点是“三高”(穿孔率高、并发症发生率高、死亡率高)，且穿孔后不易包裹，容易导致感染扩散，因此宜早期手术。但小儿由于主诉不清，腹肌发育不良，因此右下腹压痛和肌紧张不典型，易误诊。",
+  "spec_quote": "腹明显压痛和肌紧张",
+  "spec_page": 359,
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q108",
+  "spec": "spec_ky",
+  "module": "M06",
+  "qtype": "A1",
+  "topic": "处理妊娠期急性阑尾炎的措",
+  "stem": "处理妊娠期急性阑尾炎的措施,下列哪项不正确?",
+  "answer": "A",
+  "answer_text": "以非手术治疗为主",
+  "spec_take": "本题考处理妊娠期急性阑尾炎的措施,：正确口径是“以非手术治疗为主”。",
+  "spec_exp": "妊娠阑尾炎易穿孔且穿孔后不易包裹局限,造成母子危险,因此应以手术治疗为主。妊娠后期感染不易控制,更应及早手术。为避免流产、早产,围手术期可使用保胎药黄体酮。手术切口需偏高,尽量不放置引流,以减少对子宫的刺激。术后应选用对胎儿生长发育无影响的",
+  "spec_quote": "以非手术治疗为主",
+  "spec_page": 279,
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q131",
+  "spec": "spec_ky",
+  "module": "M06",
+  "qtype": "X",
+  "topic": "下列肛门部疾患中,可便鲜",
+  "stem": "下列肛门部疾患中,可便鲜血的有",
+  "answer": "AC",
+  "answer_text": "",
+  "spec_take": "本题考下列肛门部疾患中,可便鲜血的：正确口径是“肛裂”。",
+  "spec_exp": "肛瘘可有脓性或脓血性分泌物从瘘管溢出,而不是便鲜血。肛裂的典型临床表现为疼痛、便秘和出血(鲜血便)。内痔的主要临床表现是出血和脱出。外痔的主要表现为肛门不适、潮湿不洁,有时瘙痒,一般无便血。注意:10版《诊断学》P32认为肛瘘可有鲜血便。",
+  "spec_quote": "肛裂",
+  "spec_page": 415,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q159",
+  "spec": "spec_ky",
+  "module": "M07",
+  "qtype": "X",
+  "topic": "下列属于Calot三角边",
+  "stem": "下列属于Calot三角边线的有",
+  "answer": "ACD",
+  "answer_text": "",
+  "spec_take": "本题考下列属于Calot三角边线的：正确口径是“肝脏下缘”。",
+  "spec_exp": "Calot三角也称胆囊三角,是指由胆囊管、肝总管、肝脏下缘构成的三角形区域。胆囊动脉常于Calot三角内起自肝右动脉。",
+  "spec_quote": "Calot",
+  "spec_page": 461,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q160",
+  "spec": "spec_ky",
+  "module": "M07",
+  "qtype": "X",
+  "topic": "属于化脓性炎的疾病有",
+  "stem": "属于化脓性炎的疾病有",
+  "answer": "BD",
+  "answer_text": "",
+  "spec_take": "本题考属于化脓性炎的疾病有：正确口径是“疖”。",
+  "spec_exp": "①化脓性炎是指以中性粒细胞渗出为主的炎症。疖是毛囊、皮脂腺及其周围组织的脓肿，属于化脓性炎。流行性脑脊髓膜炎是由脑膜炎双球菌感染引起的脑脊髓膜的急性化脓性炎。②阿米巴肝脓肿是以组织溶解液化为主的变质性炎。流行性乙型脑炎是由乙型脑炎病毒感染引",
+  "spec_quote": "疖",
+  "spec_page": 2,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q161",
+  "spec": "spec_ky",
+  "module": "M07",
+  "qtype": "X",
+  "topic": "胆道疾病的常见并发症有",
+  "stem": "胆道疾病的常见并发症有",
+  "answer": "ABC",
+  "answer_text": "",
+  "spec_take": "本题考胆道疾病的常见并发症有：正确口径是“癌变”。",
+  "spec_exp": "①胆石症、胆道感染、胆道蛔虫病等胆道疾病,可导致胆管炎性狭窄、胆道出血、胆源性肝脓肿、胆源性胰腺炎等并发症。②胆管结石是胆管癌的常见病因,故应答A,容易遗漏A。",
+  "spec_quote": "癌变",
+  "spec_page": 97,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q164",
+  "spec": "spec_ky",
+  "module": "M08",
+  "qtype": "A1",
+  "topic": "下列关于正常人胰液的叙述",
+  "stem": "下列关于正常人胰液的叙述,哪一项是错误的?",
+  "answer": "C",
+  "answer_text": "胰液的分泌以神经调节为主",
+  "spec_take": "本题考下列关于正常人胰液的叙述,哪：正确口径是“胰液的分泌以神经调节为主”。",
+  "spec_exp": "正常成人胰液的分泌量为1000\\sim2000ml/d,pH7.8\\sim8.4。胰腺的腺泡细胞主要分泌胰酶，导管细胞主要分泌HCO_3-和水分，因此胰液的碳酸氢钠含量较高。胰酶包括淀粉酶、脂肪酶、胰蛋白酶、糜蛋白酶、羧基肽酶、核糖核酸酶等",
+  "spec_quote": "胰蛋白酶糜蛋白酶",
+  "spec_page": 487,
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q165",
+  "spec": "spec_ky",
+  "module": "M08",
+  "qtype": "A1",
+  "topic": "在我国,急性胰腺炎的病因",
+  "stem": "在我国,急性胰腺炎的病因主要是",
+  "answer": "D",
+  "answer_text": "胆结石",
+  "spec_take": "本题考在我国,急性胰腺炎的病因主要：正确口径是“胆结石”。",
+  "spec_exp": "胆石症为我国急性胰腺炎最常见的病因(占50\\%),其发病机制是共同通道学说。过量饮酒为国外急性胰腺炎最常见的病因。暴饮暴食为急性胰腺炎最常见的诱因。高脂血症约占急性胰腺炎病因的7\\%，高钙血症是急性胰腺炎少见的病因。",
+  "spec_quote": "胆结石",
+  "spec_page": 495,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q166",
+  "spec": "spec_ky",
+  "module": "M08",
+  "qtype": "A1",
+  "topic": "下列关于急性胰腺炎病因的",
+  "stem": "下列关于急性胰腺炎病因的叙述,错误的是",
+  "answer": "A",
+  "answer_text": "与高脂血症关系不清",
+  "spec_take": "本题考下列关于急性胰腺炎病因的叙述：正确口径是“与高脂血症关系不清”。",
+  "spec_exp": "①急性胰腺炎国内最常见的病因是胆汁逆流入胰管,占50\\%以上,胆管结石向下移动,可阻塞Vater壶腹,胆汁可经共同通道逆流入胰管。②急性胰腺炎国外最常见的病因是过量饮酒,乙醇既可直接损伤胰腺,也可间接刺激胰液分泌,还可引起Oddi括约肌痉挛",
+  "spec_quote": "引起Oddi括约肌痉挛",
+  "spec_page": 473,
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q178",
+  "spec": "spec_ky",
+  "module": "M09",
+  "qtype": "A1",
+  "topic": "下列关于疾病与疼痛类型关",
+  "stem": "下列关于疾病与疼痛类型关系的叙述,哪项是错误的?",
+  "answer": "C",
+  "answer_text": "下肢动脉闭塞病变严重者,高温热敷能缓解疼痛",
+  "spec_take": "本题考下列关于疾病与疼痛类型关系的：正确口径是“下肢动脉闭塞病变严重者,高温热敷能缓解疼痛”。",
+  "spec_exp": "①血栓闭塞性脉管炎早期可因动脉阻塞造成供血不足,引起运动性疼痛(即间歇性跛行)。②动脉硬化性闭塞症为动脉闭塞性疾病,抬高患肢可加重疼痛,下垂患肢可缓解疼痛。③下肢动脉闭塞严重时,其供血区已缺血,若再给予高温热敷,则只能加组织缺血缺氧,不仅不",
+  "spec_quote": "肢有利于静脉回流而减轻症状",
+  "spec_page": 320,
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q222",
+  "spec": "spec_ky",
+  "module": "M10",
+  "qtype": "X",
+  "topic": "胆道出血的原因有",
+  "stem": "胆道出血的原因有",
+  "answer": "ABCD",
+  "answer_text": "",
+  "spec_take": "本题考胆道出血的原因有：正确口径是“肝脏损伤”。",
+  "spec_exp": "①肝脏损伤可导致创伤性胆道出血。②胆囊炎可引起胆囊黏膜糜烂,导致胆道少量出血,参阅10版《外科学》P478。③胆管结石可引起胆道感染,导致感染性胆道出血。④肝脏肿瘤可导致肿瘤性胆道出血。",
+  "spec_quote": "肝脏损伤",
+  "spec_page": 69,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q224",
+  "spec": "spec_ky",
+  "module": "M11",
+  "qtype": "A1",
+  "topic": "对蛛网膜下腔阻滞麻醉(腰",
+  "stem": "对蛛网膜下腔阻滞麻醉(腰麻)术后并发低压性头痛的处理,下列哪项是不恰当的?",
+  "answer": "E",
+  "answer_text": "静脉注射高张葡萄糖或甘露醇",
+  "spec_take": "本题考对蛛网膜下腔阻滞麻醉(腰麻)：正确口径是“静脉注射高张葡萄糖或甘露醇”。",
+  "spec_exp": "腰麻术后并发低压性头痛,试题已表明为低压性头痛,因此所有治疗都应是升高颅内压,而静脉注射高张葡萄糖或甘露醇将导致颅内压降低,加重头痛。",
+  "spec_quote": "颅内压",
+  "spec_page": 14,
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q241",
+  "spec": "spec_ky",
+  "module": "M12",
+  "qtype": "A1",
+  "topic": "关于先天性髋脱位的检查,",
+  "stem": "关于先天性髋脱位的检查,下列哪项在3岁患儿不宜采用?",
+  "answer": "D",
+  "answer_text": "弹进弹出试验",
+  "spec_take": "本题考关于先天性髋脱位的检查,下列：正确口径是“弹进弹出试验”。",
+  "spec_exp": "检查先天性髋关节脱位时,弹进弹出试验(Ortoani试验/Barlow试验)只适合3个月以内的婴幼儿,不适合3个月以上的幼儿,否则可能造成髋关节损伤。",
+  "spec_quote": "Barlow试验",
+  "spec_page": 602,
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q242",
+  "spec": "spec_ky",
+  "module": "M12",
+  "qtype": "A1",
+  "topic": "下列哪项不是骨折的并发症",
+  "stem": "下列哪项不是骨折的并发症？",
+  "answer": "D",
+  "answer_text": "关节强直",
+  "spec_take": "本题考下列哪项不是骨折的并发症？：正确口径是“关节强直”。",
+  "spec_exp": "①休克、脊髓损伤、脂肪栓塞均属于骨折的早期并发症,损伤性骨化、关节僵硬属于骨折的晚期并发症。②骨折的并发症是关节僵硬,并非关节强直,故答B。",
+  "spec_quote": "关节强直",
+  "spec_page": 643,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q243",
+  "spec": "spec_ky",
+  "module": "M12",
+  "qtype": "A1",
+  "topic": "骨折临床愈合的标准,下列",
+  "stem": "骨折临床愈合的标准,下列哪项不正确?",
+  "answer": "E",
+  "answer_text": "局部无畸形",
+  "spec_take": "本题考骨折临床愈合的标准,下列哪项：正确口径是“局部无畸形”。",
+  "spec_exp": "骨折临床愈合的标准中,无D项(局部无畸形)。局部如有畸形,也称骨折愈合,只不过这种愈合为畸形愈合。",
+  "spec_quote": "影响骨折愈合",
+  "spec_page": 621,
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   },
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q244",
+  "spec": "spec_ky",
+  "module": "M12",
+  "qtype": "A1",
+  "topic": "硅肺的特征病变是",
+  "stem": "硅肺的特征病变是",
+  "answer": "D",
+  "answer_text": "硅结节",
+  "spec_take": "本题考硅肺的特征病变是：正确口径是“硅结节”。",
+  "spec_exp": "①硅肺的特征性病变是硅结节,早期硅结节是巨噬细胞吞噬硅尘后形成的细胞性结节,以后纤维增生形成纤维性结节。②类上皮肉芽肿为肺结核的病理特点。硅肺可有胸膜弥漫性肥厚,而不是斑状增厚。硅结节中央区缺血、坏死、液化,可形成硅肺空洞。肺内可有弥漫性纤",
+  "spec_quote": "脊柱结核",
+  "spec_page": 739,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q245",
+  "spec": "spec_ky",
+  "module": "M12",
+  "qtype": "A1",
+  "topic": "关于急性血源性骨髓炎的治",
+  "stem": "关于急性血源性骨髓炎的治疗,下列哪项是错误的?",
+  "answer": "C",
+  "answer_text": "手术行软组织切开引流术",
+  "spec_take": "本题考关于急性血源性骨髓炎的治疗,：正确口径是“手术行软组织切开引流术”。",
+  "spec_exp": "①对于急性血源性骨髓炎,应立即联合应用足量广谱抗生素进行治疗,以免转变慢性。若抗生素治疗48\\72小时后,局部症状仍不能控制,应及时手术治疗。因为延迟手术,只能达到引流的目的,不能阻止急性骨髓炎向慢性阶段演变。②手术时,可行髓腔钻孔引流、开",
+  "spec_quote": "用足量广谱抗生素",
+  "spec_page": 356,
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q246",
+  "spec": "spec_ky",
+  "module": "M12",
+  "qtype": "A1",
+  "topic": "关于骨巨细胞瘤,下列哪项",
+  "stem": "关于骨巨细胞瘤,下列哪项是错误的?",
+  "answer": "E",
+  "answer_text": "Codman三角为其X线特点",
+  "spec_take": "本题考关于骨巨细胞瘤,下列哪项是错：正确口径是“Codman三角为其X线特点”。",
+  "spec_exp": "骨巨细胞瘤多发于20\\40岁的女性。好发于长骨生长最活跃的部位,如股骨下端和胫骨上端。骨巨细胞瘤属于交界性肿瘤,具有一定的恶性倾向,可发生转移和复发。分期G_0T_0M_0-1者,应以手术治疗为主,可采用切刮术加灭活处理,再植入自体或异体骨",
+  "spec_quote": "Codman三角",
+  "spec_page": 758,
+  "issues": [
+   {
+    "rule": "R15",
+    "detail": "A 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "B 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "C 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "D 的 truth=False 与极性不符（polarity=negative, 期望 True）"
+   },
+   {
+    "rule": "R15",
+    "detail": "E 的 truth=True 与极性不符（polarity=negative, 期望 False）"
+   }
+  ]
+ }
+]

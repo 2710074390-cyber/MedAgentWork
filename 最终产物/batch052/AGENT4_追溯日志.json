@@ -1,0 +1,25 @@
+{
+  "report_metadata": {
+    "batch_id": "batch052",
+    "stage": "A4",
+    "source_file": "最终产物/batch052/ALL_questions_FIXED.json",
+    "source_sha256": "e3e44d33696027bf4e19ed72d29ec1e701f0f5d494d38e41c942bdc685c5b8ba",
+    "a2_input_file": "中间产物/batch052/ALL_questions.json",
+    "a2_input_sha256": "e3e44d33696027bf4e19ed72d29ec1e701f0f5d494d38e41c942bdc685c5b8ba",
+    "a3_report_file": "质检报告/batch052/A3_质检报告.json",
+    "a3_report_sha256": "1fa666ea65561d8af7888d53019b78f051370d301736ab67f214f0e567efd88f",
+    "generated_at": "2026-11-26T20:01:19",
+    "agent": "MedFix",
+    "prompt_version": "MedFix_current_prompt"
+  },
+  "source_file_synced": true,
+  "noop": true,
+  "noop_reason": "A2/A3 阶段已将题库改到位（比例重排、选项位置随机化、多选组合、判断题真值、Q119/Q120 去重），A4 无需再打补丁",
+  "fixed_count": 0,
+  "patches": [],
+  "verification": {
+    "validate_enforce": "PASS（R 规则 FAIL 0，X1/X2/X5/X5-A/X6/X7/X8/X9/X10/X11/X12/S-STRUCT 全 PASS）",
+    "check_bank_conformance": "PASS（题型分布=workflow_state 85/62/59/15/29；X1/X7/X10 合规；判断题 30:29；多选 2/3/4 混合）",
+    "md_lines": 7463
+  }
+}

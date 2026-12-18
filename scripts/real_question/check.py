@@ -10,12 +10,18 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 from .retrieval import parse_keypoints
 from .schema import PUBLIC_LICENSES, exact_hash, hamming, simhash64
 
 BASE = Path(__file__).resolve().parent.parent.parent
+
+# 近重复判定：simhash 只负责“粗筛”，必须再叠一层词面相似度，否则中文短题干
+# 很容易因虚词/数字相同而误撞（batch049 实测 3 对完全不同的题被判近重复）。
+NEAR_DUP_HAMMING = 3
+NEAR_DUP_MIN_JACCARD = 0.5
 
 QUOTA_STATUSES = {"met", "reduced", "cancelled", "deferred", "disabled"}
 SHORTFALL_STATUSES = {"reduced", "cancelled", "deferred"}
@@ -26,6 +32,16 @@ REASON_BY_STATUS = {
     # 必须由 hc28_update 显式记录，不能借用 cancelled。
     "deferred": {"human_verification_deferred"},
 }
+
+
+def _stem_bigrams(text: str) -> set[str]:
+    s = re.sub(r"[^\u4e00-\u9fffA-Za-z0-9]+", "", str(text or ""))
+    return {s[i:i + 2] for i in range(len(s) - 1)} if len(s) >= 2 else set()
+
+
+def _stem_jaccard(a: str, b: str) -> float:
+    ga, gb = _stem_bigrams(a), _stem_bigrams(b)
+    return len(ga & gb) / len(ga | gb) if ga | gb else 0.0
 
 
 def _is_nonneg_int(value) -> bool:
@@ -206,17 +222,34 @@ def run_check(
     exact: dict[str, int] = {}
     sims: list[tuple[int, int]] = []
     duplicates = 0
+    duplicate_pairs: list[dict] = []
     for i, q in enumerate(questions):
         stem = str(q.get("stem") or "")
         opts = q.get("options") or []
         h = exact_hash(stem, opts if isinstance(opts, list) else [])
         if h in exact:
             duplicates += 1
+            duplicate_pairs.append({
+                "type": "exact", "a": questions[exact[h]].get("id"), "b": q.get("id"),
+            })
         else:
             exact[h] = i
         s = simhash64(stem + " " + " ".join(str(x) for x in opts))
-        if any(hamming(s, old) <= 3 for old, _ in sims):
+        near = None
+        for old, j in sims:
+            dist = hamming(s, old)
+            if dist > NEAR_DUP_HAMMING:
+                continue
+            jac = _stem_jaccard(stem, str(questions[j].get("stem") or ""))
+            if jac >= NEAR_DUP_MIN_JACCARD:
+                near = (j, dist, jac)
+                break
+        if near:
             duplicates += 1
+            duplicate_pairs.append({
+                "type": "near", "a": questions[near[0]].get("id"), "b": q.get("id"),
+                "hamming": near[1], "jaccard": round(near[2], 3),
+            })
         else:
             sims.append((s, i))
 
@@ -231,17 +264,25 @@ def run_check(
         for fam in ("kaoyan", "zhiyi"):
             ratio = family_counts[fam] / total
             st = plan_status.get(fam, {}) if plan else {}
+            # plan 里 quota_status 若被写成字符串（{"kaoyan": "met"}），下面 st.get 会炸成
+            # AttributeError，terminal 只看到 UNPARSABLE、看不到真正原因。这里先落成 dict。
+            st_dict = st if isinstance(st, dict) else {}
             # 未提供 plan 时只做实际占比校验（旧调用兼容）；提供 plan 才校验配额状态语义。
             issues = _quota_status_issues(fam, st, plan) if plan else []
             if issues:
                 quota_status_issues.extend(issues)
                 failures.append(f"{fam}_quota_status_invalid")
             # 只有「候选不足（减量/取消/按 HC-28 延后核验）」才允许低于 15%
-            shortfall_ok = st.get("status") in SHORTFALL_STATUSES and not issues
+            shortfall_ok = st_dict.get("status") in SHORTFALL_STATUSES and not issues
+            # disabled = 本批没给这一族配额（requested=0，由用户裁定剔除该题源）。
+            # 没有目标就没有「占比不达标」，不该拿 15% 下限判它——否则任何
+            # 「只取一族真题」的批次都会在终审被这条卡死（batch055：考研 25% / 执医 0%，2026-12-18）。
+            disabled_ok = (st_dict.get("status") == "disabled"
+                           and st_dict.get("requested") == 0 and not issues)
             # 2026-11-03：配额仍默认强制（用户裁定配额保留）；
             # 仅授权/版权门禁被取消。比例照常统计并写入报告。
             if enforce_quota:
-                if ratio < require_ratio and not shortfall_ok:
+                if ratio < require_ratio and not (shortfall_ok or disabled_ok):
                     failures.append(f"{fam}_ratio_below_{require_ratio}")
                 if ratio > max_ratio:
                     failures.append(f"{fam}_ratio_above_{max_ratio}")
@@ -282,6 +323,7 @@ def run_check(
         "license_violations": license_violations,
         "missing_trace": missing_trace,
         "duplicates": duplicates,
+        "duplicate_pairs": duplicate_pairs,
         "plan_quota_status": plan.get("quota_status", {}),
         "quota_status_issues": quota_status_issues,
         "allowed_shortfalls": allowed_shortfalls,

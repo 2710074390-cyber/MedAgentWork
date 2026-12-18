@@ -1,0 +1,546 @@
+[
+ {
+  "bank_id": "batch055-Q133",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "A1",
+  "topic": "细菌性肝脓肿感染途径",
+  "stem": "细菌性肝脓肿最主要的感染途径是",
+  "answer": "C",
+  "answer_text": "胆道内细菌沿胆管上行感染",
+  "spec_take": "肝脓肿主途径：胆道上行感染最常见。",
+  "spec_exp": "细菌侵入肝的途径包括胆道、门静脉、肝动脉、淋巴系统及开放性损伤，其中胆道逆行上行是引起细菌性肝脓肿的主要原因。",
+  "spec_quote": "细菌沿着胆管上行，是引起细菌性肝脓肿的主要原因",
+  "spec_page": 444,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q134",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "A1",
+  "topic": "肝癌大体病理分型",
+  "stem": "原发性肝细胞癌的大体病理形态分为",
+  "answer": "D",
+  "answer_text": "结节型、巨块型和弥漫型",
+  "spec_take": "肝癌大体三型：结节、巨块、弥漫。",
+  "spec_exp": "肝癌大体病理形态分为结节型、巨块型和弥漫型；传统上以直径5cm为界分为小肝癌与大肝癌。",
+  "spec_quote": "肝癌大体病理形态分为三型：结节型、巨块型和弥漫型",
+  "spec_page": 448,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q135",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "A1",
+  "topic": "Calot 三角构成",
+  "stem": "Calot 三角（胆囊三角）的构成边界是",
+  "answer": "E",
+  "answer_text": "胆囊管、肝总管和肝下缘",
+  "spec_take": "Calot 三角=胆囊管+肝总管+肝下缘。",
+  "spec_exp": "Calot 三角由胆囊管、肝总管和肝下缘围成，胆囊动脉、肝右动脉、副右肝管常在此区穿过，手术时需注意避免损伤。",
+  "spec_quote": "胆囊管、肝总管、肝下缘所构成的三角区称为胆囊三角",
+  "spec_page": 461,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q136",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "A1",
+  "topic": "胆囊结石首选检查",
+  "stem": "诊断胆囊结石首选的检查方法是",
+  "answer": "B",
+  "answer_text": "腹部超声检查",
+  "spec_take": "胆石首选超声：强回声团+声影。",
+  "spec_exp": "超声是胆道疾病首选检查，对胆囊结石诊断准确率接近100%；CT、MRI 不作为胆囊结石的常规检查。",
+  "spec_quote": "首选超声检查，其诊断准确率接近100%",
+  "spec_page": 469,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q140",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "A2",
+  "topic": "肝癌普查方案",
+  "stem": "男，52岁。慢性乙型肝炎病史20年，平素无明显不适，体检发现乙肝表面抗原阳性。对该肝癌高危人群进行普查，首选的组合检查是",
+  "answer": "E",
+  "answer_text": "血清AFP测定联合腹部超声",
+  "spec_take": "肝癌普查：AFP + 腹部超声。",
+  "spec_exp": "肝癌高危人群普查采用 AFP 联合腹部超声；AFP≥400ng/ml 伴影像学肝实质肿块可作出临床诊断。",
+  "spec_quote": "肝癌及恶性畸胎瘤者均可增高，在我国用于肝癌普查",
+  "spec_page": 89,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q141",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "A2",
+  "topic": "急性胆囊炎处理原则",
+  "stem": "女，48岁。饱餐后右上腹绞痛6小时，疼痛向右肩背部放射，Murphy征阳性，无寒战高热及黄疸，血常规白细胞轻度升高。关于本例的处理原则，正确的是",
+  "answer": "A",
+  "answer_text": "非手术治疗控制炎症后择期胆囊切除",
+  "spec_take": "胆囊炎：先抗炎择期切，急诊有指征。",
+  "spec_exp": "急性结石性胆囊炎最终需手术治疗，原则上争取择期手术；非手术治疗作为术前准备，急诊手术用于发病48～72小时内、治疗无效或出现并发症者。",
+  "spec_quote": "急性结石性胆囊炎最终需手术治疗，原则上应争取择期手术",
+  "spec_page": 473,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q142",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "A2",
+  "topic": "Charcot 三联征",
+  "stem": "男，55岁。既往胆囊结石病史。突发剑突下绞痛伴寒战高热（体温39.5℃），巩膜皮肤黄染，伴恶心呕吐，查体右上腹深压痛，血压正常，神志清楚。最符合的临床表现组合是",
+  "answer": "D",
+  "answer_text": "腹痛、寒战高热和黄疸",
+  "spec_take": "胆管炎三联征：腹痛+寒战高热+黄疸。",
+  "spec_exp": "肝外胆管结石继发胆管炎可出现典型 Charcot 三联征：腹痛、寒战高热和黄疸；腹痛多为绞痛，可向右肩背部放射。",
+  "spec_quote": "可出现典型的Charcot 三联征：腹痛、寒战高热和黄疸",
+  "spec_page": 469,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q143",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "A2",
+  "topic": "Reynolds 五联征",
+  "stem": "男，62岁。胆总管结石病史，突发右上腹剧痛，寒战高热达40℃，黄疸进行性加深，血压80/50mmHg，神情淡漠、嗜睡。除 Charcot 三联征外，还应考虑的表现是",
+  "answer": "E",
+  "answer_text": "休克与中枢神经系统受抑制",
+  "spec_take": "五联征=三联征+休克+神志抑制。",
+  "spec_exp": "AOSC 除急性胆管炎的 Charcot 三联征外，还有休克、中枢神经系统受抑制表现，称为 Reynolds 五联征。",
+  "spec_quote": "还有休克、中枢神经系统受抑制表现，称为Reynolds五联征",
+  "spec_page": 475,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q144",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "A2",
+  "topic": "AOSC 急救核心",
+  "stem": "女，60岁。反复胆管结石病史，急性发作后出现寒战高热、黄疸、血压下降、意识模糊，诊断为急性梗阻性化脓性胆管炎。急救处理的核心是",
+  "answer": "D",
+  "answer_text": "紧急行手术或内镜、介入胆道减压引流",
+  "spec_take": "AOSC 急救核心：尽快胆道减压引流。",
+  "spec_exp": "AOSC 发病基础是胆道梗阻及细菌感染，原则是立即解除胆道梗阻并引流；胆道减压力求简单有效，同时联合抗生素、补液纠正水电解质紊乱。",
+  "spec_quote": "原则是立即解除胆道梗阻并引流",
+  "spec_page": 475,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q145",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "A2",
+  "topic": "断流手术目的",
+  "stem": "男，46岁。肝炎肝硬化伴食管胃底静脉曲张破裂出血史，肝功能 Child A 级。拟行手术，术中切除脾脏并离断贲门周围血管，门静脉向肝灌注得以保留。该手术方式的主要目的是",
+  "answer": "D",
+  "answer_text": "阻断门-奇静脉间反常血流以止血",
+  "spec_take": "断流=断反常血流，保留入肝血流。",
+  "spec_exp": "断流术阻断门-奇静脉间反常血流止血，对肝脏门静脉血供影响较少，适应证宽，Child C 级病人也常可耐受。",
+  "spec_quote": "断流术是指通过阻断门-奇静脉间的反常血流，达到止血目的",
+  "spec_page": 456,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q146",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "A2",
+  "topic": "分流手术目的",
+  "stem": "男，50岁。肝硬化门静脉高压症，断流术后再发食管胃底曲张静脉破裂出血，肝功能尚可。下列哪项是该拟行手术的主要目的",
+  "answer": "C",
+  "answer_text": "建立门体分流通道以降低门静脉压力",
+  "spec_take": "分流=建通道降压，代价是脑病。",
+  "spec_exp": "分流术通过门-体静脉通道降低门静脉压力止血，缺点是术后肝脏缺少门静脉血供、肝性脑病发生率较高，不适用于肝功能较差者。",
+  "spec_quote": "分流术是通过在门静脉系统与腔静脉系统间建立分流通道，降低门静脉压力、达到止血效果的一类手术",
+  "spec_page": 456,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q147",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "A2",
+  "topic": "曲张静脉出血药物治疗",
+  "stem": "男，54岁。肝硬化病史，进食粗糙食物后突发呕血约800ml，急诊入院，血压偏低。在补足血容量基础上，控制本次急性出血首选的药物是",
+  "answer": "B",
+  "answer_text": "特利加压素等血管收缩剂",
+  "spec_take": "曲张大出血：先血管收缩剂，再内镜套扎。",
+  "spec_exp": "曲张静脉破裂急性出血首选血管收缩剂；药物治疗24小时不能控制可内镜治疗，EVL 被公认为控制急性出血的首选内镜方法。",
+  "spec_quote": "急性出血时首选血管收缩剂",
+  "spec_page": 455,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q148",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "B1",
+  "topic": "急性胆囊炎诊断",
+  "stem": "女，45岁。饱餐后右上腹绞痛，Murphy 征阳性，无寒战高热及黄疸。最可能的诊断是",
+  "answer": "A",
+  "answer_text": "急性胆囊炎",
+  "spec_take": "Murphy 征阳性=急性胆囊炎。",
+  "spec_exp": "急性胆囊炎表现为右上腹绞痛、Murphy 征阳性，可伴轻度发热；急性胆管炎则出现 Charcot 三联征。",
+  "spec_quote": "Murphy 征阳性",
+  "spec_page": 473,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q149",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "B1",
+  "topic": "急性胆管炎诊断",
+  "stem": "男，50岁。既往胆囊结石排石病史，本次腹痛、寒战高热和黄疸同时出现。最可能的诊断是",
+  "answer": "B",
+  "answer_text": "急性胆管炎",
+  "spec_take": "三联征=急性胆管炎。",
+  "spec_exp": "急性胆管炎典型表现为 Charcot 三联征，与急性胆囊炎的 Murphy 征阳性相鉴别。",
+  "spec_quote": "可出现典型的Charcot 三联征：腹痛、寒战高热和黄疸",
+  "spec_page": 469,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q150",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "B1",
+  "topic": "断流术识别",
+  "stem": "阻断门-奇静脉间反常血流、同时保存门静脉入肝血流的术式是",
+  "answer": "A",
+  "answer_text": "断流术",
+  "spec_take": "断流断反常血流，保留入肝血流。",
+  "spec_exp": "断流术离断门-奇静脉侧支、保存入肝血流；分流术建立门-体通道降压。",
+  "spec_quote": "断流术是指通过阻断门-奇静脉间的反常血流，达到止血目的",
+  "spec_page": 456,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q151",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "B1",
+  "topic": "分流术识别",
+  "stem": "在门静脉系统与腔静脉系统间建立侧支通道、降低门静脉压力的术式是",
+  "answer": "B",
+  "answer_text": "分流术",
+  "spec_take": "分流建通道降压。",
+  "spec_exp": "分流术降压效果好、再出血率低，但肝性脑病发生率较高；断流术保存入肝血流、适应证宽。",
+  "spec_quote": "分流术是通过在门静脉系统与腔静脉系统间建立分流通道，降低门静脉压力、达到止血效果的一类手术",
+  "spec_page": 456,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q152",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "判断",
+  "topic": "肝脓肿感染途径判断",
+  "stem": "细菌性肝脓肿最常见的感染途径是胆道系统细菌沿胆管上行感染。",
+  "answer": "A",
+  "answer_text": "正确",
+  "spec_take": "肝脓肿主途径=胆道上行。",
+  "spec_exp": "肝脓肿感染途径中胆道上行最常见；门静脉多见于阑尾炎、憩室炎，肝动脉见于菌血症播散。",
+  "spec_quote": "细菌沿着胆管上行，是引起细菌性肝脓肿的主要原因",
+  "spec_page": 444,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q153",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "判断",
+  "topic": "胆囊结石检查判断",
+  "stem": "诊断胆囊结石首选腹部超声检查，可见胆囊内强回声团、随体位改变并伴声影。",
+  "answer": "A",
+  "answer_text": "正确",
+  "spec_take": "胆石首选超声，强回声伴声影。",
+  "spec_exp": "超声对胆囊结石诊断准确率接近100%；X 线平片仅少数含钙结石显影。",
+  "spec_quote": "超声显示胆囊内强回声团、随体位改变而移动、其后有声影",
+  "spec_page": 469,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q154",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "判断",
+  "topic": "AOSC 处理判断",
+  "stem": "急性梗阻性化脓性胆管炎应先以大剂量抗生素控制感染，待体温下降后再解除胆道梗阻。",
+  "answer": "B",
+  "answer_text": "错误",
+  "spec_take": "AOSC 先减压，抗感染配合。",
+  "spec_exp": "AOSC 需在抗休克、抗感染同时紧急胆道减压引流；延误减压会加重脓毒症和感染性休克。",
+  "spec_quote": "原则是立即解除胆道梗阻并引流",
+  "spec_page": 475,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q155",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "判断",
+  "topic": "曲张出血急救判断",
+  "stem": "食管胃底曲张静脉破裂急性出血，首选急救措施是三腔二囊管压迫止血。",
+  "answer": "B",
+  "answer_text": "错误",
+  "spec_take": "三腔二囊管是兜底，不是首选。",
+  "spec_exp": "曲张静脉破裂出血先补液输血、血管收缩剂，必要时内镜套扎；三腔二囊管压迫用于无内镜条件或治疗失败者。",
+  "spec_quote": "被公认是控制急性出血的首选方法",
+  "spec_page": 455,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q156",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "判断",
+  "topic": "Reynolds 五联征判断",
+  "stem": "Reynolds 五联征是在 Charcot 三联征基础上，再加休克和中枢神经系统受抑制表现。",
+  "answer": "A",
+  "answer_text": "正确",
+  "spec_take": "五联征=三联征+休克+神志抑制。",
+  "spec_exp": "Charcot 三联征为腹痛、寒战高热、黄疸；五联征再加休克与神志淡漠、嗜睡甚至昏迷。",
+  "spec_quote": "还有休克、中枢神经系统受抑制表现，称为Reynolds五联征",
+  "spec_page": 475,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q157",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "X",
+  "topic": "肝脓肿感染途径多选",
+  "stem": "细菌侵入肝脏形成细菌性肝脓肿的途径包括",
+  "answer": "ACDE",
+  "answer_text": "",
+  "spec_take": "肝脓肿四途径：胆道、门脉、肝动脉、淋巴。",
+  "spec_exp": "肝脓肿感染途径包括胆道、门静脉、肝动脉、淋巴系统/直接扩散及开放性损伤；肝静脉不属于入侵途径。",
+  "spec_quote": "细菌可经下列途径侵入肝",
+  "spec_page": 444,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ },
+ {
+  "bank_id": "batch055-Q158",
+  "spec": "spec_m07",
+  "module": "M07",
+  "qtype": "X",
+  "topic": "曲张静脉出血处理多选",
+  "stem": "食管胃底曲张静脉破裂出血的合理处理措施包括",
+  "answer": "BD",
+  "answer_text": "",
+  "spec_take": "出血处理：药物+套扎，肝移植择期。",
+  "spec_exp": "曲张静脉破裂出血先补液输血和血管收缩剂，必要时 EVL 止血；肝移植是后续终末期肝病的根本治疗。",
+  "spec_quote": "急性出血时首选血管收缩剂",
+  "spec_page": 455,
+  "issues": [
+   {
+    "rule": "R17",
+    "detail": "correct_rationale 为空或信息量不足（<60字）"
+   },
+   {
+    "rule": "R17",
+    "detail": "key_takeaway 为空或信息量不足（<30字）"
+   }
+  ]
+ }
+]

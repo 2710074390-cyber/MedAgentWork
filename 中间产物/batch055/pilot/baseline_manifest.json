@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-18T22:30:16",
+  "batch": "batch055",
+  "scope": "耳鼻咽喉头颈外科学教师重点版（batch040）",
+  "inputs": {
+    "review": {
+      "path": "复习资料/外科学教师重点版/外科学（二）教师重点版_TKC_主复习资料.md",
+      "exists": true,
+      "sha256": "aced88208cd5174759e26dd1c2b2b706b1f952db345a38b7eddb9904d8083a2f",
+      "bytes": 551310,
+      "lines": 3940,
+      "stats": {
+        "chars": 204404,
+        "lines": 3941,
+        "modules": 12,
+        "cards": 118,
+        "card_id_occurrences": 118,
+        "keypoints": 118,
+        "selftests": 140,
+        "appendix_answer_rows": 0,
+        "callouts": 100,
+        "expand_blocks": 55,
+        "images": 0,
+        "table_rows": 711,
+        "ascii_blocks": 14,
+        "k_id_occurrences": 0
+      }
+    },
+    "questions": {
+      "path": "中间产物/batch055/ALL_questions.json",
+      "exists": true,
+      "sha256": "f39f4af309b3d515bd9c424663dbd0bad630bae1f2451be8ca1c40c35ec200bf",
+      "bytes": 1986038,
+      "lines": null,
+      "stats": {
+        "total": 300,
+        "keypoint_ref_present": 300,
+        "modules": {
+          "M01": 27,
+          "M02": 21,
+          "M03": 16,
+          "M04": 12,
+          "M05": 21,
+          "M06": 35,
+          "M07": 29,
+          "M08": 14,
+          "M09": 14,
+          "M10": 33,
+          "M11": 8,
+          "M12": 70
+        },
+        "types": {
+          "A1": 100,
+          "A2": 80,
+          "B1": 40,
+          "X": 30,
+          "判断": 50
+        },
+        "supplemental_refs": 0,
+        "supplemental_questions": 0,
+        "with_kc_slug": 0
+      }
+    },
+    "keypoints": {
+      "path": "输入素材/大四上/外科学/外科学（二）_教师重点_锚定清单_20261218.md",
+      "exists": true,
+      "sha256": "32cedad7bad6c9287a5beeeede1c1ae9c828cd25274ba407df1dd229570301d9",
+      "bytes": 8449,
+      "lines": 155,
+      "stats": {
+        "items": 0,
+        "first_id": null,
+        "last_id": null,
+        "continuous": true,
+        "sources": {}
+      }
+    },
+    "blueprint": {
+      "path": "中间产物/batch055/出题蓝图_batch055.md",
+      "exists": true,
+      "sha256": "11aea5ce44c46c273baf028d826cd8e72155ba464b102bef30be744c695cf6fe",
+      "bytes": 6845,
+      "lines": 75,
+      "stats": {
+        "modules": {
+          "M01": 30,
+          "M02": 20,
+          "M03": 13,
+          "M04": 10,
+          "M05": 20,
+          "M06": 33,
+          "M07": 31,
+          "M08": 13,
+          "M09": 18,
+          "M10": 38,
+          "M11": 10,
+          "M12": 64
+        },
+        "total": 300
+      }
+    },
+    "learning_value": {
+      "path": "reports/learning_value_batch055.json",
+      "exists": true,
+      "sha256": "84c6eeda8c69c4aaed373e6f2af8a4b6a80c69fe6638780ce2504e1788baff82",
+      "bytes": 259770,
+      "lines": null,
+      "stats": {
+        "total": 6,
+        "review_status": {},
+        "source_quote_status": {},
+        "anchor_status": {},
+        "with_kc_slug": 0
+      }
+    },
+    "pilot": {
+      "path": "中间产物/batch055/pilot/kc_registry.json",
+      "exists": true,
+      "sha256": "d0a20b950a0ceb65e7fb760e8b4c895386e293b635ff5bd6793a6fc681f2eab8",
+      "bytes": 77220,
+      "lines": null,
+      "stats": {
+        "total": 7,
+        "review_status": {},
+        "source_quote_status": {},
+        "anchor_status": {}
+      }
+    }
+  },
+  "summary": {
+    "review_cards": 118,
+    "review_keypoints": 118,
+    "review_selftests": 140,
+    "review_appendix_rows": 0,
+    "questions": 300,
+    "questions_with_keypoint_ref": 300,
+    "supplemental_questions": 0,
+    "keypoint_items": 0,
+    "blueprint_total": 300,
+    "learning_value_total": 6,
+    "pilot_total": 7
+  }
+}

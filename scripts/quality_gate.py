@@ -265,7 +265,13 @@ def derive_batch_defaults(args) -> None:
     if str(args.review) == str(DEFAULT_REVIEW):
         subject = _batch_subject(batch)
         products = infer_batch_products(batch)
-        if "review_material" in products and subject:
+        # 2026-12-18: 先认本批交付副本（最终产物/<batch>/*主复习资料*.md）。
+        # 同一科目常有「教学计划版」与「教师重点版」两份，按 subject rglob 排序会误绑旧母本
+        # （batch055 实测：绑到 教学计划版，85 卡/32022 字符，评分卡与详情门禁全判错文档）。
+        own = sorted(final_dir.glob("*主复习资料*.md")) if final_dir.is_dir() else []
+        if own:
+            args.review = str(own[0])
+        elif "review_material" in products and subject:
             review_dir = BASE / "复习资料"
             # 默认路径已指向本科目教师重点版时保留，避免被同名教学计划版抢占。
             if subject in str(DEFAULT_REVIEW):
@@ -602,6 +608,14 @@ def check_scorecard(args, profile: dict, mode: str) -> dict:
 
 def _review_detail_result(md: Path, profile_name: str, mode: str, check_id: str) -> dict:
     """运行 HC-26 详细度脚本并归一为 check_item。"""
+    # TKC 浓缩版产物按浓缩档判定，否则会用九槽位口径算出 0%（见 docs/教师重点浓缩版_生成规则_v1.0.md）
+    if profile_name in ("pilot", "release_teacher_keypoint", "default"):
+        try:
+            head = Path(md).read_text(encoding="utf-8", errors="replace")[:3000]
+        except Exception:
+            head = ""
+        if "教师重点浓缩版" in head or "TKC" in head:
+            profile_name = "release_teacher_keypoint_condensed"
     with tempfile.TemporaryDirectory() as td:
         fresh = Path(td) / "review_detail.json"
         cmd = [sys.executable, "scripts/check_review_detail.py",
@@ -654,7 +668,11 @@ def check_review_detail(args, profile: dict, mode: str) -> dict:
 def check_review_detail_obsidian(args, profile: dict, mode: str) -> dict:
     """HC-26 对 Obsidian 交付件复检：用户实际打开的那份也必须达标。"""
     subject = _batch_subject(args.batch)
-    path = BASE / "Obsidian产物" / "教师重点蓝图版" / f"{subject}_教师重点蓝图版_主复习资料.md"
+    candidates = [
+        BASE / "Obsidian产物" / "教师重点浓缩版" / f"{subject}_教师重点浓缩版_主复习资料.md",
+        BASE / "Obsidian产物" / "教师重点蓝图版" / f"{subject}_教师重点蓝图版_主复习资料.md",
+    ]
+    path = next((p for p in candidates if p.exists()), candidates[-1])
     if not subject or not path.exists():
         return check_item("r2.review_detail_obsidian", "SKIP",
                           f"无 Obsidian 教师重点交付件：{path}", required=False)
@@ -687,6 +705,24 @@ def check_source_concepts(args) -> dict:
                       required=(status != "SKIP"), details={**r, "report": d})
 
 
+def _batch_concept_labels(args) -> Path | None:
+    """按本批学科重算 Q 矩阵标注。
+
+    全局 question_bank/concept_labels.jsonl 只含曾跑过标注器的学科；一旦本批学科不在其中，
+    C3（每题有主概念）/C4（多标签率）会拿别科的题去判本批，结论与本批无关。
+    这里用本批的 kc_registry + 题库重新标注一份，只让门禁看本批的题。
+    """
+    out = BASE / "reports/validate" / f"concept_labels_{args.batch}.jsonl"
+    cmd = [sys.executable, "scripts/label_concepts.py",
+           "--subject", str(args.subject), "--out", str(out),
+           "--report", str(BASE / "reports/validate" / f"concept_label_report_{args.batch}.json"),
+           "--queue", str(BASE / "reports/validate" / f"concept_label_queue_{args.batch}.csv")]
+    r = run_cmd(cmd)
+    if r["returncode"] == 0 and out.exists() and out.stat().st_size > 0:
+        return out
+    return None
+
+
 def check_concept_graph(args, profile: dict, mode: str) -> dict:
     """概念图门禁（可选）：profile.required_checks 含 concept_graph 才触发。"""
     graph_path = BASE / "question_bank/concept_graph.json"
@@ -695,6 +731,9 @@ def check_concept_graph(args, profile: dict, mode: str) -> dict:
                           "未建概念图（先跑 scripts/build_concept_graph.py）", required=False)
     out = BASE / "reports/validate" / f"concept_graph_check_{args.batch}_{args.stage}.json"
     cmd = [sys.executable, "scripts/check_concept_graph.py", "--out", str(out)]
+    labels = _batch_concept_labels(args)
+    if labels:
+        cmd += ["--labels", str(labels)]
     try:
         subjects = {str(n.get("subject", "")).lower(): n.get("subject")
                     for n in read_json(graph_path).get("nodes") or []}
@@ -947,7 +986,11 @@ def check_post_release(args) -> list[dict]:
 
 def aggregate(checks: list[dict], mode: str) -> tuple[str, list[str], list[str]]:
     blocking = [c["reason"] for c in checks if c["status"] == "FAIL" and c.get("required", True)]
-    warnings = [c["reason"] for c in checks if c["status"] in ("WARN", "SKIP")]
+    # SKIP 只有发生在必需项上才是覆盖缺口；非必需项（如本批未产出的 D3/D8 产物）不适用，
+    # 不能因为它们把整个门禁降成 WARN——否则纯复习资料批次永远拿不到回执。
+    warnings = [c["reason"] for c in checks
+                if c["status"] == "WARN" or (c["status"] == "SKIP" and c.get("required", True))]
+    skipped = [c["reason"] for c in checks if c["status"] == "SKIP" and not c.get("required", True)]
     if mode == "enforce" and blocking:
         return "BLOCKED", blocking, warnings
     if warnings or any(c["status"] == "FAIL" for c in checks):

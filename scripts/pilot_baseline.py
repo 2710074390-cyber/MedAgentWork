@@ -59,7 +59,58 @@ BATCH_INPUTS = {
         "learning_value": "reports/validate/learning_value_batch043.json",
         "pilot": "中间产物/batch043/pilot/kc_registry.json",
     },
-}
+    "batch049": {
+        "review": "复习资料/眼科学_2026秋教师重点版/眼科学_2026秋教师重点版_主复习资料.md",
+        "questions": "最终产物/batch049/ALL_questions_FIXED.json",
+        "keypoints": "输入素材/大四上/眼科学_教师重点_锚定清单_20261116.md",
+        "blueprint": "中间产物/batch049/出题蓝图_batch049.md",
+        "learning_value": "reports/validate/learning_value_batch049_final.json",
+        "pilot": "中间产物/batch049/pilot/kc_registry.json",
+    },
+    "batch050": {
+        "review": "复习资料/传染病学_2026秋教师重点版/传染病学_2026秋教师重点版_主复习资料.md",
+        "questions": "最终产物/batch050/ALL_questions_FIXED.json",
+        "keypoints": "输入素材/大四上/传染病学/传染病学_教师重点_锚定清单_20261126.md",
+        "blueprint": "中间产物/batch050/出题蓝图_batch050.md",
+        "learning_value": "reports/validate/learning_value_batch050.json",
+        "pilot": "中间产物/batch050/pilot/kc_registry.json",
+    },
+    "batch051": {
+        # TKC 浓缩版：题库沿用 batch050（同一 250 题），复习资料为本批新产物
+        "review": "最终产物/batch051/传染病学_教师重点浓缩版_主复习资料.md",
+        "questions": "最终产物/batch050/ALL_questions_FIXED.json",
+        "keypoints": "输入素材/大四上/传染病学/传染病学_教师重点_锚定清单_20261126.md",
+        "blueprint": "中间产物/batch051/出题蓝图_batch051.md",
+        "learning_value": "reports/validate/learning_value_batch050.json",
+        "pilot": "中间产物/batch050/pilot/kc_registry.json",
+    },
+    "batch052": {
+        # batch052：传染病学题库按卷面比例重排（复习资料沿用 batch051 TKC 版）
+        "review": "最终产物/batch051/传染病学_教师重点浓缩版_主复习资料.md",
+        "questions": "最终产物/batch052/ALL_questions_FIXED.json",
+        "keypoints": "输入素材/大四上/传染病学/传染病学_教师重点_锚定清单_20261126.md",
+        "blueprint": "中间产物/batch052/出题蓝图_batch052.md",
+        "learning_value": "质检报告/batch052/lv/LV_learning_value.json",
+        "pilot": "中间产物/batch050/pilot/kc_registry.json",
+    },
+    "batch054": {
+        # batch054：妇产科学 200 题纯原创期末押题卷（复习资料沿用妇产科学 TKC 主复习资料）
+        "review": "复习资料/妇产科学教师重点版/妇产科学教师重点版_TKC_主复习资料.md",
+        "questions": "中间产物/batch054/ALL_questions.json",
+        "keypoints": "输入素材/大四上/妇产科学/妇产科学_教师重点_锚定清单_20261208.md",
+        "blueprint": "中间产物/batch054/出题蓝图_batch054.md",
+        "learning_value": "reports/validate/learning_value_pilot.json",
+        "pilot": "中间产物/batch054/pilot/kc_registry.json",
+    },
+    "batch055": {
+        # batch055：外科学（二）教师重点版（118 条重点 / 300 题，TKC 浓缩版）
+        "review": "复习资料/外科学教师重点版/外科学（二）教师重点版_TKC_主复习资料.md",
+        "questions": "中间产物/batch055/ALL_questions.json",
+        "keypoints": "输入素材/大四上/外科学/外科学（二）_教师重点_锚定清单_20261218.md",
+        "blueprint": "中间产物/batch055/出题蓝图_batch055.md",
+        "learning_value": "reports/learning_value_batch055.json",
+        "pilot": "中间产物/batch055/pilot/kc_registry.json",
+    }}
 
 TEXT_INPUTS = {"review", "keypoints", "blueprint"}
 JSON_INPUTS = {"questions", "learning_value", "pilot"}
@@ -79,11 +130,22 @@ def read_text(path: Path) -> str:
 
 # ---------------------------------------------------------------- stats
 def parse_review_stats(text: str) -> dict:
-    """复习资料 MD 的结构计数。"""
+    """复习资料 MD 的结构计数。
+
+    兼容两种卡片命名：
+    - 旧：`#### … K-M01-001 … 教师重点第1、2条`（batch040–batch054）
+    - TKC v1.0 浓缩版：`#### 🔴 【掌握级】标题（第1条｜P257）`（batch051 起的浓缩版）
+    兼容两种自测写法：行尾「（答案见附录五）」或正文内用《》就地包住答案。
+    """
     modules = len(re.findall(r"^## 模块\d+：", text, re.M))
     card_ids = re.findall(r"^#### .*?(K-M\d{2}-\d{3})", text, re.M)
+    tkc_heads = re.findall(r"^#### .*(?:【掌握级】|【熟悉级】|【了解级】)", text, re.M)
     keypoints: set[int] = set()
     for m in re.finditer(r"^#### .*?K-M\d{2}-\d{3}.*?教师重点第([0-9、,，/]+)条", text, re.M):
+        for x in re.split(r"[、,，/]", m.group(1)):
+            if x.strip().isdigit():
+                keypoints.add(int(x.strip()))
+    for m in re.finditer(r"^#### .*?（第([0-9、,，/]+)条｜P\d+）", text, re.M):
         for x in re.split(r"[、,，/]", m.group(1)):
             if x.strip().isdigit():
                 keypoints.add(int(x.strip()))
@@ -96,14 +158,15 @@ def parse_review_stats(text: str) -> dict:
         tail = text[appendix_start:]
         appendix_rows = len(re.findall(r"^\|\s*(?:\d+|补)\s*\|", tail, re.M))
 
+    inline_selftests = len(re.findall(r"^\d+\.\s+.*《[^》]+》", text, re.M))
     return {
         "chars": len(text),
         "lines": text.count("\n") + 1,
         "modules": modules,
-        "cards": len(set(card_ids)),
-        "card_id_occurrences": len(card_ids),
+        "cards": len(set(card_ids)) or len(tkc_heads),
+        "card_id_occurrences": len(card_ids) or len(tkc_heads),
         "keypoints": len(keypoints),
-        "selftests": text.count("（答案见附录五）"),
+        "selftests": text.count("（答案见附录五）") + inline_selftests,
         "appendix_answer_rows": appendix_rows,
         "callouts": len(re.findall(r"^> \[!", text, re.M)),
         "expand_blocks": len(re.findall(r"^#### 🔬 展开", text, re.M)),
