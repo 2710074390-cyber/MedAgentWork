@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "batch": "batch055",
   "created_at": "2026-12-18T22:04:06",
-  "head": "sha256:60e08c1e30790895411bbea66d87bb7720b8f4bd704bfaf7a4b317396087ee29",
+  "head": "sha256:7acbd70bfb97d5e8c194a7dd1d79da5621f2efe926eeb20af29fcd5555e35709",
   "stamps": [
     {
       "seq": 1,
@@ -488,6 +488,28 @@
       "note": null,
       "chain_prev": "sha256:6280315f2e9516281d0726161c2075f4f42a22ef54e97e61e0349919f9f7f869",
       "hash": "sha256:60e08c1e30790895411bbea66d87bb7720b8f4bd704bfaf7a4b317396087ee29"
+    },
+    {
+      "seq": 19,
+      "stage": "a5",
+      "verdict": "PASS",
+      "provenance": "revision",
+      "ts": "2026-12-24T00:51:41",
+      "driver_version": "batch_driver",
+      "artifacts": [
+        {
+          "path": "最终产物/batch055/外科学（二）教师重点版_主复习资料.md",
+          "sha256": "c306e4cbe8c9ad259b5ee0bfc9644d12d95a116b7e22d9c15986f2eed4200911",
+          "bytes": 552130
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "GATE-A5-DETAIL"
+      ],
+      "note": "2026-12-24 用户反馈勘误：第40条「肠扭转好发部位」原句（照录第10版 P416「乙状结肠是肠扭转最常见发生部位，约占90%…」）有误已删，按同版 P396 改为「好发部位是小肠和乙状结肠（P396）」并插修订说明框；check_review_detail 复跑 PASS（118卡，C-M06-003 1450字）；题库300题未涉及此点，未改。",
+      "chain_prev": "sha256:60e08c1e30790895411bbea66d87bb7720b8f4bd704bfaf7a4b317396087ee29",
+      "hash": "sha256:7acbd70bfb97d5e8c194a7dd1d79da5621f2efe926eeb20af29fcd5555e35709"
     }
   ]
 }
