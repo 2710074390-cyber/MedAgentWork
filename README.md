@@ -129,6 +129,7 @@ python scripts/gate_audit.py --staged --require-tracked             # 提交前�
 - 门禁只能通过 `batch_driver.py` 执行；产物必须与一次门禁执行字节绑定（`gate_stamp` 回执链）。
 - 消费上游前先验上游回执，缺失即 `BLOCKED`；跳过门禁无法绕过下游校验。
 - 批次签收要求 A/B 级证据 + 四门禁通过，C 级高风险题一律隔离。
+- **主复习资料标准（2026-12-24 定版）**：TKC v1.0 可读性增强版——Obsidian 白底单栏 + 原生 Callout，每个考点一句话结论，固定语义色粗体、长段拆分、列表化与重点表格行标色；规则见 `docs/教师重点浓缩版_生成规则_v1.0.md` 与 `medagentwork-skill/skills/medagentwork/references/review-visual-spec.md`，定版样板为《外科学（二）教师重点版_可读性增强版》。旧版保留、不回改。
 
 ## 🔒 隐私
 
