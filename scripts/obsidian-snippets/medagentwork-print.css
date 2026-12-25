@@ -427,3 +427,54 @@ body {
     line-height: 1.6;
   }
 }
+
+
+/* ==========================================================================
+   9. TKC 可读性增强版（2026-12-24 定版）语义类
+   --------------------------------------------------------------------------
+   对应 medagentwork-skill/skills/medagentwork/references/review-visual-spec.md §2
+   保持 Obsidian 白底单栏与原生 Callout 布局，只给正文重点固定语义色。
+   ========================================================================== */
+
+.markdown-rendered b.term,
+.markdown-rendered b.num,
+.markdown-rendered b.lbl {
+  font-weight: 800;
+}
+.markdown-rendered b.term {
+  color: #0b3b70;
+}
+.markdown-rendered b.num {
+  color: #b42318;
+}
+.markdown-rendered b.lbl {
+  color: #0b5fa5;
+}
+
+/* 自定义第一性原理 Callout：Obsidian 中 [!mech] 映射为紫色 */
+.markdown-rendered .callout[data-callout="mech"],
+.markdown-rendered .callout[data-callout="MECH"] {
+  border-left-color: #6d28d9;
+  background: #f5f1ff;
+}
+.markdown-rendered .callout[data-callout="mech"] .callout-title,
+.markdown-rendered .callout[data-callout="MECH"] .callout-title {
+  color: #5b21b6;
+}
+
+@media print {
+  .markdown-rendered b.term { color: #0b3b70 !important; }
+  .markdown-rendered b.num { color: #b42318 !important; }
+  .markdown-rendered b.lbl { color: #0b5fa5 !important; }
+  .markdown-rendered .callout[data-callout="mech"],
+  .markdown-rendered .callout[data-callout="MECH"] {
+    background: #f5f1ff !important;
+    border-left-color: #6d28d9 !important;
+  }
+  .markdown-rendered b.term,
+  .markdown-rendered b.num,
+  .markdown-rendered b.lbl {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

@@ -2,7 +2,7 @@
 name: medreview
 description: "MedReview 主复习资料生成器（Agent 5）。根据教师重点、课程安排、教材与其他可核实来源生成自适应复习资料，逐条锚定教师原文，区分来源补写并执行覆盖和导出自检。"
 ---
-<!-- medagentwork-host-stub v2 source=.dsh/skills/medreview/SKILL.md sha256=29a9df9890250d7bbe5ae49ff2ac9d98aea94b9982e3395082e6329c7c1e9552 level=L2 -->
+<!-- medagentwork-host-stub v2 source=.dsh/skills/medreview/SKILL.md sha256=04850cc1af3970e3933329fcc06e57c8859b7c9126276b99dee8e3fcb6350f3f level=L2 -->
 # medreview（宿主路由占位，勿手改）
 
 本文件**只做路由**，不是规则正文；规则正文在仓库里：
