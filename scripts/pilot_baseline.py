@@ -110,6 +110,15 @@ BATCH_INPUTS = {
         "blueprint": "中间产物/batch055/出题蓝图_batch055.md",
         "learning_value": "reports/learning_value_batch055.json",
         "pilot": "中间产物/batch055/pilot/kc_registry.json",
+    },
+    "batch056": {
+        # batch056：外科学（二）200 题补充册（100 执医 + 100 原创）
+        "review": "复习资料/外科学教师重点版/外科学（二）教师重点版_TKC_主复习资料.md",
+        "questions": "中间产物/batch056/ALL_questions.json",
+        "keypoints": "输入素材/大四上/外科学/外科学（二）_教师重点_锚定清单_20261218.md",
+        "blueprint": "中间产物/batch056/出题蓝图_batch056.md",
+        "learning_value": "reports/validate/learning_value_batch056_prelim.json",
+        "pilot": "中间产物/batch056/pilot/kc_registry.json",
     }}
 
 TEXT_INPUTS = {"review", "keypoints", "blueprint"}

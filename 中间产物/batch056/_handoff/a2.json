@@ -1,0 +1,43 @@
+{
+  "batch": "batch056",
+  "ctx": "中间产物/batch056/_ctx.md",
+  "done": [
+    "中间产物/batch056/ALL_questions.json 存在且可解析",
+    "gate 返回 exit 0"
+  ],
+  "driver_version": "batch_driver/2026-11-04",
+  "gate": "python scripts/batch_driver.py check --batch batch056 --stage a2",
+  "inputs": [
+    {
+      "exists": true,
+      "path": "中间产物/batch056/_ctx.md",
+      "read": "full",
+      "selector": null,
+      "sha256": "51377908ad2c76fdba31b673e5fc887d098de79e00276d6840559277581c962b"
+    },
+    {
+      "exists": false,
+      "path": "中间产物/batch056/real_question_plan.json",
+      "read": "full",
+      "selector": null,
+      "sha256": null
+    }
+  ],
+  "inputs_fingerprint": "b18621de397a139551ec824c75c2d78f87f4b2e3c8db5f2f9f34ed94bf5873a9",
+  "outputs": [
+    {
+      "path": "中间产物/batch056/ALL_questions.json",
+      "schema": "json"
+    }
+  ],
+  "owner": "MedGen",
+  "parallel_safe": false,
+  "preflight": null,
+  "prompt_ref": "Prompt版本/MedGen_current_prompt.md",
+  "rebuild_if": "inputs_fingerprint 与当前文件不符 → 丢弃本包，重跑 driver check",
+  "report_format": "三行：结论 / 落点路径 / 阻断原因",
+  "role_skill": ".dsh/skills/medgen/SKILL.md",
+  "schema_version": "1.0",
+  "stage": "a2",
+  "write_scope": "question_bank"
+}
