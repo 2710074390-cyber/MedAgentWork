@@ -1,0 +1,657 @@
+
+batch056-Q003 A1 ans A 肺癌患者出现声音嘶哑，最可能的原因是
+   {'label': 'A', 'text': '肿瘤压迫或侵犯喉返神经', 'is_correct': True}
+   {'label': 'B', 'text': '支气管完全阻塞', 'is_correct': False}
+   {'label': 'C', 'text': '上腔静脉受压', 'is_correct': False}
+   {'label': 'D', 'text': '肿瘤侵犯膈神经', 'is_correct': False}
+   {'label': 'E', 'text': '胸膜转移', 'is_correct': False}
+
+batch056-Q112 A1 ans E 血气胸开胸手术处理的指征不包括（）。
+   {'label': 'A', 'text': '胸腔活动性出血，血压降低', 'is_correct': False}
+   {'label': 'B', 'text': '大咳血不止', 'is_correct': False}
+   {'label': 'C', 'text': '大的开放性胸壁伤的闭合修补', 'is_correct': False}
+   {'label': 'D', 'text': '张力性气胸与支气管断裂；引流瓶中持续大量溢气，肺仍不复张者', 'is_correct': False}
+   {'label': 'E', 'text': '胸腔闭式引流后呼吸系统症状缓解，血压稳定者', 'is_correct': True}
+
+batch056-Q103 A2 ans C 男，47岁。从3米高处坠落致左胸外伤8小时。查体：T36.5℃，P95次/分，R16次/分，BP100／60mmHg，神清，气管居中，反常呼吸运动，左胸壁可触及多根多处肋骨断端，左肺呼吸音明显减弱。最佳治疗方案首选（)。
+   {'label': 'A', 'text': '胸腔闭式引流', 'is_correct': False}
+   {'label': 'B', 'text': '胸腔穿刺排气排液', 'is_correct': False}
+   {'label': 'C', 'text': '开胸探查，肋骨固定', 'is_correct': True}
+   {'label': 'D', 'text': '胸壁加压包扎', 'is_correct': False}
+   {'label': 'E', 'text': '镇静止痛，鼓励排痰', 'is_correct': False}
+
+batch056-Q104 A2 ans D 男，28岁，背部刀割伤1小时急诊。查体：P100次/分，R25次/分，BP90/60mmHg，面色略苍白，左侧脊柱旁可见长约3cm伤口，有空气进出声响，未见血液外溢，胸部X线片可见少量液气胸，此时最佳处理措施是
+   {'label': 'A', 'text': '气管插管，呼吸机支持', 'is_correct': False}
+   {'label': 'B', 'text': '开腹探查', 'is_correct': False}
+   {'label': 'C', 'text': '吸氧', 'is_correct': False}
+   {'label': 'D', 'text': '封闭伤口，胸腔闭式引流', 'is_correct': True}
+   {'label': 'E', 'text': '清创缝合', 'is_correct': False}
+
+batch056-Q105 A2 ans C 30岁男性，30分钟前被刀刺右前胸部，咳血痰，呼吸困难。体检：血压107/78mmHg，脉搏96次/分，右前胸有轻度皮下气肿，右锁骨中线4肋间可见3cm长创口，随呼吸有气体进出伤口响声。该患者半小时后收入病房，病人呼吸困难，轻度紫绀，右胸部皮下气肿明显加重，X线胸片示右肺完全萎陷，纵隔向左侧偏移，右侧平膈肌水平可见液平面。正规处理是
+   {'label': 'A', 'text': '立即输血', 'is_correct': False}
+   {'label': 'B', 'text': '准备行手术探查', 'is_correct': False}
+   {'label': 'C', 'text': '伤口清创并行胸腔闭式引流', 'is_correct': True}
+   {'label': 'D', 'text': '用注射器穿刺排气', 'is_correct': False}
+   {'label': 'E', 'text': '继续观察', 'is_correct': False}
+
+batch056-Q008 A3 ans E 该患者出现反常呼吸运动的病理基础是
+   {'label': 'A', 'text': '胸膜腔积气致纵隔扑动', 'is_correct': False}
+   {'label': 'B', 'text': '肺挫伤致弥散障碍', 'is_correct': False}
+   {'label': 'C', 'text': '急性心包填塞', 'is_correct': False}
+   {'label': 'D', 'text': '支气管痉挛致气道阻塞', 'is_correct': False}
+   {'label': 'E', 'text': '多根多处肋骨骨折致局部胸壁软化', 'is_correct': True}
+
+batch056-Q009 A3 ans B 现场急救与急诊处理中，首先应重视的措施是
+   {'label': 'A', 'text': '立即行肋骨切除术', 'is_correct': False}
+   {'label': 'B', 'text': '保持呼吸道通畅、有效镇痛并紧急处理血气胸和连枷胸', 'is_correct': True}
+   {'label': 'C', 'text': '立即气管切开并长期机械通气', 'is_correct': False}
+   {'label': 'D', 'text': '先观察24小时再决定是否处理', 'is_correct': False}
+   {'label': 'E', 'text': '仅用胸带加压包扎后回家观察', 'is_correct': False}
+
+batch056-Q010 A3 ans E 若胸腔闭式引流后每小时引出血性液体超过200ml并持续3小时，最恰当的处理是
+   {'label': 'A', 'text': '立即拔除胸腔引流管', 'is_correct': False}
+   {'label': 'B', 'text': '仅增加镇痛药剂量', 'is_correct': False}
+   {'label': 'C', 'text': '继续观察，不需调整治疗', 'is_correct': False}
+   {'label': 'D', 'text': '改为门诊随访', 'is_correct': False}
+   {'label': 'E', 'text': '积极抗休克并考虑开胸探查止血', 'is_correct': True}
+
+batch056-Q124 A1 ans E 女性，26岁。因甲状腺癌行甲状腺全切除术，术后当晚出现呼吸困难，伤口肿胀有血液渗出。最佳急救处理为
+   {'label': 'A', 'text': '气管切开', 'is_correct': False}
+   {'label': 'B', 'text': '气管插管', 'is_correct': False}
+   {'label': 'C', 'text': '面罩吸氧', 'is_correct': False}
+   {'label': 'D', 'text': '静注地塞米松', 'is_correct': False}
+   {'label': 'E', 'text': '拆除缝线，敞开手术创腔', 'is_correct': True}
+
+batch056-Q119 A2 ans B 女，60岁，颈部肿块4月，生长快，无疼痛，查体发现甲状腺右叶直径3cm的肿块，质硬，边界不清，吞咽时活动度小。如术中冰冻切片报告为良性肿瘤，而行患侧甲状腺大部切除，术后石蜡切片报告为甲状腺乳头状癌，下一步的治疗首选
+   {'label': 'A', 'text': '外放射治疗', 'is_correct': False}
+   {'label': 'B', 'text': '重新手术，行甲状腺患侧峡部全切，对侧大部切除术', 'is_correct': True}
+   {'label': 'C', 'text': '放射性131碘治疗', 'is_correct': False}
+   {'label': 'D', 'text': '口服甲状腺干制剂治疗', 'is_correct': False}
+   {'label': 'E', 'text': '化疗', 'is_correct': False}
+
+batch056-Q126 A1 ans C 鉴别腹股沟斜疝与直疝最有价值的临床特点是
+   {'label': 'A', 'text': '疝块的形状', 'is_correct': False}
+   {'label': 'B', 'text': '疝块的位置', 'is_correct': False}
+   {'label': 'C', 'text': '回纳疝块后压住深（内）环，增加腹压是否脱出', 'is_correct': True}
+   {'label': 'D', 'text': '是否容易嵌顿', 'is_correct': False}
+   {'label': 'E', 'text': '发生年龄', 'is_correct': False}
+
+batch056-Q129 A1 ans E 男，74岁。腹股沟疝修补术后2年，复发3个月，要求再手术治疗。考虑患者年老、腹壁薄弱，最适宜的术式是
+   {'label': 'A', 'text': 'Bassini法', 'is_correct': False}
+   {'label': 'B', 'text': 'McVay法', 'is_correct': False}
+   {'label': 'C', 'text': 'Halsted法', 'is_correct': False}
+   {'label': 'D', 'text': 'Ferguson法', 'is_correct': False}
+   {'label': 'E', 'text': 'Lichtenstein法', 'is_correct': True}
+
+batch056-Q131 A1 ans B 腹股沟疝处理原则正确的是（）。
+   {'label': 'A', 'text': '2岁以下，疝环直径小于1.5cm的婴幼儿可暂不手术', 'is_correct': False}
+   {'label': 'B', 'text': '如果伴有引起腹内压增高的疾病，必须处理后再择期手术', 'is_correct': True}
+   {'label': 'C', 'text': '无张力疝修补术强调必须高位结扎疝囊', 'is_correct': False}
+   {'label': 'D', 'text': '加强腹股沟管前壁是最常用的方法', 'is_correct': False}
+   {'label': 'E', 'text': '嵌顿时间在6小时内的疝应首先试行手法复位', 'is_correct': False}
+
+batch056-Q018 A1 ans A 急性弥漫性腹膜炎最有诊断价值的体征是
+   {'label': 'A', 'text': '腹肌紧张、压痛与反跳痛', 'is_correct': True}
+   {'label': 'B', 'text': '肠鸣音亢进', 'is_correct': False}
+   {'label': 'C', 'text': 'Murphy征阳性', 'is_correct': False}
+   {'label': 'D', 'text': '振水音阳性', 'is_correct': False}
+   {'label': 'E', 'text': '移动性浊音阴性', 'is_correct': False}
+
+batch056-Q020 A1 ans D 膈下脓肿最典型的临床表现是
+   {'label': 'A', 'text': '突发全腹板状腹伴肝浊音界消失', 'is_correct': False}
+   {'label': 'B', 'text': '阵发性脐周绞痛伴血便', 'is_correct': False}
+   {'label': 'C', 'text': '无痛性肉眼血尿', 'is_correct': False}
+   {'label': 'D', 'text': '持续高热伴患侧季肋区疼痛和膈肌刺激征', 'is_correct': True}
+   {'label': 'E', 'text': '里急后重伴尿频', 'is_correct': False}
+
+batch056-Q021 A1 ans B 盆腔脓肿患者最常见的局部刺激症状是
+   {'label': 'A', 'text': '无痛性血尿', 'is_correct': False}
+   {'label': 'B', 'text': '里急后重、尿频尿急', 'is_correct': True}
+   {'label': 'C', 'text': '声音嘶哑', 'is_correct': False}
+   {'label': 'D', 'text': '进行性吞咽困难', 'is_correct': False}
+   {'label': 'E', 'text': '咯血', 'is_correct': False}
+
+batch056-Q135 A1 ans A 以下属于原发性腹膜炎的是
+   {'label': 'A', 'text': '女性生殖道细菌上行感染', 'is_correct': True}
+   {'label': 'B', 'text': '阑尾穿孔', 'is_correct': False}
+   {'label': 'C', 'text': '胆囊炎穿孔', 'is_correct': False}
+   {'label': 'D', 'text': '胃溃疡穿孔', 'is_correct': False}
+   {'label': 'E', 'text': '绞窄性肠梗阻', 'is_correct': False}
+
+batch056-Q022 A3 ans A 该膈下脓肿最常见的原发感染来源是
+   {'label': 'A', 'text': '胃十二指肠溃疡穿孔、胆道化脓性感染或阑尾穿孔', 'is_correct': True}
+   {'label': 'B', 'text': '颅内感染', 'is_correct': False}
+   {'label': 'C', 'text': '原发性腹膜炎', 'is_correct': False}
+   {'label': 'D', 'text': '泌尿系感染', 'is_correct': False}
+   {'label': 'E', 'text': '下肢深静脉血栓', 'is_correct': False}
+
+batch056-Q023 A3 ans C 若盆腔脓肿患者出现里急后重、尿频，查体最可能的阳性发现是
+   {'label': 'A', 'text': '右上腹触及固定包块', 'is_correct': False}
+   {'label': 'B', 'text': '肠鸣音亢进伴气过水声', 'is_correct': False}
+   {'label': 'C', 'text': '直肠前壁触及向直肠腔内膨起、有触痛及波动感的肿物', 'is_correct': True}
+   {'label': 'D', 'text': 'Murphy征阳性', 'is_correct': False}
+   {'label': 'E', 'text': '肝浊音界消失', 'is_correct': False}
+
+batch056-Q027 A1 ans E 瘢痕性幽门梗阻患者呕吐的典型特点是
+   {'label': 'A', 'text': '呕吐物为粪臭味液体', 'is_correct': False}
+   {'label': 'B', 'text': '呕吐物含大量胆汁', 'is_correct': False}
+   {'label': 'C', 'text': '呕吐咖啡样物伴黄疸', 'is_correct': False}
+   {'label': 'D', 'text': '喷射性呕吐伴头痛', 'is_correct': False}
+   {'label': 'E', 'text': '呕吐物为不含胆汁的宿食，常伴腐败酸臭味', 'is_correct': True}
+
+batch056-Q140 A1 ans C 男性，60岁，因胃溃疡合并多次大出血，行胃大部切除术。该病人术后5天出现黑便，最可能的原因是
+   {'label': 'A', 'text': '术中止血不确切', 'is_correct': False}
+   {'label': 'B', 'text': '吻合口缝线感染', 'is_correct': False}
+   {'label': 'C', 'text': '吻合口部分粘膜坏死脱落', 'is_correct': True}
+   {'label': 'D', 'text': '应激性溃疡', 'is_correct': False}
+   {'label': 'E', 'text': '术后胃内残余血', 'is_correct': False}
+
+batch056-Q145 A2 ans A 男，72岁。胃大部切除毕I式吻合术后6天。有肛门排气后开始进流质物质饮食，进食后腹胀并呕吐，呕吐物中含胆汁。查体：心肺未见明显异常，腹部可见胃型，无蠕动波。腹部X线片示残胃内大量液体潴留。最可能的原因是
+   {'label': 'A', 'text': '残胃蠕动功能障碍', 'is_correct': True}
+   {'label': 'B', 'text': '吻合口不全梗阻', 'is_correct': False}
+   {'label': 'C', 'text': '吻合口水肿', 'is_correct': False}
+   {'label': 'D', 'text': '近端空肠逆流', 'is_correct': False}
+   {'label': 'E', 'text': '远端空肠梗阻', 'is_correct': False}
+
+batch056-Q146 A2 ans D 男，25岁。间断上腹痛2年，加重1周，呕血5小时。胃镜检查见十二指肠球前壁溃疡，底部红色血栓并有少量活动出血。最适合的治疗是
+   {'label': 'A', 'text': '口服去甲肾上腺素盐水', 'is_correct': False}
+   {'label': 'B', 'text': '口服凝血酶', 'is_correct': False}
+   {'label': 'C', 'text': '手术治疗', 'is_correct': False}
+   {'label': 'D', 'text': '胃镜下止血治疗', 'is_correct': True}
+   {'label': 'E', 'text': '口服H₂受体离子通道阻断剂', 'is_correct': False}
+
+batch056-Q029 A3 ans E 该患者急诊手术的首要处理原则是
+   {'label': 'A', 'text': '先行根治性全胃切除', 'is_correct': False}
+   {'label': 'B', 'text': '保守禁食观察72小时', 'is_correct': False}
+   {'label': 'C', 'text': '立即行肝移植评估', 'is_correct': False}
+   {'label': 'D', 'text': '仅行胃迷走神经切断术', 'is_correct': False}
+   {'label': 'E', 'text': '处理穿孔、彻底冲洗腹腔并充分引流', 'is_correct': True}
+
+batch056-Q031 A1 ans B 右半结肠癌与左半结肠癌相比，其临床特点是
+   {'label': 'A', 'text': '以肠梗阻和便秘腹泻交替为主', 'is_correct': False}
+   {'label': 'B', 'text': '以贫血、腹部肿块和全身中毒症状为主', 'is_correct': True}
+   {'label': 'C', 'text': '首发多为里急后重', 'is_correct': False}
+   {'label': 'D', 'text': '便血是唯一早期表现', 'is_correct': False}
+   {'label': 'E', 'text': '早期即出现低位肠梗阻', 'is_correct': False}
+
+batch056-Q032 A1 ans E 结肠癌最早出现的症状常是
+   {'label': 'A', 'text': '恶心、呕吐', 'is_correct': False}
+   {'label': 'B', 'text': '无痛性血尿', 'is_correct': False}
+   {'label': 'C', 'text': '呕血', 'is_correct': False}
+   {'label': 'D', 'text': '咯血', 'is_correct': False}
+   {'label': 'E', 'text': '排便习惯与粪便性状改变', 'is_correct': True}
+
+batch056-Q034 A1 ans B 患者腹膜返折以下、不能保留肛门的低位直肠癌，标准手术方式是
+   {'label': 'A', 'text': '单纯结肠造口术', 'is_correct': False}
+   {'label': 'B', 'text': '经腹会阴联合直肠癌根治术（Miles手术）', 'is_correct': True}
+   {'label': 'C', 'text': '经肛门局部切除术', 'is_correct': False}
+   {'label': 'D', 'text': 'Hartmann手术作为根治术式', 'is_correct': False}
+   {'label': 'E', 'text': '经腹直肠癌切除术（Dixon手术）', 'is_correct': False}
+
+batch056-Q157 A1 ans C 右下腹痛，升结肠有一肿物，腹腔内无积液，下列最适宜的治疗是
+   {'label': 'A', 'text': '全结肠切除', 'is_correct': False}
+   {'label': 'B', 'text': '结肠近段+盲肠切除', 'is_correct': False}
+   {'label': 'C', 'text': '右半结肠切除术＋一期缝合', 'is_correct': True}
+   {'label': 'D', 'text': '升结肠局段性切除', 'is_correct': False}
+   {'label': 'E', 'text': '右半结肠切除+回肠造瘘', 'is_correct': False}
+
+batch056-Q037 A3 ans E 关于肛管直肠环的叙述，正确的是
+   {'label': 'A', 'text': '手术切断后不影响排便功能', 'is_correct': False}
+   {'label': 'B', 'text': '位于齿状线以上，仅由黏膜构成', 'is_correct': False}
+   {'label': 'C', 'text': '是内痔的好发部位', 'is_correct': False}
+   {'label': 'D', 'text': '是直肠内的一个黏膜皱襞', 'is_correct': False}
+   {'label': 'E', 'text': '由肛管内外括约肌和耻骨直肠肌等构成，损伤可致大便失禁', 'is_correct': True}
+
+batch056-Q038 A4 ans D 该患者腹痛最典型的特点是
+   {'label': 'A', 'text': '撕裂样腰痛向会阴放射', 'is_correct': False}
+   {'label': 'B', 'text': '持续性右上腹绞痛伴黄疸', 'is_correct': False}
+   {'label': 'C', 'text': '无痛性全腹不适', 'is_correct': False}
+   {'label': 'D', 'text': '转移性右下腹痛', 'is_correct': True}
+   {'label': 'E', 'text': '阵发性脐周绞痛伴血便', 'is_correct': False}
+
+batch056-Q040 A4 ans B 若患者右下腹可触及边界不清的压痛包块，超声示阑尾周围包裹性积液，无弥漫性腹膜炎，最恰当的处理是
+   {'label': 'A', 'text': '单纯使用镇痛药', 'is_correct': False}
+   {'label': 'B', 'text': '抗感染等非手术治疗，脓肿较大时可穿刺引流', 'is_correct': True}
+   {'label': 'C', 'text': '立即急诊行阑尾切除术', 'is_correct': False}
+   {'label': 'D', 'text': '立即行右半结肠切除术', 'is_correct': False}
+   {'label': 'E', 'text': '口服泻药通便', 'is_correct': False}
+
+batch056-Q043 A1 ans A 原发性肝癌的高危人群普查方案是
+   {'label': 'A', 'text': '血清甲胎蛋白（AFP）联合B型超声', 'is_correct': True}
+   {'label': 'B', 'text': '腹部CT联合MRI', 'is_correct': False}
+   {'label': 'C', 'text': '血清CEA联合钡餐', 'is_correct': False}
+   {'label': 'D', 'text': '肝功能全套', 'is_correct': False}
+   {'label': 'E', 'text': '肝穿刺活检', 'is_correct': False}
+
+batch056-Q166 A1 ans D 高热，既往胆囊切除史，39度，低血压，谵妄，黄疸，X线示胆总管及肝内外胆管扩张。目前治疗
+   {'label': 'A', 'text': '剖腹探查', 'is_correct': False}
+   {'label': 'B', 'text': '纠正水、电解质平衡', 'is_correct': False}
+   {'label': 'C', 'text': '穿刺引流', 'is_correct': False}
+   {'label': 'D', 'text': '胆管切开减压', 'is_correct': True}
+   {'label': 'E', 'text': '造瘘术', 'is_correct': False}
+
+batch056-Q168 A1 ans D 患者女性，已确诊肝癌。1天前突然出现剧烈腹痛，休克，应首先考虑的并发症是
+   {'label': 'A', 'text': '原发性腹膜炎', 'is_correct': False}
+   {'label': 'B', 'text': '急性梗阻性化脓性胆管炎', 'is_correct': False}
+   {'label': 'C', 'text': '结核性腹膜炎', 'is_correct': False}
+   {'label': 'D', 'text': '原发性肝癌破裂', 'is_correct': True}
+   {'label': 'E', 'text': '肝性脑病', 'is_correct': False}
+
+batch056-Q176 A1 ans E 胆总管远端单发1.0cm嵌顿结石目前常用的术式是
+   {'label': 'A', 'text': '胆总管切开，T管引流术', 'is_correct': False}
+   {'label': 'B', 'text': '肝内胆管空肠吻合术', 'is_correct': False}
+   {'label': 'C', 'text': '胆总管切开，胆总管空肠Y型吻合术', 'is_correct': False}
+   {'label': 'D', 'text': '胆囊造瘘术', 'is_correct': False}
+   {'label': 'E', 'text': '奥狄（Oddi）括约肌切开成形术', 'is_correct': True}
+
+batch056-Q177 A1 ans E 下列有关胆管的描述正确的是
+   {'label': 'A', 'text': '左右肝管汇合形成胆总管', 'is_correct': False}
+   {'label': 'B', 'text': '胆囊管与胆总管汇合形成肝总管', 'is_correct': False}
+   {'label': 'C', 'text': '胆总管分为十二指肠上段后段和胰腺段', 'is_correct': False}
+   {'label': 'D', 'text': '乏特壶腹通常开口于十二指肠球部', 'is_correct': False}
+   {'label': 'E', 'text': '胆总管长约7～9cm，直径约0.6～0.8cm', 'is_correct': True}
+
+batch056-Q178 A1 ans C 男，56岁。患者突发右上腹痛1天，曾有胆囊泥沙样结石，现影像学肝内外胆管未见明显异常，胆囊肿大明显，最可能的梗阻部位是
+   {'label': 'A', 'text': '肝左管', 'is_correct': False}
+   {'label': 'B', 'text': '肝右管', 'is_correct': False}
+   {'label': 'C', 'text': '胆囊管', 'is_correct': True}
+   {'label': 'D', 'text': '胆总管', 'is_correct': False}
+   {'label': 'E', 'text': '肝总管', 'is_correct': False}
+
+batch056-Q164 A2 ans D 女，31岁。腹痛、寒战、高热、黄疸反复发作3年。1天来上腹部持续性疼痛，伴阵发性绞痛，恶心，无呕吐。查体：T38.6℃，巩膜黄染，右上腹压痛（+），无反跳痛，胆囊大，Murphy征（+）。最佳处理措施是
+   {'label': 'A', 'text': '胆总管奥狄氏括约肌切开术', 'is_correct': False}
+   {'label': 'B', 'text': '胆囊造瘘术', 'is_correct': False}
+   {'label': 'C', 'text': '单纯胆囊切除术', 'is_correct': False}
+   {'label': 'D', 'text': '胆囊切除+胆总管探查T管引流术', 'is_correct': True}
+   {'label': 'E', 'text': '胆囊切除+胆总管十二指肠吻合术', 'is_correct': False}
+
+batch056-Q172 A2 ans B 女，50岁。间歇性上腹痛伴皮肤巩膜黄染半年，再次发作2天。查体：T36.5°C，P80次/分，BP120/80mmHg。皮肤巩膜明显黄染，未见肝掌、蜘蛛痣。右上腹压痛，无明显肌紧张和反跳痛。B超检查示胆囊管内多发泥沙样结石，胆总管略扩张。最恰当的手术方式是
+   {'label': 'A', 'text': '胆肠吻合术', 'is_correct': False}
+   {'label': 'B', 'text': '胆囊切除、胆总管探查术', 'is_correct': True}
+   {'label': 'C', 'text': '胆囊造瘘、胆总管探查术', 'is_correct': False}
+   {'label': 'D', 'text': '胆囊造瘘术', 'is_correct': False}
+   {'label': 'E', 'text': '腹腔镜胆囊切除术', 'is_correct': False}
+
+batch056-Q044 A4 ans B 该患者上消化道出血最可能的原因是
+   {'label': 'A', 'text': '急性糜烂出血性胃炎', 'is_correct': False}
+   {'label': 'B', 'text': '食管胃底静脉曲张破裂出血', 'is_correct': True}
+   {'label': 'C', 'text': '胆道出血', 'is_correct': False}
+   {'label': 'D', 'text': '胃癌出血', 'is_correct': False}
+   {'label': 'E', 'text': '十二指肠球部溃疡出血', 'is_correct': False}
+
+batch056-Q045 A4 ans D 在积极补液输血的同时，控制该患者急性出血首选的药物类型是
+   {'label': 'A', 'text': '质子泵抑制剂', 'is_correct': False}
+   {'label': 'B', 'text': 'β受体拮抗剂（普萘洛尔）', 'is_correct': False}
+   {'label': 'C', 'text': '广谱抗生素', 'is_correct': False}
+   {'label': 'D', 'text': '血管收缩剂（特利加压素、生长抑素或奥曲肽）', 'is_correct': True}
+   {'label': 'E', 'text': '利尿剂', 'is_correct': False}
+
+batch056-Q046 A4 ans B 若该患者经药物及内镜治疗仍反复出血，行断流手术的主要目的是
+   {'label': 'A', 'text': '预防肝性脑病', 'is_correct': False}
+   {'label': 'B', 'text': '阻断门-奇静脉间的反常血流，达到止血目的', 'is_correct': True}
+   {'label': 'C', 'text': '在门静脉与腔静脉间建立分流通道以降低门静脉压力', 'is_correct': False}
+   {'label': 'D', 'text': '彻底治愈肝硬化', 'is_correct': False}
+   {'label': 'E', 'text': '切除脾脏以纠正贫血', 'is_correct': False}
+
+batch056-Q047 A1 ans C 胆源性胰腺炎中，胆石引起急性胰腺炎的主要机制是
+   {'label': 'A', 'text': '结石直接刺破胰腺实质', 'is_correct': False}
+   {'label': 'B', 'text': '结石引起胰管钙化', 'is_correct': False}
+   {'label': 'C', 'text': '结石阻塞胆总管末端，胆汁经共同通道反流入胰管', 'is_correct': True}
+   {'label': 'D', 'text': '结石压迫脾静脉致胰腺缺血', 'is_correct': False}
+   {'label': 'E', 'text': '结石引起高钙血症', 'is_correct': False}
+
+batch056-Q049 A1 ans C 重症急性胰腺炎液体复苏的主要目的是
+   {'label': 'A', 'text': '预防肠梗阻', 'is_correct': False}
+   {'label': 'B', 'text': '降低血糖', 'is_correct': False}
+   {'label': 'C', 'text': '维持有效循环血容量、改善胰腺微循环', 'is_correct': True}
+   {'label': 'D', 'text': '单纯镇痛', 'is_correct': False}
+   {'label': 'E', 'text': '减少胰液分泌', 'is_correct': False}
+
+batch056-Q050 A1 ans A 胰头癌患者出现无痛性胆囊肿大（Courvoisier征），其原因是
+   {'label': 'A', 'text': '肿瘤压迫或浸润胆总管导致胆道梗阻', 'is_correct': True}
+   {'label': 'B', 'text': '肝硬化腹水', 'is_correct': False}
+   {'label': 'C', 'text': '胆囊结石嵌顿', 'is_correct': False}
+   {'label': 'D', 'text': '急性化脓性胆囊炎', 'is_correct': False}
+   {'label': 'E', 'text': '肝门淋巴结结核', 'is_correct': False}
+
+batch056-Q051 A1 ans B 胰头癌黄疸的典型特点是
+   {'label': 'A', 'text': '轻度黄疸伴剧烈绞痛', 'is_correct': False}
+   {'label': 'B', 'text': '进行性加重，尿色如浓茶、大便呈白陶土样', 'is_correct': True}
+   {'label': 'C', 'text': '波动性黄疸，可自行消退', 'is_correct': False}
+   {'label': 'D', 'text': '始终无黄疸', 'is_correct': False}
+   {'label': 'E', 'text': '间歇性黄疸伴寒战高热', 'is_correct': False}
+
+batch056-Q052 A1 ans B Whipple手术的切除范围包括
+   {'label': 'A', 'text': '仅胰体尾切除', 'is_correct': False}
+   {'label': 'B', 'text': '胰头（含钩突）、肝总管以下胆管（含胆囊）、远端胃、十二指肠和部分空肠', 'is_correct': True}
+   {'label': 'C', 'text': '肝右叶切除', 'is_correct': False}
+   {'label': 'D', 'text': '全胰切除', 'is_correct': False}
+   {'label': 'E', 'text': '远端胰腺联合脾切除', 'is_correct': False}
+
+batch056-Q053 A1 ans C Whipple手术切除后消化道重建通常包括
+   {'label': 'A', 'text': '食管空肠吻合', 'is_correct': False}
+   {'label': 'B', 'text': '仅胆肠吻合', 'is_correct': False}
+   {'label': 'C', 'text': '胰管空肠吻合、肝总管空肠吻合和胃空肠吻合', 'is_correct': True}
+   {'label': 'D', 'text': '仅胃肠吻合', 'is_correct': False}
+   {'label': 'E', 'text': '结肠造口', 'is_correct': False}
+
+batch056-Q180 A1 ans C 胰头癌引起梗阻性黄疸，可见
+   {'label': 'A', 'text': '墨菲征（Murphy）阳性', 'is_correct': False}
+   {'label': 'B', 'text': '麦氏点压痛', 'is_correct': False}
+   {'label': 'C', 'text': '库瓦济埃征（Courvoisier）阳性', 'is_correct': True}
+   {'label': 'D', 'text': '库瓦济埃征（Courvoisier）阴性', 'is_correct': False}
+   {'label': 'E', 'text': '板状腹', 'is_correct': False}
+
+batch056-Q056 A4 ans C 若该患者进展为重症急性胰腺炎，最基础的治疗原则是
+   {'label': 'A', 'text': '常规大剂量抗生素预防感染', 'is_correct': False}
+   {'label': 'B', 'text': '单纯口服止痛药', 'is_correct': False}
+   {'label': 'C', 'text': '禁食、胃肠减压、液体复苏、镇痛、抑制胰腺分泌和器官功能支持', 'is_correct': True}
+   {'label': 'D', 'text': '立即行胰腺切除术', 'is_correct': False}
+   {'label': 'E', 'text': '立即行ERCP取石', 'is_correct': False}
+
+batch056-Q057 A1 ans D 血栓闭塞性脉管炎（Buerger病）的好发人群是
+   {'label': 'A', 'text': '长期卧床的老年人', 'is_correct': False}
+   {'label': 'B', 'text': '婴幼儿', 'is_correct': False}
+   {'label': 'C', 'text': '老年女性', 'is_correct': False}
+   {'label': 'D', 'text': '青壮年男性，多有吸烟史', 'is_correct': True}
+   {'label': 'E', 'text': '肥胖的糖尿病患者', 'is_correct': False}
+
+batch056-Q058 A1 ans D 血栓闭塞性脉管炎主要累及的血管是
+   {'label': 'A', 'text': '心脏冠状动脉', 'is_correct': False}
+   {'label': 'B', 'text': '全身大、中动脉', 'is_correct': False}
+   {'label': 'C', 'text': '颅内大动脉', 'is_correct': False}
+   {'label': 'D', 'text': '四肢中、小动静脉，以下肢多见', 'is_correct': True}
+   {'label': 'E', 'text': '门静脉系统', 'is_correct': False}
+
+batch056-Q059 A1 ans C 血栓闭塞性脉管炎的典型临床表现是
+   {'label': 'A', 'text': '突发持续性胸痛', 'is_correct': False}
+   {'label': 'B', 'text': '无痛性肉眼血尿', 'is_correct': False}
+   {'label': 'C', 'text': '间歇性跛行、静息痛、足背动脉搏动减弱或消失', 'is_correct': True}
+   {'label': 'D', 'text': '双下肢凹陷性水肿', 'is_correct': False}
+   {'label': 'E', 'text': '黄疸和腹水', 'is_correct': False}
+
+batch056-Q061 A1 ans B 血栓闭塞性脉管炎具有特征意义的临床表现是
+   {'label': 'A', 'text': '突发言语不清', 'is_correct': False}
+   {'label': 'B', 'text': '反复发作的游走性浅静脉炎', 'is_correct': True}
+   {'label': 'C', 'text': '黄疸', 'is_correct': False}
+   {'label': 'D', 'text': '咯血', 'is_correct': False}
+   {'label': 'E', 'text': '无痛性肉眼血尿', 'is_correct': False}
+
+batch056-Q062 A1 ans B 长期卧床患者易发生下肢深静脉血栓，其最主要的机制是
+   {'label': 'A', 'text': '血管扩张', 'is_correct': False}
+   {'label': 'B', 'text': '静脉血流缓慢', 'is_correct': True}
+   {'label': 'C', 'text': '血液稀释', 'is_correct': False}
+   {'label': 'D', 'text': '动脉粥样硬化', 'is_correct': False}
+   {'label': 'E', 'text': '血小板减少', 'is_correct': False}
+
+batch056-Q063 A1 ans B 下肢深静脉血栓最典型的临床表现是
+   {'label': 'A', 'text': '双下肢对称性晨轻暮重水肿', 'is_correct': False}
+   {'label': 'B', 'text': '单侧肢体突然肿胀、胀痛伴浅静脉扩张', 'is_correct': True}
+   {'label': 'C', 'text': '无痛性肉眼血尿', 'is_correct': False}
+   {'label': 'D', 'text': '间歇性跛行', 'is_correct': False}
+   {'label': 'E', 'text': '突发言语不清', 'is_correct': False}
+
+batch056-Q065 A1 ans A 急性下肢动脉栓塞的典型“5P”征包括疼痛、苍白、无脉、感觉异常和
+   {'label': 'A', 'text': '运动障碍（麻痹）', 'is_correct': True}
+   {'label': 'B', 'text': '黄疸', 'is_correct': False}
+   {'label': 'C', 'text': '血尿', 'is_correct': False}
+   {'label': 'D', 'text': '发热', 'is_correct': False}
+   {'label': 'E', 'text': '水肿', 'is_correct': False}
+
+batch056-Q067 A1 ans B 下列属于下肢深静脉血栓形成主要高危因素的是
+   {'label': 'A', 'text': '低血压', 'is_correct': False}
+   {'label': 'B', 'text': '手术、制动和血液高凝状态', 'is_correct': True}
+   {'label': 'C', 'text': '高钠饮食', 'is_correct': False}
+   {'label': 'D', 'text': '贫血', 'is_correct': False}
+   {'label': 'E', 'text': '心动过缓', 'is_correct': False}
+
+batch056-Q068 A4 ans A 该患者发生下肢深静脉血栓的三大病因是
+   {'label': 'A', 'text': '静脉损伤、血流缓慢和血液高凝状态', 'is_correct': True}
+   {'label': 'B', 'text': '低蛋白血症、贫血和维生素缺乏', 'is_correct': False}
+   {'label': 'C', 'text': '年龄、性别和血型', 'is_correct': False}
+   {'label': 'D', 'text': '动脉硬化、高血压和糖尿病', 'is_correct': False}
+   {'label': 'E', 'text': '吸烟、饮酒和高盐饮食', 'is_correct': False}
+
+batch056-Q070 A4 ans B 该患者急性期患肢的正确处理是
+   {'label': 'A', 'text': '早期下床剧烈运动', 'is_correct': False}
+   {'label': 'B', 'text': '卧床休息、抬高患肢，严禁按摩挤压患肢', 'is_correct': True}
+   {'label': 'C', 'text': '尽早弹力绷带加压行走', 'is_correct': False}
+   {'label': 'D', 'text': '按摩挤压患肢促进静脉回流', 'is_correct': False}
+   {'label': 'E', 'text': '患肢局部热敷', 'is_correct': False}
+
+batch056-Q075 A1 ans A 膀胱癌最常见的首发症状是
+   {'label': 'A', 'text': '间歇性、无痛性、全程肉眼血尿', 'is_correct': True}
+   {'label': 'B', 'text': '排尿困难', 'is_correct': False}
+   {'label': 'C', 'text': '发热', 'is_correct': False}
+   {'label': 'D', 'text': '尿频、尿急、尿痛', 'is_correct': False}
+   {'label': 'E', 'text': '腰痛', 'is_correct': False}
+
+batch056-Q077 A1 ans D 良性前列腺增生最常见的早期症状是
+   {'label': 'A', 'text': '肉眼血尿', 'is_correct': False}
+   {'label': 'B', 'text': '尿失禁', 'is_correct': False}
+   {'label': 'C', 'text': '急性尿潴留', 'is_correct': False}
+   {'label': 'D', 'text': '尿频，夜间更明显', 'is_correct': True}
+   {'label': 'E', 'text': '排尿困难', 'is_correct': False}
+
+batch056-Q078 A1 ans A 鉴别急性肾盂肾炎与急性膀胱炎最有意义的表现是
+   {'label': 'A', 'text': '寒战、高热及腰痛、肾区叩击痛', 'is_correct': True}
+   {'label': 'B', 'text': '尿中有白细胞', 'is_correct': False}
+   {'label': 'C', 'text': '尿频、尿急、尿痛', 'is_correct': False}
+   {'label': 'D', 'text': '镜下血尿', 'is_correct': False}
+   {'label': 'E', 'text': '排尿困难', 'is_correct': False}
+
+batch056-Q080 A1 ans D 诊断膀胱癌最可靠的方法是
+   {'label': 'A', 'text': '静脉尿路造影', 'is_correct': False}
+   {'label': 'B', 'text': '泌尿系超声', 'is_correct': False}
+   {'label': 'C', 'text': '盆腔CT', 'is_correct': False}
+   {'label': 'D', 'text': '膀胱镜检查加活组织病理检查', 'is_correct': True}
+   {'label': 'E', 'text': '尿脱落细胞学检查', 'is_correct': False}
+
+batch056-Q185 A1 ans D 肾结核最具有特征性的临床表现是
+   {'label': 'A', 'text': '腰痛', 'is_correct': False}
+   {'label': 'B', 'text': '发热伴盗汗', 'is_correct': False}
+   {'label': 'C', 'text': '肉眼血尿', 'is_correct': False}
+   {'label': 'D', 'text': '慢性膀胱刺激症状', 'is_correct': True}
+   {'label': 'E', 'text': '消瘦', 'is_correct': False}
+
+batch056-Q190 A1 ans A 患者腹部外伤，下腹部压痛反跳痛，导尿导出300ml黄色液体，伴有排尿困难，彩超提示前列腺增生，解除症状最快的方法是
+   {'label': 'A', 'text': '经尿道前列腺电切术', 'is_correct': True}
+   {'label': 'B', 'text': '经尿道腺性膀胱炎切除术', 'is_correct': False}
+   {'label': 'C', 'text': '剖腹探查', 'is_correct': False}
+   {'label': 'D', 'text': '5α还原酶抑制剂', 'is_correct': False}
+   {'label': 'E', 'text': 'α受体阻滞剂', 'is_correct': False}
+
+batch056-Q195 A1 ans B 关于输尿管结石的描述正确的是
+   {'label': 'A', 'text': '肾区疼痛，有的无症状', 'is_correct': False}
+   {'label': 'B', 'text': '肾绞痛，腰部阵发性疼痛', 'is_correct': True}
+   {'label': 'C', 'text': '排尿突然中断', 'is_correct': False}
+   {'label': 'D', 'text': '尿痛，会阴部疼痛', 'is_correct': False}
+   {'label': 'E', 'text': '肋脊角叩痛', 'is_correct': False}
+
+batch056-Q187 A2 ans D 男，70岁。进行性排尿困难10年，夜尿3～4次。从未药物治疗。直肠指检：前列腺体积增大，中央沟消失，表面尚光滑，质地中等。B超：双肾无积水，输尿管未见扩张。最大尿流率10ml/s。首选的治疗方法是
+   {'label': 'A', 'text': '膀胱造瘘', 'is_correct': False}
+   {'label': 'B', 'text': '根治性前列腺切除术', 'is_correct': False}
+   {'label': 'C', 'text': '口服多沙唑嗪+非那雄胺', 'is_correct': False}
+   {'label': 'D', 'text': '经尿道前列腺切除术（TURP）', 'is_correct': True}
+   {'label': 'E', 'text': '膀胱切开取石', 'is_correct': False}
+
+batch056-Q084 A4 ans A 该患者最可能的诊断是
+   {'label': 'A', 'text': '右输尿管结石伴肾绞痛', 'is_correct': True}
+   {'label': 'B', 'text': '右肾肿瘤', 'is_correct': False}
+   {'label': 'C', 'text': '良性前列腺增生', 'is_correct': False}
+   {'label': 'D', 'text': '急性胆囊炎', 'is_correct': False}
+   {'label': 'E', 'text': '急性阑尾炎', 'is_correct': False}
+
+batch056-Q085 A4 ans E 输尿管结石最易停留或嵌顿的部位是
+   {'label': 'A', 'text': '仅在膀胱内', 'is_correct': False}
+   {'label': 'B', 'text': '仅在肾盂内', 'is_correct': False}
+   {'label': 'C', 'text': '输尿管任何部位概率相同', 'is_correct': False}
+   {'label': 'D', 'text': '仅在尿道外口', 'is_correct': False}
+   {'label': 'E', 'text': '输尿管三个生理性狭窄处', 'is_correct': True}
+
+batch056-Q086 A4 ans A 若该患者结石直径0.5cm、表面光滑、结石以下尿路无梗阻，首选治疗是
+   {'label': 'A', 'text': '大量饮水、解痉镇痛等药物排石治疗', 'is_correct': True}
+   {'label': 'B', 'text': '经皮肾镜取石术', 'is_correct': False}
+   {'label': 'C', 'text': '立即行肾切除术', 'is_correct': False}
+   {'label': 'D', 'text': '立即开放手术取石', 'is_correct': False}
+   {'label': 'E', 'text': '体外冲击波碎石', 'is_correct': False}
+
+batch056-Q088 A1 ans A 硬脑膜外血肿的典型CT表现是
+   {'label': 'A', 'text': '颅骨内板与硬脑膜之间的双凸镜形或弓形高密度影', 'is_correct': True}
+   {'label': 'B', 'text': '颅底骨质缺损伴脑室积气', 'is_correct': False}
+   {'label': 'C', 'text': '脑表面新月形低密度影', 'is_correct': False}
+   {'label': 'D', 'text': '脑实质内环形强化灶', 'is_correct': False}
+   {'label': 'E', 'text': '双侧侧脑室对称性扩大', 'is_correct': False}
+
+batch056-Q089 A1 ans C 硬脑膜外血肿最常见的出血来源是
+   {'label': 'A', 'text': '脉络丛动脉', 'is_correct': False}
+   {'label': 'B', 'text': '脑桥静脉', 'is_correct': False}
+   {'label': 'C', 'text': '脑膜中动脉', 'is_correct': True}
+   {'label': 'D', 'text': '小脑齿状核动脉', 'is_correct': False}
+   {'label': 'E', 'text': '脊髓前动脉', 'is_correct': False}
+
+batch056-Q091 A1 ans D 慢性硬脑膜下血肿的典型CT表现是
+   {'label': 'A', 'text': '脑实质内团块状钙化', 'is_correct': False}
+   {'label': 'B', 'text': '颅底骨折线伴颅内积气', 'is_correct': False}
+   {'label': 'C', 'text': '颅骨内板下双凸镜形高密度影', 'is_correct': False}
+   {'label': 'D', 'text': '脑表面新月形或半月形低密度或等密度影', 'is_correct': True}
+   {'label': 'E', 'text': '双侧脑室明显扩大', 'is_correct': False}
+
+batch056-Q092 A1 ans B 颅底骨折合并脑脊液漏时，下列处理正确的是
+   {'label': 'A', 'text': '鼓励用力擤鼻涕排出积血', 'is_correct': False}
+   {'label': 'B', 'text': '头高位卧床，保持清洁，一般不堵塞或冲洗漏口，不作腰椎穿刺', 'is_correct': True}
+   {'label': 'C', 'text': '用生理盐水反复冲洗漏口', 'is_correct': False}
+   {'label': 'D', 'text': '立即行腰椎穿刺放液', 'is_correct': False}
+   {'label': 'E', 'text': '立即用棉球填塞鼻腔或外耳道止漏', 'is_correct': False}
+
+batch056-Q093 A1 ans C 颅底骨折伴脑脊液漏患者应采取的体位是
+   {'label': 'A', 'text': '头低足高位', 'is_correct': False}
+   {'label': 'B', 'text': '俯卧位', 'is_correct': False}
+   {'label': 'C', 'text': '头高位并绝对卧床休息', 'is_correct': True}
+   {'label': 'D', 'text': '半坐位并鼓励下床活动', 'is_correct': False}
+   {'label': 'E', 'text': '平卧位且床头摇低', 'is_correct': False}
+
+batch056-Q096 A1 ans B 颅内压增高患者补液时应遵循的原则是
+   {'label': 'A', 'text': '完全禁水，不补任何液体', 'is_correct': False}
+   {'label': 'B', 'text': '量出为入，避免补液过多加重颅内压增高', 'is_correct': True}
+   {'label': 'C', 'text': '大量快速补液以稀释血液', 'is_correct': False}
+   {'label': 'D', 'text': '只补葡萄糖不补电解质', 'is_correct': False}
+   {'label': 'E', 'text': '补液越多越有利于降低颅内压', 'is_correct': False}
+
+batch056-Q097 A1 ans A 骨折的专有体征是
+   {'label': 'A', 'text': '畸形、异常活动、骨擦音或骨擦感', 'is_correct': True}
+   {'label': 'B', 'text': '局部压痛和纵向叩击痛', 'is_correct': False}
+   {'label': 'C', 'text': '皮下瘀斑和张力性水疱', 'is_correct': False}
+   {'label': 'D', 'text': '发热和贫血', 'is_correct': False}
+   {'label': 'E', 'text': '疼痛、肿胀、功能障碍', 'is_correct': False}
+
+batch056-Q098 A1 ans A 骨折现场急救的首要步骤是
+   {'label': 'A', 'text': '抢救生命、抗休克并保持呼吸道通畅', 'is_correct': True}
+   {'label': 'B', 'text': '立即切开复位内固定', 'is_correct': False}
+   {'label': 'C', 'text': '立即拍摄X线片', 'is_correct': False}
+   {'label': 'D', 'text': '立即清创缝合', 'is_correct': False}
+   {'label': 'E', 'text': '立即手法复位', 'is_correct': False}
+
+batch056-Q099 A1 ans C 骨筋膜隔室综合征最早期的典型表现是
+   {'label': 'A', 'text': '全身高热寒战', 'is_correct': False}
+   {'label': 'B', 'text': '远端动脉搏动消失', 'is_correct': False}
+   {'label': 'C', 'text': '患肢感觉异常、被动牵拉受累肌肉疼痛', 'is_correct': True}
+   {'label': 'D', 'text': '患肢皮肤苍白', 'is_correct': False}
+   {'label': 'E', 'text': '肌肉挛缩畸形', 'is_correct': False}
+
+batch056-Q100 A1 ans E 下列属于骨折晚期并发症的是
+   {'label': 'A', 'text': '重要血管损伤', 'is_correct': False}
+   {'label': 'B', 'text': '骨筋膜隔室综合征', 'is_correct': False}
+   {'label': 'C', 'text': '休克', 'is_correct': False}
+   {'label': 'D', 'text': '脂肪栓塞综合征', 'is_correct': False}
+   {'label': 'E', 'text': '缺血性肌挛缩', 'is_correct': True}
+batch056-Q003 R2 正确选项(A)长度比2.8x (>2.0): 11字 vs 4字
+batch056-Q112 R2 正确选项(E)长度比4.2x (>2.0): 21字 vs 5字
+batch056-Q103 R10 题干关键词仅出现在正确选项(C)中(词重复线索/NBME D18): 肋骨
+batch056-Q104 R2 正确选项(D)长度比5.5x (>2.0): 11字 vs 2字
+batch056-Q104 R10 题干关键词仅出现在正确选项(D)中(词重复线索/NBME D18): 伤口
+batch056-Q105 R2 正确选项(C)长度比3.0x (>2.0): 12字 vs 4字
+batch056-Q105 R10 题干关键词仅出现在正确选项(C)中(词重复线索/NBME D18): 伤口
+batch056-Q008 R2 正确选项(E)长度比2.5x (>2.0): 15字 vs 6字
+batch056-Q009 R2 正确选项(B)长度比3.0x (>2.0): 24字 vs 8字
+batch056-Q010 R2 正确选项(E)长度比2.3x (>2.0): 14字 vs 6字
+batch056-Q124 R2 正确选项(E)长度比2.8x (>2.0): 11字 vs 4字
+batch056-Q119 R2 正确选项(B)长度比11.5x (>2.0): 23字 vs 2字
+batch056-Q119 R10 题干关键词仅出现在正确选项(B)中(词重复线索/NBME D18): 切除, 大部, 患侧
+batch056-Q126 R2 正确选项(C)长度比5.2x (>2.0): 21字 vs 4字
+batch056-Q129 R2 正确选项(E)长度比2.2x (>2.0): 13字 vs 6字
+batch056-Q131 R10 题干关键词仅出现在正确选项(B)中(词重复线索/NBME D18): 处理
+batch056-Q018 R2 正确选项(A)长度比2.2x (>2.0): 11字 vs 5字
+batch056-Q020 R2 正确选项(D)长度比2.6x (>2.0): 18字 vs 7字
+batch056-Q021 R2 正确选项(B)长度比4.5x (>2.0): 9字 vs 2字
+batch056-Q135 R2 正确选项(A)长度比2.8x (>2.0): 11字 vs 4字
+batch056-Q022 R2 正确选项(A)长度比5.5x (>2.0): 22字 vs 4字
+batch056-Q023 R2 正确选项(C)长度比4.0x (>2.0): 24字 vs 6字
+batch056-Q027 R2 正确选项(E)长度比2.4x (>2.0): 19字 vs 8字
+batch056-Q140 R2 正确选项(C)长度比2.2x (>2.0): 11字 vs 5字
+batch056-Q145 R10 题干关键词仅出现在正确选项(A)中(词重复线索/NBME D18): 蠕动, 残胃
+batch056-Q146 R10 题干关键词仅出现在正确选项(D)中(词重复线索/NBME D18): 胃镜
+batch056-Q029 R10 题干关键词仅出现在正确选项(E)中(词重复线索/NBME D18): 处理
+batch056-Q031 R2 正确选项(B)长度比2.1x (>2.0): 17字 vs 8字
+batch056-Q032 R2 正确选项(E)长度比5.5x (>2.0): 11字 vs 2字
+batch056-Q034 R2 正确选项(B)长度比3.0x (>2.0): 21字 vs 7字
+batch056-Q157 R2 正确选项(C)长度比2.4x (>2.0): 12字 vs 5字
+batch056-Q037 R2 正确选项(E)长度比3.2x (>2.0): 26字 vs 8字
+batch056-Q037 R10 题干关键词仅出现在正确选项(E)中(词重复线索/NBME D18): 肛管
+batch056-Q038 R10 题干关键词仅出现在正确选项(D)中(词重复线索/NBME D18): 腹痛
+batch056-Q040 R2 正确选项(B)长度比3.3x (>2.0): 20字 vs 6字
+batch056-Q043 R2 正确选项(A)长度比3.4x (>2.0): 17字 vs 5字
+batch056-Q166 R10 题干关键词仅出现在正确选项(D)中(词重复线索/NBME D18): 胆管
+batch056-Q168 R10 题干关键词仅出现在正确选项(D)中(词重复线索/NBME D18): 肝癌
+batch056-Q176 R2 正确选项(E)长度比3.2x (>2.0): 16字 vs 5字
+batch056-Q177 R2 正确选项(E)长度比2.1x (>2.0): 23字 vs 11字
+batch056-Q178 R10 题干关键词仅出现在正确选项(C)中(词重复线索/NBME D18): 胆囊
+batch056-Q164 R2 正确选项(D)长度比3.0x (>2.0): 15字 vs 5字
+batch056-Q172 R2 正确选项(B)长度比2.2x (>2.0): 11字 vs 5字
+batch056-Q044 R2 正确选项(B)长度比3.0x (>2.0): 12字 vs 4字
+batch056-Q045 R2 正确选项(D)长度比7.0x (>2.0): 21字 vs 3字
+batch056-Q046 R2 正确选项(B)长度比3.3x (>2.0): 20字 vs 6字
+batch056-Q046 R8 选项以"的"结尾且长度20字，疑似截断: "阻断门-奇静脉间的反常血流，达到止血目的"
+batch056-Q046 R10 题干关键词仅出现在正确选项(B)中(词重复线索/NBME D18): 目的
+batch056-Q047 R2 正确选项(C)长度比2.8x (>2.0): 22字 vs 8字
+batch056-Q049 R2 正确选项(C)长度比4.2x (>2.0): 17字 vs 4字
+batch056-Q050 R2 正确选项(A)长度比3.2x (>2.0): 16字 vs 5字
+batch056-Q051 R2 正确选项(B)长度比3.8x (>2.0): 19字 vs 5字
+batch056-Q052 R2 正确选项(B)长度比8.5x (>2.0): 34字 vs 4字
+batch056-Q053 R2 正确选项(C)长度比5.0x (>2.0): 20字 vs 4字
+batch056-Q180 R2 正确选项(C)长度比6.7x (>2.0): 20字 vs 3字
+batch056-Q056 R2 正确选项(C)长度比4.1x (>2.0): 29字 vs 7字
+batch056-Q057 R2 正确选项(D)长度比3.7x (>2.0): 11字 vs 3字
+batch056-Q058 R2 正确选项(D)长度比2.8x (>2.0): 14字 vs 5字
+batch056-Q059 R2 正确选项(C)长度比4.2x (>2.0): 21字 vs 5字
+batch056-Q061 R2 正确选项(B)长度比6.0x (>2.0): 12字 vs 2字
+batch056-Q062 R10 题干关键词仅出现在正确选项(B)中(词重复线索/NBME D18): 静脉
+batch056-Q063 R2 正确选项(B)长度比3.4x (>2.0): 17字 vs 5字
+batch056-Q063 R10 题干关键词仅出现在正确选项(B)中(词重复线索/NBME D18): 静脉
+batch056-Q065 R2 正确选项(A)长度比4.0x (>2.0): 8字 vs 2字
+batch056-Q067 R2 正确选项(B)长度比6.0x (>2.0): 12字 vs 2字
+batch056-Q068 R10 题干关键词仅出现在正确选项(A)中(词重复线索/NBME D18): 静脉
+batch056-Q070 R2 正确选项(B)长度比3.0x (>2.0): 18字 vs 6字
+batch056-Q075 R2 正确选项(A)长度比7.0x (>2.0): 14字 vs 2字
+batch056-Q077 R2 正确选项(D)长度比2.7x (>2.0): 8字 vs 3字
+batch056-Q078 R2 正确选项(A)长度比3.5x (>2.0): 14字 vs 4字
+batch056-Q080 R2 正确选项(D)长度比3.2x (>2.0): 13字 vs 4字
+batch056-Q185 R2 正确选项(D)长度比4.0x (>2.0): 8字 vs 2字
+batch056-Q190 R2 正确选项(A)长度比2.2x (>2.0): 9字 vs 4字
+batch056-Q190 R10 题干关键词仅出现在正确选项(A)中(词重复线索/NBME D18): 前列腺
+batch056-Q195 R2 正确选项(B)长度比2.2x (>2.0): 11字 vs 5字
+batch056-Q187 R2 正确选项(D)长度比3.8x (>2.0): 15字 vs 4字
+batch056-Q084 R2 正确选项(A)长度比2.5x (>2.0): 10字 vs 4字
+batch056-Q085 R2 正确选项(E)长度比2.2x (>2.0): 11字 vs 5字
+batch056-Q086 R2 正确选项(A)长度比2.3x (>2.0): 16字 vs 7字
+batch056-Q088 R2 正确选项(A)长度比2.4x (>2.0): 22字 vs 9字
+batch056-Q088 R10 题干关键词仅出现在正确选项(A)中(词重复线索/NBME D18): 脑膜
+batch056-Q089 R10 题干关键词仅出现在正确选项(C)中(词重复线索/NBME D18): 脑膜
+batch056-Q091 R2 正确选项(D)长度比2.2x (>2.0): 18字 vs 8字
+batch056-Q092 R2 正确选项(B)长度比3.1x (>2.0): 28字 vs 9字
+batch056-Q093 R2 正确选项(C)长度比3.3x (>2.0): 10字 vs 3字
+batch056-Q096 R10 题干关键词仅出现在正确选项(B)中(词重复线索/NBME D18): 增高
+batch056-Q097 R2 正确选项(A)长度比3.0x (>2.0): 15字 vs 5字
+batch056-Q098 R2 正确选项(A)长度比2.7x (>2.0): 16字 vs 6字
+batch056-Q099 R2 正确选项(C)长度比2.8x (>2.0): 17字 vs 6字
+batch056-Q100 R2 正确选项(E)长度比3.0x (>2.0): 6字 vs 2字

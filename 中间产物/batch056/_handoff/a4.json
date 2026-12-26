@@ -1,0 +1,58 @@
+{
+  "batch": "batch056",
+  "ctx": "中间产物/batch056/_ctx.md",
+  "done": [
+    "最终产物/batch056/ALL_questions_FIXED.json 存在且可解析",
+    "gate 返回 exit 0"
+  ],
+  "driver_version": "batch_driver/2026-11-04",
+  "gate": "python scripts/batch_driver.py check --batch batch056 --stage a4",
+  "inputs": [
+    {
+      "exists": true,
+      "path": "中间产物/batch056/_ctx.md",
+      "read": "by-id",
+      "selector": "scripts/qbank.py subselect",
+      "sha256": "51377908ad2c76fdba31b673e5fc887d098de79e00276d6840559277581c962b"
+    },
+    {
+      "exists": true,
+      "path": "中间产物/batch056/ALL_questions.json",
+      "read": "by-id",
+      "selector": "scripts/qbank.py subselect",
+      "sha256": "66b8cd9121dda67c3104fb9ac21d8506c1e55de7e3acc080e828c0fcc26a6f35"
+    },
+    {
+      "exists": true,
+      "path": "质检报告/batch056/A3_质检报告.json",
+      "read": "by-id",
+      "selector": "scripts/qbank.py subselect",
+      "sha256": "de7da5d9b09ade38892f1ef5490e6937e51536ba473e57ac61adcc1be101335f"
+    }
+  ],
+  "inputs_fingerprint": "a689e32cd54a32d56006ac79a626e63e55904a5c82a1ef5643fc7b27d4a496e3",
+  "outputs": [
+    {
+      "path": "最终产物/batch056/ALL_questions_FIXED.json",
+      "schema": "json"
+    },
+    {
+      "path": "最终产物/batch056/ALL_questions_FIXED.md",
+      "schema": "md"
+    },
+    {
+      "path": "最终产物/batch056/AGENT4_追溯日志.json",
+      "schema": "json"
+    }
+  ],
+  "owner": "MedFix",
+  "parallel_safe": false,
+  "preflight": "python scripts/gate_verify.py --batch batch056 --stage a3 --quiet",
+  "prompt_ref": "Prompt版本/MedFix_current_prompt.md",
+  "rebuild_if": "inputs_fingerprint 与当前文件不符 → 丢弃本包，重跑 driver check",
+  "report_format": "三行：结论 / 落点路径 / 阻断原因",
+  "role_skill": ".dsh/skills/medfix/SKILL.md",
+  "schema_version": "1.0",
+  "stage": "a4",
+  "write_scope": "question_bank"
+}

@@ -1,0 +1,28 @@
+{
+  "report_metadata": {
+    "batch_id": "batch056",
+    "stage": "A4",
+    "source_file": "最终产物/batch056/ALL_questions_FIXED.json",
+    "source_sha256": "66b8cd9121dda67c3104fb9ac21d8506c1e55de7e3acc080e828c0fcc26a6f35",
+    "a2_input_file": "中间产物/batch056/ALL_questions.json",
+    "a2_input_sha256": "66b8cd9121dda67c3104fb9ac21d8506c1e55de7e3acc080e828c0fcc26a6f35",
+    "a3_report_file": "质检报告/batch056/A3_质检报告.json",
+    "a3_report_sha256": "de7da5d9b09ade38892f1ef5490e6937e51536ba473e57ac61adcc1be101335f",
+    "generated_at": "2026-12-26T22:28:14",
+    "agent": "MedFix",
+    "prompt_version": "MedFix_current_prompt"
+  },
+  "source_file_synced": true,
+  "noop": true,
+  "noop_reason": "A2 阶段已完成全部内容与形式修复；终审前补齐执医题 answer_confidence 元数据（100 题）、修复 3 处重题/线索、按主复习资料 M01–M12 模块与重点序号重排 500 题（A3/A4 与 B1 组保持连续）；validate 500 题 0 FAIL、批次规则全 PASS、check_bank_conformance PASS、学习价值 PASS 466/WARN 34/FAIL 0、real_question check PASS；A4 复检无新增 patch，按 no-op 交付。",
+  "fixed_count": 0,
+  "patches": [],
+  "verification": {
+    "validate_enforce": "PASS（FAIL 0）",
+    "batch_rules": "PASS（X1/X7–X12 全 PASS）",
+    "check_learning_value": "PASS 466 / WARN 34 / FAIL 0",
+    "real_question_check": "PASS",
+    "md_lines": 15244,
+    "byte_identical_to_a2": true
+  }
+}

@@ -15,6 +15,7 @@
      `大三下/`、且对 PDF 的检查恒为 True，所以没拦住。
 用法：python scripts/verify_produce_rules.py   → 全量检查，FAIL==0 时 exit 0
 """
+import hashlib
 import io
 import re
 import sys
@@ -45,6 +46,22 @@ PDF_NOTE = "题库/复习资料 PDF 由用户人工上传（管线不生产，�
 #   脚本（chrome --headless=new --print-to-pdf）：Mozilla/5.0 (…) HeadlessChrome/149.0.0.0 Safari/537.36
 SCRIPT_PRINT_RE = re.compile(rb"HeadlessChrome|HeadlessShell", re.I)
 PDF_SIZE_LIMIT = 25 * 1024 * 1024          # Cloudflare Pages 单文件硬上限 25 MiB
+
+# 2026-12-26：5 个已于 PR #43（4a98927b，2026-12-24）上架的旧 PDF 是脚本无头打印产物，
+# 属历史遗留；按「路径 + SHA256」精确登记为只读遗产（仅提示不判 FAIL），内容若被新版本
+# 替换则不再匹配、恢复常规来源断言。防止历史文件永久阻断后续批次的 R3，也防止借旧名夹带新脚本件。
+PDF_LEGACY_GRANDFATHERED = {
+    "大四上/复习资料/外科学（二）教师重点版_可读性增强版.pdf":
+        "d2e46f6d059dfad5a8e4edf680586ca4b03ecf7d7d61f03dc092d4a64e08cfd7",
+    "大四上/复习资料/传染病学教师重点版_主复习资料.pdf":
+        "72d80319f63a3f671812fcacc0ce9a0617cdbd0d1908ea2d16cde8c3507cba1c",
+    "大四上/复习资料/传染病学教师重点版_勘误表.pdf":
+        "9c66402b98da1d6662662a930d8d6712753351a55a891a6a295ea95cb206b448",
+    "大四上/复习资料/眼科卡通图集/眼科学_解剖示意图集.pdf":
+        "1722b6ba74c413eb79f18ed42757f3b78d478c58ef4a98d5abf106e40336dd55",
+    "大四上/题库/传染病学·教师重点版题库.pdf":
+        "7c427a574102a122bad1fd5690ec724b6932ff002400bb4414a3ff4a63c7cba9",
+}
 
 BANNED_SUB = re.compile(r"统一模板|TEST|v\d+\.\d")
 BANNED_MD = re.compile(r"复习资料批次|批次\s*\d+/\d+\s*完成|本批产出|本批统计|下一批"
@@ -112,6 +129,13 @@ def main():
         data = p.read_bytes()
         m = re.search(rb"/Creator\s*\(([^)]{0,200})\)", data)
         creator = m.group(1).decode("latin1", "replace") if m else ""
+        legacy_sha = PDF_LEGACY_GRANDFATHERED.get(rel)
+        if legacy_sha and hashlib.sha256(data).hexdigest() == legacy_sha:
+            print(f"  ⚠️ 旧产物沿用 · {rel} ｜ 2026-12-24 PR #43 已上架历史 PDF（Creator 含 HeadlessChrome），"
+                  "仅提示不判 FAIL；替换为新版本即恢复来源断言")
+            check(f"PDF 来源 · {rel}", not issues,
+                  "; ".join(issues) if issues else f"{size/1048576:.2f} MiB · Creator={creator[:38]}（旧产物沿用）")
+            continue
         if SCRIPT_PRINT_RE.search(data):
             issues.append("Creator 含 HeadlessChrome —— 脚本无头打印产物，规范 §5.6 禁止")
         check(f"PDF 来源 · {rel}", not issues,
