@@ -1,0 +1,36 @@
+{
+  "batch": "batch057",
+  "ctx": "中间产物/batch057/_ctx.md",
+  "done": [
+    "复习资料/<科目>教学计划版/<科目>_主复习资料.md 存在且可解析",
+    "gate 返回 exit 0"
+  ],
+  "driver_version": "batch_driver/2026-11-04",
+  "gate": "python scripts/batch_driver.py check --batch batch057 --stage a5",
+  "inputs": [
+    {
+      "exists": true,
+      "path": "中间产物/batch057/_ctx.md",
+      "read": "by-id",
+      "selector": "scripts/qbank.py subselect",
+      "sha256": "c3e91e92cf6b70ae47552e6b541f3124c9edab3f1a6c00e585b4348c1c582c86"
+    }
+  ],
+  "inputs_fingerprint": "ab310f252dbc60de8cce239cda0723237664c65c8bf9ded89e86fc8ba9f47ed8",
+  "outputs": [
+    {
+      "path": "复习资料/<科目>教学计划版/<科目>_主复习资料.md",
+      "schema": "md"
+    }
+  ],
+  "owner": "MedReview",
+  "parallel_safe": true,
+  "preflight": "python scripts/gate_verify.py --batch batch057 --stage lv --quiet",
+  "prompt_ref": "Prompt版本/Agent5_MedReview_Prompt.md",
+  "rebuild_if": "inputs_fingerprint 与当前文件不符 → 丢弃本包，重跑 driver check",
+  "report_format": "三行：结论 / 落点路径 / 阻断原因",
+  "role_skill": ".dsh/skills/medreview/SKILL.md",
+  "schema_version": "1.0",
+  "stage": "a5",
+  "write_scope": "review_material"
+}

@@ -1,0 +1,1583 @@
+{
+ "batch": "batch057",
+ "subject": "康复医学",
+ "target": 300,
+ "keypoints_file": "输入素材/康复医学/康复医学_教师重点_锚定清单_20261229.md",
+ "blueprint_file": "中间产物/batch057/出题蓝图_batch057.md",
+ "quotas": {
+  "kaoyan": 60,
+  "zhiyi": 60
+ },
+ "quota_policy": {
+  "family": "kaoyan / zhiyi",
+  "zhiyi_tiers": [
+   "zhiyi_pdf（历年真题 PDF）",
+   "zhiyi（CMExam 题库补位）"
+  ],
+  "shortfall": "reduced=按可用量减量；cancelled=无候选取消配额；deferred=候选存在但人类专属核验未完成（HC-28）；均由原创补齐，禁止无关题凑数"
+ },
+ "counts": {
+  "selected": 0,
+  "kaoyan": 0,
+  "zhiyi": 0,
+  "zhiyi_pdf": 0,
+  "zhiyi_cmexam": 0,
+  "remaining_slots": 300
+ },
+ "quota_status": {
+  "kaoyan": {
+   "requested": 60,
+   "selected": 0,
+   "available": 0,
+   "effective_quota": 0,
+   "status": "cancelled",
+   "reason": "no_candidate",
+   "ratio_of_target": 0.0
+  },
+  "zhiyi": {
+   "requested": 60,
+   "selected": 0,
+   "available": 0,
+   "effective_quota": 0,
+   "status": "cancelled",
+   "reason": "no_candidate",
+   "ratio_of_target": 0.0
+  }
+ },
+ "tier_status": {
+  "pdf": {
+   "selected": 0,
+   "available": 0,
+   "requested": 60,
+   "role": "primary"
+  },
+  "cmexam": {
+   "selected": 0,
+   "role": "fallback"
+  }
+ },
+ "keypoint_coverage": {
+  "total": 89,
+  "covered_by_plan": 0,
+  "uncovered": [
+   "第10条",
+   "第11条",
+   "第12条",
+   "第13条",
+   "第14条",
+   "第15条",
+   "第16条",
+   "第17条",
+   "第18条",
+   "第19条",
+   "第1条",
+   "第20条",
+   "第21条",
+   "第22条",
+   "第23条",
+   "第24条",
+   "第25条",
+   "第26条",
+   "第27条",
+   "第28条",
+   "第29条",
+   "第2条",
+   "第30条",
+   "第31条",
+   "第32条",
+   "第33条",
+   "第34条",
+   "第35条",
+   "第36条",
+   "第37条",
+   "第38条",
+   "第39条",
+   "第3条",
+   "第40条",
+   "第41条",
+   "第42条",
+   "第43条",
+   "第44条",
+   "第45条",
+   "第46条",
+   "第47条",
+   "第48条",
+   "第49条",
+   "第4条",
+   "第50条",
+   "第51条",
+   "第52条",
+   "第53条",
+   "第54条",
+   "第55条",
+   "第56条",
+   "第57条",
+   "第58条",
+   "第59条",
+   "第5条",
+   "第60条",
+   "第61条",
+   "第62条",
+   "第63条",
+   "第64条",
+   "第65条",
+   "第66条",
+   "第67条",
+   "第68条",
+   "第69条",
+   "第6条",
+   "第70条",
+   "第71条",
+   "第72条",
+   "第73条",
+   "第74条",
+   "第75条",
+   "第76条",
+   "第77条",
+   "第78条",
+   "第79条",
+   "第7条",
+   "第80条",
+   "第81条",
+   "第82条",
+   "第83条",
+   "第84条",
+   "第85条",
+   "第86条",
+   "第87条",
+   "第88条",
+   "第89条",
+   "第8条",
+   "第9条"
+  ]
+ },
+ "modules": [
+  {
+   "module_id": "M01",
+   "name": "康复医学概论与ICF",
+   "target": 17,
+   "selected": 0,
+   "keypoints": [
+    "第1条",
+    "第2条",
+    "第3条",
+    "第4条",
+    "第5条",
+    "第6条",
+    "第7条",
+    "第8条",
+    "第9条",
+    "第10条",
+    "第11条",
+    "第12条",
+    "第13条",
+    "第14条",
+    "第16条",
+    "第17条",
+    "第18条",
+    "第19条",
+    "第20条",
+    "第21条",
+    "第22条",
+    "第23条",
+    "第24条",
+    "第26条",
+    "第27条",
+    "第28条",
+    "第29条",
+    "第30条",
+    "第31条",
+    "第32条",
+    "第33条",
+    "第34条",
+    "第35条",
+    "第36条",
+    "第37条",
+    "第38条",
+    "第39条",
+    "第40条",
+    "第41条",
+    "第42条",
+    "第45条",
+    "第46条",
+    "第47条",
+    "第48条",
+    "第49条",
+    "第50条",
+    "第51条",
+    "第52条",
+    "第53条",
+    "第54条",
+    "第55条",
+    "第56条",
+    "第57条",
+    "第58条",
+    "第59条",
+    "第60条",
+    "第61条",
+    "第63条",
+    "第64条",
+    "第65条",
+    "第66条",
+    "第67条",
+    "第69条",
+    "第70条",
+    "第71条",
+    "第72条",
+    "第73条",
+    "第74条",
+    "第75条",
+    "第76条",
+    "第77条",
+    "第80条",
+    "第81条",
+    "第82条",
+    "第83条",
+    "第84条",
+    "第85条",
+    "第86条",
+    "第87条",
+    "第88条",
+    "第89条"
+   ]
+  },
+  {
+   "module_id": "M02",
+   "name": "康复功能评定",
+   "target": 29,
+   "selected": 0,
+   "keypoints": []
+  },
+  {
+   "module_id": "M03",
+   "name": "运动疗法",
+   "target": 14,
+   "selected": 0,
+   "keypoints": []
+  },
+  {
+   "module_id": "M04",
+   "name": "物理因子治疗",
+   "target": 15,
+   "selected": 0,
+   "keypoints": [
+    "第15条",
+    "第43条",
+    "第44条",
+    "第62条"
+   ]
+  },
+  {
+   "module_id": "M05",
+   "name": "作业治疗与言语吞咽治疗",
+   "target": 14,
+   "selected": 0,
+   "keypoints": []
+  },
+  {
+   "module_id": "M06",
+   "name": "脑卒中与脊髓损伤康复",
+   "target": 24,
+   "selected": 0,
+   "keypoints": []
+  },
+  {
+   "module_id": "M07",
+   "name": "骨折、关节置换与颈肩腰腿痛",
+   "target": 22,
+   "selected": 0,
+   "keypoints": [
+    "第25条",
+    "第68条",
+    "第78条",
+    "第79条"
+   ]
+  },
+  {
+   "module_id": "M08",
+   "name": "心肺康复、代谢病与儿童康复",
+   "target": 15,
+   "selected": 0,
+   "keypoints": []
+  },
+  {
+   "module_id": "M01",
+   "name": "康复医学概论与ICF",
+   "target": 17,
+   "selected": 0,
+   "keypoints": [
+    "第1条",
+    "第2条",
+    "第3条",
+    "第4条",
+    "第5条",
+    "第6条",
+    "第7条",
+    "第8条",
+    "第9条",
+    "第10条",
+    "第11条",
+    "第12条",
+    "第13条",
+    "第14条",
+    "第16条",
+    "第17条",
+    "第18条",
+    "第19条",
+    "第20条",
+    "第21条",
+    "第22条",
+    "第23条",
+    "第24条",
+    "第26条",
+    "第27条",
+    "第28条",
+    "第29条",
+    "第30条",
+    "第31条",
+    "第32条",
+    "第33条",
+    "第34条",
+    "第35条",
+    "第36条",
+    "第37条",
+    "第38条",
+    "第39条",
+    "第40条",
+    "第41条",
+    "第42条",
+    "第45条",
+    "第46条",
+    "第47条",
+    "第48条",
+    "第49条",
+    "第50条",
+    "第51条",
+    "第52条",
+    "第53条",
+    "第54条",
+    "第55条",
+    "第56条",
+    "第57条",
+    "第58条",
+    "第59条",
+    "第60条",
+    "第61条",
+    "第63条",
+    "第64条",
+    "第65条",
+    "第66条",
+    "第67条",
+    "第69条",
+    "第70条",
+    "第71条",
+    "第72条",
+    "第73条",
+    "第74条",
+    "第75条",
+    "第76条",
+    "第77条",
+    "第80条",
+    "第81条",
+    "第82条",
+    "第83条",
+    "第84条",
+    "第85条",
+    "第86条",
+    "第87条",
+    "第88条",
+    "第89条"
+   ]
+  },
+  {
+   "module_id": "M02",
+   "name": "康复功能评定",
+   "target": 29,
+   "selected": 0,
+   "keypoints": []
+  },
+  {
+   "module_id": "M03",
+   "name": "运动疗法",
+   "target": 14,
+   "selected": 0,
+   "keypoints": []
+  },
+  {
+   "module_id": "M04",
+   "name": "物理因子治疗",
+   "target": 15,
+   "selected": 0,
+   "keypoints": [
+    "第15条",
+    "第43条",
+    "第44条",
+    "第62条"
+   ]
+  },
+  {
+   "module_id": "M05",
+   "name": "作业治疗与言语吞咽治疗",
+   "target": 14,
+   "selected": 0,
+   "keypoints": []
+  },
+  {
+   "module_id": "M06",
+   "name": "脑卒中与脊髓损伤康复",
+   "target": 24,
+   "selected": 0,
+   "keypoints": []
+  },
+  {
+   "module_id": "M07",
+   "name": "骨折、关节置换与颈肩腰腿痛",
+   "target": 22,
+   "selected": 0,
+   "keypoints": [
+    "第25条",
+    "第68条",
+    "第78条",
+    "第79条"
+   ]
+  },
+  {
+   "module_id": "M08",
+   "name": "心肺康复、代谢病与儿童康复",
+   "target": 15,
+   "selected": 0,
+   "keypoints": []
+  }
+ ],
+ "selected": [],
+ "search_log": [
+  {
+   "module": "M01",
+   "keypoint": "第1条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第2条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第3条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第4条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第5条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第6条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第7条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第8条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第9条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第10条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第11条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第12条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第13条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第14条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第16条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第17条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第18条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第19条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第20条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第21条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第22条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第23条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第24条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第26条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第27条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第28条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第29条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第30条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第31条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第32条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第33条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第34条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第35条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第36条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第37条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第38条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第39条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第40条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第41条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第42条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第45条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第46条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第47条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第48条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第49条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第50条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第51条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第52条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第53条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第54条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第55条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第56条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第57条",
+   "queries": 4,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第58条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第59条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第60条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第61条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第63条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第64条",
+   "queries": 4,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第65条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第66条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第67条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第69条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第70条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第71条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第72条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第73条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第74条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第75条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第76条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第77条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第80条",
+   "queries": 4,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第81条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第82条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第83条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第84条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第85条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第86条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第87条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第88条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第89条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M02",
+   "keypoint": "",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M03",
+   "keypoint": "",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M04",
+   "keypoint": "第15条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M04",
+   "keypoint": "第43条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M04",
+   "keypoint": "第44条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M04",
+   "keypoint": "第62条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M05",
+   "keypoint": "",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M06",
+   "keypoint": "",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M07",
+   "keypoint": "第25条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M07",
+   "keypoint": "第68条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M07",
+   "keypoint": "第78条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M07",
+   "keypoint": "第79条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M08",
+   "keypoint": "",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第1条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第2条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第3条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第4条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第5条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第6条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第7条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第8条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第9条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第10条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第11条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第12条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第13条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第14条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第16条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第17条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第18条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第19条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第20条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第21条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第22条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第23条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第24条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第26条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第27条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第28条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第29条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第30条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第31条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第32条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第33条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第34条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第35条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第36条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第37条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第38条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第39条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第40条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第41条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第42条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第45条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第46条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第47条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第48条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第49条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第50条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第51条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第52条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第53条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第54条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第55条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第56条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第57条",
+   "queries": 4,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第58条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第59条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第60条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第61条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第63条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第64条",
+   "queries": 4,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第65条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第66条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第67条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第69条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第70条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第71条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第72条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第73条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第74条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第75条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第76条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第77条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第80条",
+   "queries": 4,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第81条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第82条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第83条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第84条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第85条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第86条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第87条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第88条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M01",
+   "keypoint": "第89条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M02",
+   "keypoint": "",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M03",
+   "keypoint": "",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M04",
+   "keypoint": "第15条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M04",
+   "keypoint": "第43条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M04",
+   "keypoint": "第44条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M04",
+   "keypoint": "第62条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M05",
+   "keypoint": "",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M06",
+   "keypoint": "",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M07",
+   "keypoint": "第25条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M07",
+   "keypoint": "第68条",
+   "queries": 1,
+   "hits": 0
+  },
+  {
+   "module": "M07",
+   "keypoint": "第78条",
+   "queries": 3,
+   "hits": 0
+  },
+  {
+   "module": "M07",
+   "keypoint": "第79条",
+   "queries": 2,
+   "hits": 0
+  },
+  {
+   "module": "M08",
+   "keypoint": "",
+   "queries": 1,
+   "hits": 0
+  }
+ ]
+}

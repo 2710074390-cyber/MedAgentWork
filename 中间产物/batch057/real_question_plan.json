@@ -1,0 +1,604 @@
+{
+ "batch": "batch057",
+ "subject": "康复医学",
+ "target": 300,
+ "keypoints_file": "输入素材/康复医学/康复医学_教师重点_锚定清单_20261229.md",
+ "blueprint_file": "中间产物/batch057/出题蓝图_batch057.md",
+ "quotas": {
+  "kaoyan": 60,
+  "zhiyi": 60
+ },
+ "quota_policy": {
+  "family": "kaoyan / zhiyi",
+  "zhiyi_tiers": [
+   "zhiyi_pdf（历年真题 PDF）",
+   "zhiyi（CMExam 题库补位）"
+  ],
+  "shortfall": "reduced=按可用量减量；cancelled=无候选取消配额；deferred=候选存在但人类专属核验未完成（HC-28）；均由原创补齐，禁止无关题凑数"
+ },
+ "counts": {
+  "selected": 13,
+  "kaoyan": 4,
+  "zhiyi": 9,
+  "zhiyi_pdf": 6,
+  "zhiyi_cmexam": 3,
+  "remaining_slots": 287
+ },
+ "quota_status": {
+  "kaoyan": {
+   "requested": 60,
+   "selected": 4,
+   "available": 4,
+   "effective_quota": 4,
+   "status": "reduced",
+   "reason": "candidates_exhausted",
+   "ratio_of_target": 0.0133
+  },
+  "zhiyi": {
+   "requested": 60,
+   "selected": 9,
+   "available": 9,
+   "effective_quota": 9,
+   "status": "reduced",
+   "reason": "candidates_exhausted",
+   "ratio_of_target": 0.03
+  }
+ },
+ "tier_status": {
+  "pdf": {
+   "selected": 6,
+   "available": 9,
+   "requested": 60,
+   "role": "primary"
+  },
+  "cmexam": {
+   "selected": 3,
+   "role": "fallback"
+  }
+ },
+ "keypoint_coverage": {
+  "total": 89,
+  "covered_by_plan": 89,
+  "uncovered": []
+ },
+ "modules": [
+  {
+   "module_id": "M01",
+   "name": "康复医学概论与ICF",
+   "target": 34,
+   "selected": 0,
+   "keypoints": []
+  },
+  {
+   "module_id": "M02",
+   "name": "康复功能评定",
+   "target": 61,
+   "selected": 3,
+   "keypoints": []
+  },
+  {
+   "module_id": "M03",
+   "name": "运动疗法",
+   "target": 27,
+   "selected": 0,
+   "keypoints": []
+  },
+  {
+   "module_id": "M04",
+   "name": "物理因子治疗",
+   "target": 30,
+   "selected": 0,
+   "keypoints": []
+  },
+  {
+   "module_id": "M05",
+   "name": "作业治疗与言语吞咽治疗",
+   "target": 27,
+   "selected": 0,
+   "keypoints": []
+  },
+  {
+   "module_id": "M06",
+   "name": "脑卒中与脊髓损伤康复",
+   "target": 47,
+   "selected": 0,
+   "keypoints": []
+  },
+  {
+   "module_id": "M07",
+   "name": "骨折、关节置换与颈肩腰腿痛",
+   "target": 44,
+   "selected": 10,
+   "keypoints": []
+  },
+  {
+   "module_id": "M08",
+   "name": "心肺康复、代谢病与儿童康复",
+   "target": 30,
+   "selected": 0,
+   "keypoints": []
+  }
+ ],
+ "selected": [
+  {
+   "item_id": "ZP-2013-4-2-1",
+   "source": "zhiyi_pdf",
+   "family": "zhiyi",
+   "tier": "pdf",
+   "source_id": "2013年临床执业医师考试_第四单元_真题及答案#4-2",
+   "exam": "执业医师",
+   "year": 2013,
+   "question_no": 2,
+   "subject": "神经病学",
+   "module": "M02",
+   "module_name": "康复功能评定",
+   "keypoint_refs": [
+    "第21条"
+   ],
+   "stem": "上运动神经元瘫痪的体征是（）。",
+   "options": [
+    "腱反射消失",
+    "浅反射活跃",
+    "肌张力降低",
+    "肌肉萎缩明显",
+    "病理征阳性"
+   ],
+   "answer": "E",
+   "explanation": "上运动神经元瘫痪的体征为：瘫痪肌肉张力增高、腱反射亢进、浅反射消失、病理征阳性及肌肉不萎缩。",
+   "question_type": "A1",
+   "answer_confidence": "high",
+   "license": "public_noncommercial",
+   "license_note": "执业医师历年真题（扫描册 OCR）；用户声明仅非商业个人刷题使用",
+   "mode": "原题",
+   "score": 8.5,
+   "matched_queries": [
+    "上运动神经元瘫痪体征与痉挛鉴别"
+   ]
+  },
+  {
+   "item_id": "ZP-2023-0-7-6",
+   "source": "zhiyi_pdf",
+   "family": "zhiyi",
+   "tier": "pdf",
+   "source_id": "2023年全国执业医师考试真题及答案#0-7",
+   "exam": "执业医师",
+   "year": 2023,
+   "question_no": 7,
+   "subject": "未分类",
+   "module": "M02",
+   "module_name": "康复功能评定",
+   "keypoint_refs": [
+    "第24条"
+   ],
+   "stem": "深感觉障碍，以下那种情况容易发生跌倒",
+   "options": [
+    "双手平举上肢平抬",
+    "闭目",
+    "单抬腿",
+    "转颈",
+    "屈膝"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "question_type": "A1",
+   "answer_confidence": "high",
+   "license": "public_noncommercial",
+   "license_note": "执业医师历年真题（扫描册 OCR）；用户声明仅非商业个人刷题使用",
+   "mode": "原题",
+   "score": 8.5,
+   "matched_queries": [
+    "平衡维持三大感觉系统与视觉代偿"
+   ]
+  },
+  {
+   "item_id": "ZP-2021-4-75-385",
+   "source": "zhiyi_pdf",
+   "family": "zhiyi",
+   "tier": "pdf",
+   "source_id": "2021年临床执业医师考试真题及答案#4-75",
+   "exam": "执业医师",
+   "year": 2021,
+   "question_no": 75,
+   "subject": "未分类",
+   "module": "M02",
+   "module_name": "康复功能评定",
+   "keypoint_refs": [
+    "第12条"
+   ],
+   "stem": "女，16岁。右下肢经常打软，有时跪倒，已12年，近1个月来右下肢无力加重。检查：右股四头肌稍有收缩，左侧卧位，不能引起伸膝活动。此股四头肌的肌力应为",
+   "options": [
+    "0级",
+    "1 级",
+    "2级",
+    "3级",
+    "4级"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "question_type": "A2",
+   "answer_confidence": "high",
+   "license": "public_noncommercial",
+   "license_note": "执业医师历年真题（扫描册 OCR）；用户声明仅非商业个人刷题使用",
+   "mode": "原题",
+   "score": 8.5,
+   "matched_queries": [
+    "徒手肌力检查一二级判定"
+   ]
+  },
+  {
+   "item_id": "KY-GS-1999-076",
+   "source": "kaoyan",
+   "family": "kaoyan",
+   "tier": "kaoyan",
+   "source_id": "GS-1999-076",
+   "exam": "306西综",
+   "year": 1999,
+   "question_no": 76,
+   "subject": "外科学",
+   "module": "M07",
+   "module_name": "骨折、关节置换与颈肩腰腿痛",
+   "keypoint_refs": [
+    "第68条"
+   ],
+   "stem": "骨折临床愈合的标准,下列哪项不正确?",
+   "options": [
+    "局部无压痛",
+    "局部无纵向叩击痛",
+    "局部无反常活动",
+    "局部无畸形",
+    "X 线片示骨折线模糊,并有连续性骨痂通过"
+   ],
+   "answer": "D",
+   "explanation": "骨折临床愈合的标准中,无 D 项(局部无畸形)。局部如有畸形,也称骨折愈合,只不过这种愈合为畸形愈合。A、B、C、E 均为骨折临床愈合标准。",
+   "question_type": "A1",
+   "answer_confidence": "high",
+   "license": "public_noncommercial",
+   "license_note": "考研真题；用户声明仅非商业个人刷题使用",
+   "mode": "原题",
+   "score": 8.5,
+   "matched_queries": [
+    "骨折临床愈合判定标准"
+   ]
+  },
+  {
+   "item_id": "ZP-2007-2-79-78",
+   "source": "zhiyi_pdf",
+   "family": "zhiyi",
+   "tier": "pdf",
+   "source_id": "2007年临床执业医师考试_第二单元_真题及答案#2-79",
+   "exam": "执业医师",
+   "year": 2007,
+   "question_no": 79,
+   "subject": "耳鼻咽喉头颈外科学",
+   "module": "M07",
+   "module_name": "骨折、关节置换与颈肩腰腿痛",
+   "keypoint_refs": [
+    "第70条"
+   ],
+   "stem": "椎动脉型颈椎病最突出的症状是（）。",
+   "options": [
+    "恶心",
+    "猝倒",
+    "头痛，头晕",
+    "视物不清",
+    "耳鸣，耳聋"
+   ],
+   "answer": "B",
+   "explanation": "椎动脉型颈椎病是因为椎动脉受压迫或刺激而引起供血不足所产生的一系列症状。最常见的是头痛、眩晕和视觉障碍等，猝倒是本型特有的症状。有的在眩晕剧烈或颈部活动时发生，病人可突然感到四肢麻木、软弱无力而跌倒，但神志清楚，多能自己起来。",
+   "question_type": "A1",
+   "answer_confidence": "high",
+   "license": "public_noncommercial",
+   "license_note": "执业医师历年真题（扫描册 OCR）；用户声明仅非商业个人刷题使用",
+   "mode": "原题",
+   "score": 8.5,
+   "matched_queries": [
+    "椎动脉型颈椎病典型症状"
+   ]
+  },
+  {
+   "item_id": "ZY-T-3346",
+   "source": "zhiyi",
+   "family": "zhiyi",
+   "tier": "cmexam",
+   "source_id": "CMExam-test-3346",
+   "exam": "执业医师",
+   "year": null,
+   "question_no": null,
+   "subject": "外科学",
+   "module": "M07",
+   "module_name": "骨折、关节置换与颈肩腰腿痛",
+   "keypoint_refs": [
+    "第79条"
+   ],
+   "stem": "软组织挫伤早期正确的处理是",
+   "options": [
+    "应用镇痛药",
+    "热敷",
+    "冷敷",
+    "局部使用抗生素",
+    "理疗"
+   ],
+   "answer": "C",
+   "explanation": "软组织挫伤系指皮肤以下骨骼之外的肌肉、韧带、筋膜、肌腱、滑膜、脂肪、关节囊等组织的不同情况的损伤。在受伤24小时内（早期）宜冷敷（C对），冷敷可促使毛细血管收缩、减少局部血肿和减轻疼痛。1～2天后改用热敷（B错），热敷可加速伤处周围淤血的消散吸收。应用镇痛药（A错）、局部使用抗生素（D错）、理疗（E错）为中后期治疗措施。",
+   "question_type": "A1",
+   "answer_confidence": "high",
+   "license": "public_noncommercial",
+   "license_note": "CMExam 学术数据集；用户声明仅非商业个人刷题使用",
+   "mode": "原题",
+   "score": 8.5,
+   "matched_queries": [
+    "软组织挫伤早期冷疗处理"
+   ]
+  },
+  {
+   "item_id": "ZY-T-1289",
+   "source": "zhiyi",
+   "family": "zhiyi",
+   "tier": "cmexam",
+   "source_id": "CMExam-test-1289",
+   "exam": "执业医师",
+   "year": null,
+   "question_no": null,
+   "subject": "外科学",
+   "module": "M07",
+   "module_name": "骨折、关节置换与颈肩腰腿痛",
+   "keypoint_refs": [
+    "第68条"
+   ],
+   "stem": "骨折血肿机化演进期一般需要",
+   "options": [
+    "3天",
+    "5天",
+    "1周",
+    "2周",
+    "3周"
+   ],
+   "answer": "D",
+   "explanation": "骨折愈合过程中血肿机化演进期一般约需2周（D对ABCE错），原始骨痂形成期一般约需12～24周，骨痂改造塑形期约需1～2年。",
+   "question_type": "A1",
+   "answer_confidence": "high",
+   "license": "public_noncommercial",
+   "license_note": "CMExam 学术数据集；用户声明仅非商业个人刷题使用",
+   "mode": "原题",
+   "score": 8.5,
+   "matched_queries": [
+    "骨折三期愈合时间进程"
+   ]
+  },
+  {
+   "item_id": "ZP-2007-4-7-6",
+   "source": "zhiyi_pdf",
+   "family": "zhiyi",
+   "tier": "pdf",
+   "source_id": "2007年临床执业医师考试_第四单元_真题及答案#4-7",
+   "exam": "执业医师",
+   "year": 2007,
+   "question_no": 7,
+   "subject": "未分类",
+   "module": "M07",
+   "module_name": "骨折、关节置换与颈肩腰腿痛",
+   "keypoint_refs": [
+    "第74条"
+   ],
+   "stem": "腰椎间盘突出症体征错误的是（）。",
+   "options": [
+    "腰椎侧突具有辅助诊断价值",
+    "几乎全部患者有不同程度的腰部活动受限",
+    "大多数患者在病变间隙的棘突间有压痛",
+    "大多数患者有肌力下降",
+    "直腿抬高试验及加强试验多为阴性"
+   ],
+   "answer": "E",
+   "explanation": "腰椎间盘突出症患者直腿抬高试验及加强试验多为阳性。",
+   "question_type": "A1",
+   "answer_confidence": "high",
+   "license": "public_noncommercial",
+   "license_note": "执业医师历年真题（扫描册 OCR）；用户声明仅非商业个人刷题使用",
+   "mode": "原题",
+   "score": 8.5,
+   "matched_queries": [
+    "腰椎间盘突出症典型体征"
+   ]
+  },
+  {
+   "item_id": "ZY-T-589",
+   "source": "zhiyi",
+   "family": "zhiyi",
+   "tier": "cmexam",
+   "source_id": "CMExam-test-589",
+   "exam": "执业医师",
+   "year": null,
+   "question_no": null,
+   "subject": "外科学",
+   "module": "M07",
+   "module_name": "骨折、关节置换与颈肩腰腿痛",
+   "keypoint_refs": [
+    "第74条"
+   ],
+   "stem": "40岁男性，腰痛伴右下肢放射痛2月，反复发作，与劳累有关，咳嗽，用力排便时可加重疼痛。查体右直腿抬高试验40°阳性，加强试验阳性，X线片示：L4～5椎间隙变窄。其最可能的诊断为",
+   "options": [
+    "急性腰扭伤",
+    "腰3横突综合征",
+    "腰椎管狭窄症",
+    "腰椎间盘突出症",
+    "梨状肌综合征"
+   ],
+   "answer": "D",
+   "explanation": "患者为中年男性，腰痛伴右下肢放射痛，咳嗽、用力排便时可加重疼痛（腰椎间盘突出症典型表现），右直腿抬高试验40°阳性、加强试验阳性（腰椎间盘突出症重要体征），X线片示L4～5椎间隙变窄（提示腰椎间盘退行性变），结合患者症状、体征和影像学表现，其最可能的诊断为腰椎间盘突出症（D对）。急性腰扭伤（A错）常有外伤史，直腿抬高试验阳性，但加强实验为阴性。腰3横突综合征（P734）（B错）主要表现为腰痛，无神经受累体征（即无下肢放射痛表现）。腰椎管狭窄症（P734）（C错）多以下腰痛、马尾神经或腰神经受压症状为主要表现，以神经源性间歇性跛行为主要特点。梨状肌综合征（P734）（E错）主要表现为臀部和下肢疼痛，症状的出现和加重常与活动有关，休息可明显缓解，可有直腿抬高试验阳性，但无椎间隙狭窄表现。",
+   "question_type": "A2",
+   "answer_confidence": "high",
+   "license": "public_noncommercial",
+   "license_note": "CMExam 学术数据集；用户声明仅非商业个人刷题使用",
+   "mode": "原题",
+   "score": 8.5,
+   "matched_queries": [
+    "腰椎间盘突出症临床表现与直腿抬高试验"
+   ]
+  },
+  {
+   "item_id": "ZP-2017-1-54-47",
+   "source": "zhiyi_pdf",
+   "family": "zhiyi",
+   "tier": "pdf",
+   "source_id": "2017年临床执业医师考试真题及答案#1-54",
+   "exam": "执业医师",
+   "year": 2017,
+   "question_no": 54,
+   "subject": "诊断学",
+   "module": "M07",
+   "module_name": "骨折、关节置换与颈肩腰腿痛",
+   "keypoint_refs": [
+    "第73条"
+   ],
+   "stem": "男，50岁。无明显诱因出现左肩，上臂，前臂外侧放射痛3个月、既往体键。查体：T36.6℃，P82次/分，BP110/60mmHg，双肺呼吸音清，未闻及干湿性啰音，心律齐，未闻及杂音，腹软，无压痛，未触及包块，肩关节活动正常，上肢感觉及肌力均正常。Eaton试验和Spurling试验阳性。首先考虑的诊断是",
+   "options": [
+    "冈上肌腱炎",
+    "肩峰撞击综合征",
+    "肩袖损伤",
+    "神经根型颈椎病",
+    "粘连性肩关节囊炎"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "question_type": "A2",
+   "answer_confidence": "high",
+   "license": "public_noncommercial",
+   "license_note": "执业医师历年真题（扫描册 OCR）；用户声明仅非商业个人刷题使用",
+   "mode": "原题",
+   "score": 8.5,
+   "matched_queries": [
+    "神经根型颈椎病与肩关节病鉴别"
+   ]
+  },
+  {
+   "item_id": "KY-GS-1997-157-s4",
+   "source": "kaoyan",
+   "family": "kaoyan",
+   "tier": "kaoyan",
+   "source_id": "GS-1997-157-s4",
+   "exam": "306西综",
+   "year": 1997,
+   "question_no": 157,
+   "subject": "未分类",
+   "module": "M07",
+   "module_name": "骨折、关节置换与颈肩腰腿痛",
+   "keypoint_refs": [
+    "第76条"
+   ],
+   "stem": "关于肩周炎,下列哪些项不对?",
+   "options": [
+    "好发生于重体力劳动者,男性多于女性",
+    "系肩周肌、肌腱、滑囊和关节囊的慢性损伤性炎症",
+    "以活动时疼痛、功能受限为临床特点",
+    "本病能自愈,一般需一年左右,即使不进行治疗和功能锻炼,亦不遗留任何功能障碍"
+   ],
+   "answer": "AD",
+   "explanation": "",
+   "question_type": "X",
+   "answer_confidence": "high",
+   "license": "public_noncommercial",
+   "license_note": "考研真题；用户声明仅非商业个人刷题使用",
+   "mode": "原题",
+   "score": 8.5,
+   "matched_queries": [
+    "肩周炎好发特点与自限性"
+   ]
+  },
+  {
+   "item_id": "KY-GS-2013-179",
+   "source": "kaoyan",
+   "family": "kaoyan",
+   "tier": "kaoyan",
+   "source_id": "GS-2013-179",
+   "exam": "306西综",
+   "year": 2013,
+   "question_no": 179,
+   "subject": "未分类",
+   "module": "M07",
+   "module_name": "骨折、关节置换与颈肩腰腿痛",
+   "keypoint_refs": [
+    "第71条"
+   ],
+   "stem": "腰椎间盘突出致骶 1 神经根受压时,所表现出的症状有",
+   "options": [
+    "外踝附近及足外侧痛、触觉减退",
+    "踝及伸踇肌力下降",
+    "踝反射减弱或消失",
+    "直腿抬高试验及加强试验阳性"
+   ],
+   "answer": "ACD",
+   "explanation": "①腰椎间盘突出导致骶1神经根受压时,外踝附近及足外侧痛、触觉减退,趾及足跖屈力减弱,踝反射减弱或消失。直腿抬高试验及加强试验阳性为腰椎间盘突出的常见体征。②伸踇肌力下降,为腰5受累的表现(B错)。",
+   "question_type": "X",
+   "answer_confidence": "high",
+   "license": "public_noncommercial",
+   "license_note": "考研真题；用户声明仅非商业个人刷题使用",
+   "mode": "原题",
+   "score": 8.5,
+   "matched_queries": [
+    "腰椎间盘突出骶1神经根受压表现"
+   ]
+  },
+  {
+   "item_id": "KY-GS-2020-165",
+   "source": "kaoyan",
+   "family": "kaoyan",
+   "tier": "kaoyan",
+   "source_id": "GS-2020-165",
+   "exam": "306西综",
+   "year": 2020,
+   "question_no": 165,
+   "subject": "外科学",
+   "module": "M07",
+   "module_name": "骨折、关节置换与颈肩腰腿痛",
+   "keypoint_refs": [
+    "第72条"
+   ],
+   "stem": "关于粘连性肩关节囊炎,正确的描述有",
+   "options": [
+    "最主要的激发因素是肩部急性挫伤",
+    "肩盂肱关节囊粘连、僵硬，致肩关节痛和活动受限",
+    "颈椎病可诱发本病",
+    "本病有自限性"
+   ],
+   "answer": "BCD",
+   "explanation": "①粘连性肩关节囊炎多发生于50岁左右的人,软组织退行性变,对各种外力的承受能力减弱是基本病因;长期过度活动、姿势不良等所产生的慢性损伤是主要的激发因素。肩部急性挫伤是本病的病因之一,但不是主要激发因素(A错)。②粘连性肩关节囊炎可有肩盂肱关节囊炎性粘连、僵硬,导致肩关节周围疼痛和关节活动受限,尤其以外展外旋和内旋后伸活动受限为主。③颈椎病发生的肩部牵涉痛,因原发病长期不愈使肩部肌持续性痉挛、缺血而形成炎性病灶,可转变为真正的粘连性肩关节囊炎。④粘连性肩关节囊炎为自限性疾病,一般可在6\\~24个月自愈,但部分病人不能恢复到正常功能水平。",
+   "question_type": "X",
+   "answer_confidence": "high",
+   "license": "public_noncommercial",
+   "license_note": "考研真题；用户声明仅非商业个人刷题使用",
+   "mode": "原题",
+   "score": 8.5,
+   "matched_queries": [
+    "粘连性肩关节囊炎病因与临床特征"
+   ]
+  }
+ ],
+ "search_log": {
+  "official_cli_runs": [
+   {
+    "cmd": "python scripts/real_question_cli.py plan --subject 康复医学 --target 300 ...",
+    "out": "中间产物/batch057/real_question_plan_strict_subject.json",
+    "result": "三库 subject 字段无「康复医学」精确标签（检索器按 subject 精确过滤），严格标签检索候选为 0。"
+   },
+   {
+    "cmd": "python scripts/real_question_cli.py plan --subject '' --index-dir 中间产物/batch057/rq_subindex ...",
+    "out": "中间产物/batch057/real_question_plan_raw.json",
+    "result": "原样未改行的康复关键词候选子库官方检索返回 72 条 selected（含 OCR 拼接串题、缺共用题干指代与部分边缘相关题）。"
+   }
+  ],
+  "curation_process": {
+   "clean_probe_pool": 374,
+   "screening_rules": [
+    "仅取 answer_confidence 为 high/medium 且 selectable=True 的记录；",
+    "剔除题干串接其他题目/共用题干尾巴/裸字母残留/未闭合OCR残尾（如「（0。」「（」「（)。)」）的条目；",
+    "剔除题干依赖前文「该患者」而无自含病例背景的残缺题，以及同题多版本近重复只留最干净印刷版；",
+    "按 HC-4b 原题一字不改前提用官方 validate 规则实测：剔除 4 选项 A1/A2（触发 R5 必须有5个选项）与正确项长度比>2.0（触发 R2）的真题；",
+    "逐题核对官方答案与自身解析一致性，剔除源答案字母错误或与解析矛盾题（如 GS-2014-089、GS-2017-165 等）以及骨疝等OCR错字题；",
+    "只保留直接命中本批 89 条锚点考点的真原题（腰突/椎动脉与神经根型颈椎/肩周炎与粘连肩/软组织冷疗/骨折愈合分期/MMT/深感觉/上运动神经元/糖尿病足与步态/肺COPD相关考点），绝不用无关内外科题凑 20% 比例。"
+   ],
+   "final_usable_kaoyan": 4,
+   "final_usable_zhiyi": 9,
+   "note": "用户授权「比例由你决定，若能找到则可掺杂其中，不够则使用原创补全」；按 HC-22 reduced 减量语义由原创补齐 287 题。"
+  }
+ }
+}

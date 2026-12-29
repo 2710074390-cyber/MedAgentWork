@@ -1,0 +1,227 @@
+{
+  "schema_version": "1.0",
+  "batch": "batch057",
+  "created_at": "2026-12-30T00:45:48",
+  "head": "sha256:815258feee7860da9d2e40508bf2483a4bc591d922faa20f9057703ff0fc068e",
+  "stamps": [
+    {
+      "seq": 1,
+      "stage": "a2",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-12-30T00:45:48",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "中间产物/batch057/ALL_questions.json",
+          "sha256": "ea342620cc8373f492a7543b8df116a39d469df6655e14a007a72422b462dc04",
+          "bytes": 2153404
+        }
+      ],
+      "gate_reports": [
+        {
+          "path": "reports/validate/validate_options_report_batch057.json",
+          "sha256": "6f6c5e6bbbdf3801e9e10cb989163f348029726f3b64b602859da15dc24ff201"
+        }
+      ],
+      "gates": [
+        "GATE-A2"
+      ],
+      "note": null,
+      "chain_prev": null,
+      "hash": "sha256:3572d656320e76e0859730d76e22d278ccfe46f60f7f43c124dca95e3a67a6f7"
+    },
+    {
+      "seq": 2,
+      "stage": "a3",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-12-30T00:47:12",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "质检报告/batch057/A3_质检报告.json",
+          "sha256": "515ce926563060c95d2a415e65d83de080775e50aded4996b64f5245fba53f0e",
+          "bytes": 10374
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "SHAPE-BLOOM",
+        "GATE-A3"
+      ],
+      "note": null,
+      "chain_prev": "sha256:3572d656320e76e0859730d76e22d278ccfe46f60f7f43c124dca95e3a67a6f7",
+      "hash": "sha256:91c5c00e8e842a0a5d493cde14dbbbd82adcecdf920021f247d0ff621965613b"
+    },
+    {
+      "seq": 3,
+      "stage": "a4",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-12-30T00:47:49",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch057/ALL_questions_FIXED.json",
+          "sha256": "82be540f987d4871c78201b8ddb04a30c84bd35dc1033d3c72c4f06547557a82",
+          "bytes": 2180120
+        },
+        {
+          "path": "最终产物/batch057/ALL_questions_FIXED.md",
+          "sha256": "013a5ca4d04bf3de82892e19adfb57e6d5413e2d3b0982e44efbdb2e77fffc99",
+          "bytes": 662587
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "SHAPE-SYNCED",
+        "GATE-A4-PATCH",
+        "GATE-A4",
+        "GATE-A4-CONFORM"
+      ],
+      "note": null,
+      "chain_prev": "sha256:91c5c00e8e842a0a5d493cde14dbbbd82adcecdf920021f247d0ff621965613b",
+      "hash": "sha256:63927d3404b44ce80e108e921bc613a59e58759bb4fe0324a3b16222f7bf7c77"
+    },
+    {
+      "seq": 4,
+      "stage": "lv",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-12-30T00:48:00",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch057/ALL_questions_FIXED.json",
+          "sha256": "82be540f987d4871c78201b8ddb04a30c84bd35dc1033d3c72c4f06547557a82",
+          "bytes": 2180120
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "GATE-LV",
+        "GATE-LV"
+      ],
+      "note": null,
+      "chain_prev": "sha256:63927d3404b44ce80e108e921bc613a59e58759bb4fe0324a3b16222f7bf7c77",
+      "hash": "sha256:f7466763beb62aeb54d3079bbfcd618682f6bc0ace4cead06299438ed1b0464f"
+    },
+    {
+      "seq": 5,
+      "stage": "a5",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-12-30T01:04:26",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch057/康复医学教师重点版_主复习资料.md",
+          "sha256": "86f838dc2e32c79259d9bbdcaee39884eaa564d74efe68ae533b1ea41c4f9aaa",
+          "bytes": 496947
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "CHAIN-lv",
+        "GATE-A5-KP",
+        "GATE-A5-DETAIL"
+      ],
+      "note": null,
+      "chain_prev": "sha256:f7466763beb62aeb54d3079bbfcd618682f6bc0ace4cead06299438ed1b0464f",
+      "hash": "sha256:aa8a40464cffad0607dcdf421dd2880b14901c554bb5f2334088c08d0d7b9468"
+    },
+    {
+      "seq": 6,
+      "stage": "final",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-12-30T01:08:43",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch057/ALL_questions_FIXED.json",
+          "sha256": "82be540f987d4871c78201b8ddb04a30c84bd35dc1033d3c72c4f06547557a82",
+          "bytes": 2180120
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "CHAIN-lv",
+        "CHAIN-a5",
+        "GATE-REALQ",
+        "GATE-FINAL"
+      ],
+      "note": null,
+      "chain_prev": "sha256:aa8a40464cffad0607dcdf421dd2880b14901c554bb5f2334088c08d0d7b9468",
+      "hash": "sha256:f87108b9aa487fb8a0b0734d41740ecf06229c25f5d06c2a5043265c7516dc33"
+    },
+    {
+      "seq": 7,
+      "stage": "a5",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-12-30T01:10:26",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch057/康复医学教师重点版_主复习资料.md",
+          "sha256": "532333397739fc5ed2fa8af7c0044133423a2f2f6439f01ca6ce88f3350dac58",
+          "bytes": 497238
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "CHAIN-lv",
+        "GATE-A5-KP",
+        "GATE-A5-DETAIL"
+      ],
+      "note": null,
+      "chain_prev": "sha256:f87108b9aa487fb8a0b0734d41740ecf06229c25f5d06c2a5043265c7516dc33",
+      "hash": "sha256:77e7e0c85b66dc604cf3ae2abee0233df39d83e39c4fdf510f57969a4eac3047"
+    },
+    {
+      "seq": 8,
+      "stage": "final",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-12-30T01:11:04",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch057/ALL_questions_FIXED.json",
+          "sha256": "82be540f987d4871c78201b8ddb04a30c84bd35dc1033d3c72c4f06547557a82",
+          "bytes": 2180120
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "CHAIN-lv",
+        "CHAIN-a5",
+        "GATE-REALQ",
+        "GATE-FINAL"
+      ],
+      "note": null,
+      "chain_prev": "sha256:77e7e0c85b66dc604cf3ae2abee0233df39d83e39c4fdf510f57969a4eac3047",
+      "hash": "sha256:815258feee7860da9d2e40508bf2483a4bc591d922faa20f9057703ff0fc068e"
+    }
+  ]
+}
