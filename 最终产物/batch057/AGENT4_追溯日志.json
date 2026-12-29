@@ -1,0 +1,1073 @@
+{
+  "report_metadata": {
+    "batch_id": "batch057",
+    "stage": "A4",
+    "source_file": "最终产物/batch057/ALL_questions_FIXED.json",
+    "source_sha256": "82be540f987d4871c78201b8ddb04a30c84bd35dc1033d3c72c4f06547557a82",
+    "a2_input_file": "中间产物/batch057/ALL_questions.json",
+    "a2_input_sha256": "ea342620cc8373f492a7543b8df116a39d469df6655e14a007a72422b462dc04",
+    "a3_report_file": "质检报告/batch057/A3_质检报告.json",
+    "a3_report_sha256": "515ce926563060c95d2a415e65d83de080775e50aded4996b64f5245fba53f0e",
+    "generated_at": "2026-12-30T00:47:45",
+    "agent": "MedFix",
+    "prompt_version": "MedFix_current_prompt"
+  },
+  "source_file_synced": true,
+  "noop": false,
+  "fixed_count": 81,
+  "patch_integrity": {
+    "result": "PASS",
+    "counts": {
+      "added": 0,
+      "removed": 0,
+      "unchanged": 219,
+      "changed": 81,
+      "items_patched": 81,
+      "immutable_violations": 0,
+      "option_padding_items": 0,
+      "option_padding_boilerplate": 0,
+      "undeclared_changes": 0,
+      "unclassified_fields": 0
+    },
+    "immutable_violations": 0,
+    "unclassified_fields": 0
+  },
+  "patches": [
+    {
+      "id": "batch057-Q001",
+      "question_id": "batch057-Q001",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q002",
+      "question_id": "batch057-Q002",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q004",
+      "question_id": "batch057-Q004",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q005",
+      "question_id": "batch057-Q005",
+      "changed_fields": [
+        "explanation",
+        "learning_value"
+      ],
+      "fix_reason": "补充 key_takeaway 适用条件边界说明并同步总解析",
+      "matched_a3_issues": [
+        "D4_KEYTAKEAWAY_ACTIONABILITY"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q006",
+      "question_id": "batch057-Q006",
+      "changed_fields": [
+        "explanation",
+        "learning_value"
+      ],
+      "fix_reason": "补充 key_takeaway 适用条件边界说明并同步总解析",
+      "matched_a3_issues": [
+        "D4_KEYTAKEAWAY_ACTIONABILITY"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q007",
+      "question_id": "batch057-Q007",
+      "changed_fields": [
+        "explanation",
+        "learning_value"
+      ],
+      "fix_reason": "补充 key_takeaway 适用条件边界说明并同步总解析",
+      "matched_a3_issues": [
+        "D4_KEYTAKEAWAY_ACTIONABILITY"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q008",
+      "question_id": "batch057-Q008",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q009",
+      "question_id": "batch057-Q009",
+      "changed_fields": [
+        "explanation",
+        "learning_value"
+      ],
+      "fix_reason": "补充 key_takeaway 适用条件边界说明并同步总解析",
+      "matched_a3_issues": [
+        "D4_KEYTAKEAWAY_ACTIONABILITY"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q010",
+      "question_id": "batch057-Q010",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q011",
+      "question_id": "batch057-Q011",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q013",
+      "question_id": "batch057-Q013",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q014",
+      "question_id": "batch057-Q014",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q015",
+      "question_id": "batch057-Q015",
+      "changed_fields": [
+        "explanation",
+        "learning_value"
+      ],
+      "fix_reason": "补充 key_takeaway 适用条件边界说明并同步总解析",
+      "matched_a3_issues": [
+        "D4_KEYTAKEAWAY_ACTIONABILITY"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q016",
+      "question_id": "batch057-Q016",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q019",
+      "question_id": "batch057-Q019",
+      "changed_fields": [
+        "explanation",
+        "learning_value"
+      ],
+      "fix_reason": "补充 key_takeaway 适用条件边界说明并同步总解析",
+      "matched_a3_issues": [
+        "D4_KEYTAKEAWAY_ACTIONABILITY"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q020",
+      "question_id": "batch057-Q020",
+      "changed_fields": [
+        "explanation",
+        "learning_value"
+      ],
+      "fix_reason": "补充 key_takeaway 适用条件边界说明并同步总解析",
+      "matched_a3_issues": [
+        "D4_KEYTAKEAWAY_ACTIONABILITY"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q024",
+      "question_id": "batch057-Q024",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q026",
+      "question_id": "batch057-Q026",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q027",
+      "question_id": "batch057-Q027",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q029",
+      "question_id": "batch057-Q029",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q030",
+      "question_id": "batch057-Q030",
+      "changed_fields": [
+        "explanation",
+        "learning_value"
+      ],
+      "fix_reason": "补充 key_takeaway 适用条件边界说明并同步总解析",
+      "matched_a3_issues": [
+        "D4_KEYTAKEAWAY_ACTIONABILITY"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q031",
+      "question_id": "batch057-Q031",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q032",
+      "question_id": "batch057-Q032",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q033",
+      "question_id": "batch057-Q033",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q034",
+      "question_id": "batch057-Q034",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q036",
+      "question_id": "batch057-Q036",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q041",
+      "question_id": "batch057-Q041",
+      "changed_fields": [
+        "explanation",
+        "learning_value"
+      ],
+      "fix_reason": "补充 key_takeaway 适用条件边界说明并同步总解析",
+      "matched_a3_issues": [
+        "D4_KEYTAKEAWAY_ACTIONABILITY"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q047",
+      "question_id": "batch057-Q047",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q049",
+      "question_id": "batch057-Q049",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q050",
+      "question_id": "batch057-Q050",
+      "changed_fields": [
+        "explanation",
+        "learning_value"
+      ],
+      "fix_reason": "补充 key_takeaway 适用条件边界说明并同步总解析",
+      "matched_a3_issues": [
+        "D4_KEYTAKEAWAY_ACTIONABILITY"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q051",
+      "question_id": "batch057-Q051",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q052",
+      "question_id": "batch057-Q052",
+      "changed_fields": [
+        "explanation",
+        "learning_value"
+      ],
+      "fix_reason": "补充 key_takeaway 适用条件边界说明并同步总解析",
+      "matched_a3_issues": [
+        "D4_KEYTAKEAWAY_ACTIONABILITY"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q053",
+      "question_id": "batch057-Q053",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q054",
+      "question_id": "batch057-Q054",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q055",
+      "question_id": "batch057-Q055",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q056",
+      "question_id": "batch057-Q056",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q062",
+      "question_id": "batch057-Q062",
+      "changed_fields": [
+        "explanation",
+        "learning_value"
+      ],
+      "fix_reason": "补充 key_takeaway 适用条件边界说明并同步总解析",
+      "matched_a3_issues": [
+        "D4_KEYTAKEAWAY_ACTIONABILITY"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q064",
+      "question_id": "batch057-Q064",
+      "changed_fields": [
+        "explanation",
+        "learning_value"
+      ],
+      "fix_reason": "补充 key_takeaway 适用条件边界说明并同步总解析",
+      "matched_a3_issues": [
+        "D4_KEYTAKEAWAY_ACTIONABILITY"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q065",
+      "question_id": "batch057-Q065",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q067",
+      "question_id": "batch057-Q067",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q069",
+      "question_id": "batch057-Q069",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q070",
+      "question_id": "batch057-Q070",
+      "changed_fields": [
+        "explanation",
+        "learning_value"
+      ],
+      "fix_reason": "补充 key_takeaway 适用条件边界说明并同步总解析",
+      "matched_a3_issues": [
+        "D4_KEYTAKEAWAY_ACTIONABILITY"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q071",
+      "question_id": "batch057-Q071",
+      "changed_fields": [
+        "explanation",
+        "learning_value"
+      ],
+      "fix_reason": "补充 key_takeaway 适用条件边界说明并同步总解析",
+      "matched_a3_issues": [
+        "D4_KEYTAKEAWAY_ACTIONABILITY"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q078",
+      "question_id": "batch057-Q078",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q079",
+      "question_id": "batch057-Q079",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q080",
+      "question_id": "batch057-Q080",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q082",
+      "question_id": "batch057-Q082",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q086",
+      "question_id": "batch057-Q086",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q090",
+      "question_id": "batch057-Q090",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q092",
+      "question_id": "batch057-Q092",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q094",
+      "question_id": "batch057-Q094",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q095",
+      "question_id": "batch057-Q095",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q098",
+      "question_id": "batch057-Q098",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q100",
+      "question_id": "batch057-Q100",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q101",
+      "question_id": "batch057-Q101",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q106",
+      "question_id": "batch057-Q106",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q114",
+      "question_id": "batch057-Q114",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q118",
+      "question_id": "batch057-Q118",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q121",
+      "question_id": "batch057-Q121",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q122",
+      "question_id": "batch057-Q122",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q125",
+      "question_id": "batch057-Q125",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q127",
+      "question_id": "batch057-Q127",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q128",
+      "question_id": "batch057-Q128",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q130",
+      "question_id": "batch057-Q130",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q132",
+      "question_id": "batch057-Q132",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q133",
+      "question_id": "batch057-Q133",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q138",
+      "question_id": "batch057-Q138",
+      "changed_fields": [
+        "concepts"
+      ],
+      "fix_reason": "概念 evidence 由通用句式改写为结合本题情境与页码的具体鉴别依据",
+      "matched_a3_issues": [
+        "D24_CONCEPT_EVIDENCE_GENERIC"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q176",
+      "question_id": "batch057-Q176",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q177",
+      "question_id": "batch057-Q177",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q178",
+      "question_id": "batch057-Q178",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q179",
+      "question_id": "batch057-Q179",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q223",
+      "question_id": "batch057-Q223",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q224",
+      "question_id": "batch057-Q224",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q225",
+      "question_id": "batch057-Q225",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q226",
+      "question_id": "batch057-Q226",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q251",
+      "question_id": "batch057-Q251",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q286",
+      "question_id": "batch057-Q286",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q297",
+      "question_id": "batch057-Q297",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q298",
+      "question_id": "batch057-Q298",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q299",
+      "question_id": "batch057-Q299",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    },
+    {
+      "id": "batch057-Q300",
+      "question_id": "batch057-Q300",
+      "changed_fields": [
+        "explanation",
+        "learning_value",
+        "stem"
+      ],
+      "fix_reason": "R4 题干否定设问词加粗并补充反选作答提示",
+      "matched_a3_issues": [
+        "D23_R4_NEGATION_BOLD"
+      ],
+      "source_file_synced": true
+    }
+  ],
+  "verification": {
+    "patch_integrity_result": "PASS",
+    "allowed_fields_only": true,
+    "immutable_fields_untouched": true,
+    "md_lines": 9153,
+    "byte_identical_to_a2": false
+  }
+}

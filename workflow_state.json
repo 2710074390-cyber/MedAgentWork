@@ -1,5 +1,5 @@
 {
-  "active_batch": "batch056",
+  "active_batch": "batch057",
   "halt": {
     "active": false
   },
@@ -8395,6 +8395,340 @@
       "reason": "A2 阶段已完成全部内容与形式修复（batch056 新 200 题：180+ 干扰项扩写、18 个正确项改写、4 个题干改写；validate 500 题 0 FAIL、批次规则全 PASS、check_bank_conformance PASS、学习价值 FAIL 0），A4 复检确无补丁可打，按 no-op 交付。",
       "evidence": "最终产物/batch056/AGENT4_追溯日志.json；reports/validate/validate_options_report_batch056_A4.json；reports/validate/learning_value_batch056_final.json",
       "waived_at": "2026-12-26"
+    }
+  },
+  "batch057": {
+    "batch_id": "batch057",
+    "status": "AGENT5_DONE",
+    "created": "2026-12-29T23:37:59.641403",
+    "workflow": "Agent 2(MedGen)→Agent 3(MedQC)→Agent 4(MedFix)→Agent 5(MedReview)",
+    "item_schema_version": "2.3",
+    "evidence_binding_mode": "strict",
+    "steps": {
+      "AGENT2": {
+        "status": "COMPLETED",
+        "output": "ALL_questions.json",
+        "md5": "86c958fcf81ac508809682518e2940bb",
+        "model": "kimi-k3.2-flash",
+        "prompt_version": "MedGen_current_prompt",
+        "lineage": {
+          "prompt_sha256": "8c7a42eaaf8333ddb9791f125b153c6c18477f61ac6398e35b041802127e25a3",
+          "model_id": "kimi-k3.2-flash",
+          "config_hash": "9970c4e3d4e16aecef78ff9fa10bfabc8eec958e3ad49ae8b4cf9a51e8231d04",
+          "input_hash": "294a5bf3af9e46574c452cef92eef9551ba5f30007e6413c0620a0bb5d4d1e89",
+          "artifact_sha256": "ea342620cc8373f492a7543b8df116a39d469df6655e14a007a72422b462dc04"
+        }
+      },
+      "AGENT3": {
+        "status": "COMPLETED",
+        "output": "A3_质检报告.json",
+        "md5": "34703c943d429144ba0112e10cc1a9c6",
+        "model": "kimi-k3.2-flash",
+        "prompt_version": "MedQC_current_prompt",
+        "lineage": {
+          "prompt_sha256": "e7abd9275cefe8fce4a6959d03118a2c83a199005d366eb9c4b1d52123ebd32c",
+          "model_id": "kimi-k3.2-flash",
+          "config_hash": "9970c4e3d4e16aecef78ff9fa10bfabc8eec958e3ad49ae8b4cf9a51e8231d04",
+          "input_hash": "ea342620cc8373f492a7543b8df116a39d469df6655e14a007a72422b462dc04",
+          "artifact_sha256": "515ce926563060c95d2a415e65d83de080775e50aded4996b64f5245fba53f0e"
+        }
+      },
+      "AGENT4": {
+        "status": "COMPLETED",
+        "output": "AGENT4_追溯日志.json",
+        "md5": "0f62949410542eec16802f182643ab60",
+        "model": "kimi-k3.2-flash",
+        "prompt_version": "MedFix_current_prompt",
+        "lineage": {
+          "prompt_sha256": "f7c833e59cf965ac79b5fbe92e191cdac6c464b1b2cb6e5e6fabacbd8a88771f",
+          "model_id": "kimi-k3.2-flash",
+          "config_hash": "9970c4e3d4e16aecef78ff9fa10bfabc8eec958e3ad49ae8b4cf9a51e8231d04",
+          "input_hash": "ea342620cc8373f492a7543b8df116a39d469df6655e14a007a72422b462dc04",
+          "artifact_sha256": "82be540f987d4871c78201b8ddb04a30c84bd35dc1033d3c72c4f06547557a82"
+        },
+        "trace_log": "最终产物/batch057/AGENT4_追溯日志.json"
+      },
+      "AGENT5": {
+        "status": "COMPLETED",
+        "output": "康复医学_教师重点浓缩版_主复习资料.md",
+        "md5": "258fcfbacfb42480cfe841be8c48a791",
+        "model": "kimi-k3.2-flash",
+        "prompt_version": "medreview@2026-12-29",
+        "lineage": {
+          "prompt_sha256": "4ab1f6e0d568d0d5265351fade4e077dad8879a2505de939599e23d218923283",
+          "model_id": "kimi-k3.2-flash",
+          "config_hash": "9970c4e3d4e16aecef78ff9fa10bfabc8eec958e3ad49ae8b4cf9a51e8231d04",
+          "input_hash": "82be540f987d4871c78201b8ddb04a30c84bd35dc1033d3c72c4f06547557a82",
+          "artifact_sha256": "86f838dc2e32c79259d9bbdcaee39884eaa564d74efe68ae533b1ea41c4f9aaa"
+        },
+        "hc_checks": {
+          "HC-9": "PASS：附录二列出术语同义异名与 ASR 勘误对照 24 组（如跨槛步态=跨阈步态、Brunnstrom=drumstorm误转、Ashworth=icarus误转），规范术语均在正文卡片中逐字出现",
+          "HC-10": "PASS：附录三与附录四列出全部 89 条对应的教材印刷页码索引，页码取自第7版教材 PDF 页眉实测（P1–P295 范围，去重页数逾百），无任何占位页码",
+          "HC-11": "PASS：附录一与附录四按 M01–M08 分模块逐条列出第1～89条的考点名称、层级与教材页码，与教师重点锚定清单 89 条逐条对应"
+        },
+        "hc9_terminology": "PASS：附录二列出术语同义异名与 ASR 勘误对照 24 组（如跨槛步态=跨阈步态、Brunnstrom=drumstorm误转、Ashworth=icarus误转），规范术语均在正文卡片中逐字出现"
+      }
+    },
+    "lineage": [
+      {
+        "stage": "agent2_DONE",
+        "input_file": "中间产物/batch057/ALL_questions.json",
+        "input_md5": "86c958fcf81ac508809682518e2940bb",
+        "agent_model": "kimi-k3.2-flash",
+        "prompt_version": "MedGen_current_prompt",
+        "prompt_sha256": "8c7a42eaaf8333ddb9791f125b153c6c18477f61ac6398e35b041802127e25a3",
+        "model_id": "kimi-k3.2-flash",
+        "config_hash": "9970c4e3d4e16aecef78ff9fa10bfabc8eec958e3ad49ae8b4cf9a51e8231d04",
+        "input_hash": "294a5bf3af9e46574c452cef92eef9551ba5f30007e6413c0620a0bb5d4d1e89",
+        "artifact_sha256": "ea342620cc8373f492a7543b8df116a39d469df6655e14a007a72422b462dc04",
+        "timestamp": "2026-12-30T00:45:45.467254"
+      },
+      {
+        "stage": "agent3_DONE",
+        "input_file": "质检报告/batch057/A3_质检报告.json",
+        "input_md5": "34703c943d429144ba0112e10cc1a9c6",
+        "agent_model": "kimi-k3.2-flash",
+        "prompt_version": "MedQC_current_prompt",
+        "prompt_sha256": "e7abd9275cefe8fce4a6959d03118a2c83a199005d366eb9c4b1d52123ebd32c",
+        "model_id": "kimi-k3.2-flash",
+        "config_hash": "9970c4e3d4e16aecef78ff9fa10bfabc8eec958e3ad49ae8b4cf9a51e8231d04",
+        "input_hash": "ea342620cc8373f492a7543b8df116a39d469df6655e14a007a72422b462dc04",
+        "artifact_sha256": "515ce926563060c95d2a415e65d83de080775e50aded4996b64f5245fba53f0e",
+        "timestamp": "2026-12-30T00:47:11.820330"
+      },
+      {
+        "stage": "agent4_DONE",
+        "input_file": "最终产物/batch057/ALL_questions_FIXED.json",
+        "input_md5": "0f62949410542eec16802f182643ab60",
+        "agent_model": "kimi-k3.2-flash",
+        "prompt_version": "MedFix_current_prompt",
+        "prompt_sha256": "f7c833e59cf965ac79b5fbe92e191cdac6c464b1b2cb6e5e6fabacbd8a88771f",
+        "model_id": "kimi-k3.2-flash",
+        "config_hash": "9970c4e3d4e16aecef78ff9fa10bfabc8eec958e3ad49ae8b4cf9a51e8231d04",
+        "input_hash": "ea342620cc8373f492a7543b8df116a39d469df6655e14a007a72422b462dc04",
+        "artifact_sha256": "82be540f987d4871c78201b8ddb04a30c84bd35dc1033d3c72c4f06547557a82",
+        "timestamp": "2026-12-30T00:47:46.155076"
+      },
+      {
+        "stage": "agent5_DONE",
+        "input_file": "Obsidian产物/教师重点浓缩版/康复医学_教师重点浓缩版_主复习资料.md",
+        "input_md5": "258fcfbacfb42480cfe841be8c48a791",
+        "agent_model": "kimi-k3.2-flash",
+        "prompt_version": "medreview@2026-12-29",
+        "prompt_sha256": "4ab1f6e0d568d0d5265351fade4e077dad8879a2505de939599e23d218923283",
+        "model_id": "kimi-k3.2-flash",
+        "config_hash": "9970c4e3d4e16aecef78ff9fa10bfabc8eec958e3ad49ae8b4cf9a51e8231d04",
+        "input_hash": "82be540f987d4871c78201b8ddb04a30c84bd35dc1033d3c72c4f06547557a82",
+        "artifact_sha256": "86f838dc2e32c79259d9bbdcaee39884eaa564d74efe68ae533b1ea41c4f9aaa",
+        "timestamp": "2026-12-30T01:04:24.673644"
+      }
+    ],
+    "subject": "康复医学",
+    "chapter": "康复医学（2026—2027学年第一学期临床医学2023级）",
+    "exam_type": "期末考试（26秋—27冬，教师重点+课堂录音双来源）",
+    "product_types": [
+      "review_material",
+      "question_bank"
+    ],
+    "p9_mode": "teacher_keypoint",
+    "target_count": 300,
+    "type_distribution": {
+      "A1": 110,
+      "A2": 70,
+      "判断": 30,
+      "X": 90
+    },
+    "target_bloom": {
+      "记忆": 20,
+      "理解": 20,
+      "应用": 45,
+      "分析": 15
+    },
+    "difficulty_target": {
+      "L1": 10,
+      "L2": 30,
+      "L3": 40,
+      "L4": 20
+    },
+    "exam_profile": {
+      "source": "《康复医学》期末复习重点.docx + 《康复医学考试复习重点梳理》-转文本结果.docx（最后一节课录音）",
+      "卷面原文_书面": "单选题60题60分，判断10题10分，多选题5题10分，案例分析题（4个案例）每个案例设4个不定项选择题，每个案例5分，共20分",
+      "课堂口述_录音": "00:04 口述线上考试主要单选、多选、名词解释；23:10 明确具体考试通知等教务处安排（复习资料另设名词解释专项，题库按书面定量比例放大）",
+      "配比推导": "按卷面分值比60:10:10:20放大至300题：单选180(A1 110+A2 70)、判断30、普通多选30、案例不定项60（15案例×4题，type=X、case_kind=case、case_id分组）。模块按双来源合并89条锚点数Hamilton等比分配。",
+      "教材": "人民卫生出版社《康复医学》第7版（2024年8月，黄晓琳/王宁华主编，ISBN 978-7-117-36706-6），印刷页取自PDF页眉实测（正文起始偏移PDF页−18，294/294页眉一致）"
+    },
+    "syllabus_scope": {
+      "teacher_original": "输入素材/康复医学/康复医学_期末复习重点_原文_20261229.txt",
+      "teacher_lecture_original": "输入素材/康复医学/康复医学_课堂录音_原始转写_20261229.txt",
+      "teacher_lecture_cleaned": "输入素材/康复医学/康复医学_课堂录音整理_20261229.md",
+      "anchor_list": "输入素材/康复医学/康复医学_教师重点_锚定清单_20261229.md",
+      "anchor_count": 89,
+      "hc31_audit_table": "中间产物/batch057/重点核验表.md",
+      "note": "书面38个医学要点逐字立条 + 课堂录音51个独立补充点立条，共89条（模块连续编号）。卷首题型行/学年行/模块标题名不立条并已写明理由。HC-31逐条核验未处理需修正=0。",
+      "modules": [
+        {
+          "id": "M01",
+          "name": "康复医学概论与ICF",
+          "target": 34,
+          "case_ids": [
+            "CASE-01"
+          ],
+          "kp_range": "第1–10条",
+          "A1": 14,
+          "A2": 9,
+          "判断": 4,
+          "普通多选": 3,
+          "案例题": 4
+        },
+        {
+          "id": "M02",
+          "name": "康复功能评定",
+          "target": 61,
+          "case_ids": [
+            "CASE-02",
+            "CASE-03"
+          ],
+          "kp_range": "第11–28条",
+          "A1": 25,
+          "A2": 16,
+          "判断": 7,
+          "普通多选": 5,
+          "案例题": 8
+        },
+        {
+          "id": "M03",
+          "name": "运动疗法",
+          "target": 27,
+          "case_ids": [
+            "CASE-04",
+            "CASE-05"
+          ],
+          "kp_range": "第29–36条",
+          "A1": 9,
+          "A2": 5,
+          "判断": 2,
+          "普通多选": 3,
+          "案例题": 8
+        },
+        {
+          "id": "M04",
+          "name": "物理因子治疗",
+          "target": 30,
+          "case_ids": [
+            "CASE-06"
+          ],
+          "kp_range": "第37–45条",
+          "A1": 12,
+          "A2": 7,
+          "判断": 3,
+          "普通多选": 4,
+          "案例题": 4
+        },
+        {
+          "id": "M05",
+          "name": "作业治疗与言语吞咽治疗",
+          "target": 27,
+          "case_ids": [
+            "CASE-07",
+            "CASE-08"
+          ],
+          "kp_range": "第46–53条",
+          "A1": 9,
+          "A2": 5,
+          "判断": 2,
+          "普通多选": 3,
+          "案例题": 8
+        },
+        {
+          "id": "M06",
+          "name": "脑卒中与脊髓损伤康复",
+          "target": 47,
+          "case_ids": [
+            "CASE-09",
+            "CASE-10",
+            "CASE-11"
+          ],
+          "kp_range": "第54–67条",
+          "A1": 16,
+          "A2": 11,
+          "判断": 4,
+          "普通多选": 4,
+          "案例题": 12
+        },
+        {
+          "id": "M07",
+          "name": "骨折、关节置换与颈肩腰腿痛",
+          "target": 44,
+          "case_ids": [
+            "CASE-12",
+            "CASE-13"
+          ],
+          "kp_range": "第68–80条",
+          "A1": 16,
+          "A2": 11,
+          "判断": 5,
+          "普通多选": 4,
+          "案例题": 8
+        },
+        {
+          "id": "M08",
+          "name": "心肺康复、代谢病与儿童康复",
+          "target": 30,
+          "case_ids": [
+            "CASE-14",
+            "CASE-15"
+          ],
+          "kp_range": "第81–89条",
+          "A1": 9,
+          "A2": 6,
+          "判断": 3,
+          "普通多选": 4,
+          "案例题": 8
+        }
+      ]
+    },
+    "review_material_plan": {
+      "style": "TKC v1.0 教师重点浓缩版（可读性增强版，HC-32/HC-33）",
+      "target_pages": "150面左右（按定版样板Obsidian A4白底单栏密度标定）",
+      "modules": 8,
+      "delivery": "Obsidian产物/教师重点浓缩版/康复医学_教师重点浓缩版_主复习资料.md",
+      "engineering_copy": "复习资料/康复医学教师重点版/康复医学教师重点版_TKC_主复习资料.md",
+      "batch_delivery_copy": "最终产物/batch057/康复医学教师重点版_主复习资料.md"
+    },
+    "isolated_worktree": "C:/Users/38063/Desktop/MedAgentWork_rehab057",
+    "owner_host": "workbuddy",
+    "claim_note": "排在 Trae 口腔医学 Agent（主工作区本地 batch056，MC-KQ）下一顺位，原子占用 batch057。注意 origin/main 历史另有外科学补充册 batch056（跨分支历史重号），本批按用户指示接口腔顺位使用 batch057 并在本地与远端分支独立开发。",
+    "gate_results": {
+      "GATE-A3": {
+        "status": "PASS",
+        "reason": "质检门禁通过 (gate_decision=PASS_WITH_FIXES, D20 OK, Bloom OK)",
+        "checked_at": "2026-12-30T00:47:12.488825"
+      },
+      "GATE-A4": {
+        "status": "PASS",
+        "reason": "修复门禁通过 (追溯日志存在, HC-13 source_file_synced OK, JSON纯净, MD交付齐全)",
+        "checked_at": "2026-12-30T00:47:47.966252"
+      },
+      "GATE-LV": {
+        "status": "PASS",
+        "reason": "HC-24 通过：FAIL=0，逐项=100.0%，错误认知=100.0%，标注 exact=100.0%，引文实证=100.0%，ID 冲突=0，锚点已核=100.0%",
+        "checked_at": "2026-12-30T00:48:00.013580"
+      },
+      "GATE-FINAL": {
+        "status": "PASS",
+        "reason": "终审门禁通过 (HC-9/10/11 OK, JSON有效)",
+        "checked_at": "2026-12-30T01:11:04.329499"
+      }
+    },
+    "final_review": {
+      "hc9": "PASS：附录二列出术语同义异名与 ASR 勘误对照 24 组（如跨槛步态=跨阈步态、Brunnstrom=drumstorm误转、Ashworth=icarus误转），规范术语均在正文卡片中逐字出现",
+      "hc10": "PASS：附录三与附录四列出全部 89 条对应的教材印刷页码索引，页码取自第7版教材 PDF 页眉实测（P1–P295 范围，去重页数逾百），无任何占位页码",
+      "hc11": "PASS：附录一与附录四按 M01–M08 分模块逐条列出第1～89条的考点名称、层级与教材页码，与教师重点锚定清单 89 条逐条对应",
+      "hc9_terminology_appendix": "PASS：附录二列出术语同义异名与 ASR 勘误对照 24 组（如跨槛步态=跨阈步态、Brunnstrom=drumstorm误转、Ashworth=icarus误转），规范术语均在正文卡片中逐字出现",
+      "hc10_page_authenticity": "PASS：附录三与附录四列出全部 89 条对应的教材印刷页码索引，页码取自第7版教材 PDF 页眉实测（P1–P295 范围，去重页数逾百），无任何占位页码",
+      "hc11_outline_page_marking": "PASS：附录一与附录四按 M01–M08 分模块逐条列出第1～89条的考点名称、层级与教材页码，与教师重点锚定清单 89 条逐条对应",
+      "json_valid": true,
+      "notes": "主复习资料 TKC v1.0 约150面（三模型页数标定均值149.9面），89条锚点100%覆盖且 check_keypoint_coverage PASS；题库300题经 A2/A3/A4/LV 门禁通过。"
     }
   }
 }

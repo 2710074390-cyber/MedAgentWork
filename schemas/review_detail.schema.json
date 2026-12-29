@@ -23,7 +23,7 @@
     "md_path": {"type": "string"},
     "mode": {
       "type": "string",
-      "enum": ["teacher_keypoint", "course_schedule", "module"]
+      "enum": ["teacher_keypoint", "course_schedule", "module", "condensed"]
     },
     "thresholds": {"type": "object"},
     "summary": {

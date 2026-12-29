@@ -1,0 +1,24 @@
+{
+  "batch": "batch057",
+  "date": "2026-12-29T23:37:59",
+  "source_a": {
+    "file": "输入素材/康复医学/康复医学_期末复习重点_原文_20261229.txt",
+    "medical_bullets_total": 38,
+    "medical_bullets_anchored_verbatim": 38,
+    "uncovered_lines": [
+      2,
+      3,
+      40,
+      46
+    ],
+    "uncovered_lines_disposition": "全部为已在锚定清单「不立条与交叉引用说明」表中逐字写明理由的非医学考点行（学年行政行、卷首考试题型结构行、第七节与第八节模块标题名），0 个医学要点遗漏。"
+  },
+  "source_b_cleaned": {
+    "file": "输入素材/康复医学/康复医学_课堂录音整理_20261229.md",
+    "strict_check": "OK anchors=89 source_items=51 skipped=0 uncovered=0",
+    "strict_exit_code": 0,
+    "command": "python anchor_coverage_check.py --source 输入素材/康复医学/康复医学_课堂录音整理_20261229.md --anchors 输入素材/康复医学/康复医学_教师重点_锚定清单_20261229.md --max-item-chars 200 --strict"
+  },
+  "anchor_count_total": 89,
+  "pass": true
+}
