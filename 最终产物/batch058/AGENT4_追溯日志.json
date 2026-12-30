@@ -1,0 +1,455 @@
+{
+  "report_metadata": {
+    "batch_id": "batch058",
+    "stage": "A4",
+    "source_file": "最终产物/batch058/ALL_questions_FIXED.json",
+    "source_sha256": "dda7207c70e0deff61e122c85868697aec0f67d0feb7d706203a8e4cbe786438",
+    "a2_input_file": "中间产物/batch058/ALL_questions.json",
+    "a2_input_sha256": "beecdc9de1a47d968393a9b517a3fdc2095d989015fd259dcd18a786a4063468",
+    "a3_report_file": "质检报告/batch058/A3_质检报告.json",
+    "a3_report_sha256": "895531f9c100457ee23fac31506ef5e9eaa64ac83274e782d5d19a8677972fca"
+  },
+  "batch_id": "batch058",
+  "source_file_synced": true,
+  "source_files": [
+    "中间产物/batch058/parts/bank_M01.json",
+    "中间产物/batch058/parts/bank_M02.json",
+    "中间产物/batch058/parts/bank_M03.json",
+    "中间产物/batch058/parts/bank_M04.json",
+    "中间产物/batch058/parts/bank_M05.json",
+    "中间产物/batch058/parts/bank_M06.json",
+    "中间产物/batch058/parts/bank_M07.json",
+    "中间产物/batch058/parts/bank_M08.json",
+    "中间产物/batch058/parts/bank_M09.json"
+  ],
+  "total_questions": 300,
+  "patches": [
+    {
+      "question_id": "batch058-Q001",
+      "field": "explanation",
+      "action": "revise",
+      "reason": "按 A3 结构化润色指令优化 correct_rationale/相关 per_option.why 的教材机制与鉴别细节（不改题干、选项、答案），同步重建 explanation 保持 X11 逐行对应。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M01.json"
+    },
+    {
+      "question_id": "batch058-Q001",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "按 A3 结构化润色指令优化 correct_rationale/相关 per_option.why 的教材机制与鉴别细节（不改题干、选项、答案），同步重建 explanation 保持 X11 逐行对应。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M01.json"
+    },
+    {
+      "question_id": "batch058-Q006",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M01.json"
+    },
+    {
+      "question_id": "batch058-Q007",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M01.json"
+    },
+    {
+      "question_id": "batch058-Q012",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M01.json"
+    },
+    {
+      "question_id": "batch058-Q014",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M01.json"
+    },
+    {
+      "question_id": "batch058-Q015",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M01.json"
+    },
+    {
+      "question_id": "batch058-Q017",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M01.json"
+    },
+    {
+      "question_id": "batch058-Q043",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M02.json"
+    },
+    {
+      "question_id": "batch058-Q046",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M02.json"
+    },
+    {
+      "question_id": "batch058-Q048",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M02.json"
+    },
+    {
+      "question_id": "batch058-Q056",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M02.json"
+    },
+    {
+      "question_id": "batch058-Q064",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M03.json"
+    },
+    {
+      "question_id": "batch058-Q067",
+      "field": "explanation",
+      "action": "revise",
+      "reason": "按 A3 结构化润色指令优化 correct_rationale/相关 per_option.why 的教材机制与鉴别细节（不改题干、选项、答案），同步重建 explanation 保持 X11 逐行对应。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M03.json"
+    },
+    {
+      "question_id": "batch058-Q067",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "按 A3 结构化润色指令优化 correct_rationale/相关 per_option.why 的教材机制与鉴别细节（不改题干、选项、答案），同步重建 explanation 保持 X11 逐行对应。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M03.json"
+    },
+    {
+      "question_id": "batch058-Q069",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M03.json"
+    },
+    {
+      "question_id": "batch058-Q070",
+      "field": "explanation",
+      "action": "revise",
+      "reason": "按 A3 结构化润色指令优化 correct_rationale/相关 per_option.why 的教材机制与鉴别细节（不改题干、选项、答案），同步重建 explanation 保持 X11 逐行对应。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M03.json"
+    },
+    {
+      "question_id": "batch058-Q070",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "按 A3 结构化润色指令优化 correct_rationale/相关 per_option.why 的教材机制与鉴别细节（不改题干、选项、答案），同步重建 explanation 保持 X11 逐行对应。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M03.json"
+    },
+    {
+      "question_id": "batch058-Q078",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M03.json"
+    },
+    {
+      "question_id": "batch058-Q081",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M03.json"
+    },
+    {
+      "question_id": "batch058-Q084",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M03.json"
+    },
+    {
+      "question_id": "batch058-Q100",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M04.json"
+    },
+    {
+      "question_id": "batch058-Q106",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M04.json"
+    },
+    {
+      "question_id": "batch058-Q110",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M04.json"
+    },
+    {
+      "question_id": "batch058-Q112",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M04.json"
+    },
+    {
+      "question_id": "batch058-Q134",
+      "field": "explanation",
+      "action": "revise",
+      "reason": "按 A3 结构化润色指令优化 correct_rationale/相关 per_option.why 的教材机制与鉴别细节（不改题干、选项、答案），同步重建 explanation 保持 X11 逐行对应。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M05.json"
+    },
+    {
+      "question_id": "batch058-Q134",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "按 A3 结构化润色指令优化 correct_rationale/相关 per_option.why 的教材机制与鉴别细节（不改题干、选项、答案），同步重建 explanation 保持 X11 逐行对应。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M05.json"
+    },
+    {
+      "question_id": "batch058-Q140",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M05.json"
+    },
+    {
+      "question_id": "batch058-Q145",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M05.json"
+    },
+    {
+      "question_id": "batch058-Q154",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M05.json"
+    },
+    {
+      "question_id": "batch058-Q157",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M05.json"
+    },
+    {
+      "question_id": "batch058-Q158",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M05.json"
+    },
+    {
+      "question_id": "batch058-Q169",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M06.json"
+    },
+    {
+      "question_id": "batch058-Q172",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M06.json"
+    },
+    {
+      "question_id": "batch058-Q174",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M06.json"
+    },
+    {
+      "question_id": "batch058-Q175",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M06.json"
+    },
+    {
+      "question_id": "batch058-Q179",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M06.json"
+    },
+    {
+      "question_id": "batch058-Q197",
+      "field": "explanation",
+      "action": "revise",
+      "reason": "按 A3 结构化润色指令优化 correct_rationale/相关 per_option.why 的教材机制与鉴别细节（不改题干、选项、答案），同步重建 explanation 保持 X11 逐行对应。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M07.json"
+    },
+    {
+      "question_id": "batch058-Q197",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "按 A3 结构化润色指令优化 correct_rationale/相关 per_option.why 的教材机制与鉴别细节（不改题干、选项、答案），同步重建 explanation 保持 X11 逐行对应。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M07.json"
+    },
+    {
+      "question_id": "batch058-Q203",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M07.json"
+    },
+    {
+      "question_id": "batch058-Q206",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M07.json"
+    },
+    {
+      "question_id": "batch058-Q212",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M07.json"
+    },
+    {
+      "question_id": "batch058-Q217",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M07.json"
+    },
+    {
+      "question_id": "batch058-Q218",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M07.json"
+    },
+    {
+      "question_id": "batch058-Q220",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M07.json"
+    },
+    {
+      "question_id": "batch058-Q238",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M08.json"
+    },
+    {
+      "question_id": "batch058-Q239",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M08.json"
+    },
+    {
+      "question_id": "batch058-Q240",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M08.json"
+    },
+    {
+      "question_id": "batch058-Q241",
+      "field": "explanation",
+      "action": "revise",
+      "reason": "按 A3 结构化润色指令优化 correct_rationale/相关 per_option.why 的教材机制与鉴别细节（不改题干、选项、答案），同步重建 explanation 保持 X11 逐行对应。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M08.json"
+    },
+    {
+      "question_id": "batch058-Q241",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "按 A3 结构化润色指令优化 correct_rationale/相关 per_option.why 的教材机制与鉴别细节（不改题干、选项、答案），同步重建 explanation 保持 X11 逐行对应。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M08.json"
+    },
+    {
+      "question_id": "batch058-Q276",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M09.json"
+    },
+    {
+      "question_id": "batch058-Q291",
+      "field": "learning_value",
+      "action": "revise",
+      "reason": "落实 A3 P2-S4 结构化指令：为反选题非答案为真干扰项在 per_option 写入显式 source_anchor（教材已核实锚点），不再仅依赖题级 answer_evidence 回退。",
+      "source_file_synced": true,
+      "source_file": "中间产物/batch058/parts/bank_M09.json"
+    }
+  ],
+  "unresolved_issues": [],
+  "needs_review": [],
+  "review_queue": [],
+  "summary": {
+    "total_questions": 300,
+    "total_patches": 52,
+    "modified_questions": 46,
+    "publishable_count": 300,
+    "pending_human_count": 0,
+    "quarantined_count": 0
+  }
+}
