@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0",
+  "batch": "batch058",
+  "created_at": "2026-12-30T00:34:23",
+  "head": "sha256:4b645a792116d2caf1c947810ebaa95f332c6067b8bf9485e77705d7e1001ab3",
+  "stamps": [
+    {
+      "seq": 1,
+      "stage": "a2",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-12-30T00:34:23",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "中间产物/batch058/ALL_questions.json",
+          "sha256": "beecdc9de1a47d968393a9b517a3fdc2095d989015fd259dcd18a786a4063468",
+          "bytes": 2232639
+        }
+      ],
+      "gate_reports": [
+        {
+          "path": "reports/validate/validate_options_report_batch058.json",
+          "sha256": "cfd27f2652e623b769f919abd0cb5e628b794da5c309a1b8c32205c586dcb9d7"
+        }
+      ],
+      "gates": [
+        "GATE-A2"
+      ],
+      "note": null,
+      "chain_prev": null,
+      "hash": "sha256:97994f44683841e6daa076a4ba1987b5561dfc6ade4d2f6fea140412a38c44e7"
+    },
+    {
+      "seq": 2,
+      "stage": "a3",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-12-30T00:37:51",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "质检报告/batch058/A3_质检报告.json",
+          "sha256": "895531f9c100457ee23fac31506ef5e9eaa64ac83274e782d5d19a8677972fca",
+          "bytes": 7720
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "SHAPE-BLOOM",
+        "GATE-A3"
+      ],
+      "note": null,
+      "chain_prev": "sha256:97994f44683841e6daa076a4ba1987b5561dfc6ade4d2f6fea140412a38c44e7",
+      "hash": "sha256:a34878610dca6f6c36d596a237b156e53ced432699236b81f0021c834cbc982e"
+    },
+    {
+      "seq": 3,
+      "stage": "a4",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-12-30T00:39:40",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch058/ALL_questions_FIXED.json",
+          "sha256": "dda7207c70e0deff61e122c85868697aec0f67d0feb7d706203a8e4cbe786438",
+          "bytes": 2249257
+        },
+        {
+          "path": "最终产物/batch058/ALL_questions_FIXED.md",
+          "sha256": "b50228ab160fea0e005a6aa63338097b8365e17b4e2310ad6266416603679694",
+          "bytes": 652149
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "SHAPE-SYNCED",
+        "GATE-A4-PATCH",
+        "GATE-A4",
+        "GATE-A4-CONFORM"
+      ],
+      "note": null,
+      "chain_prev": "sha256:a34878610dca6f6c36d596a237b156e53ced432699236b81f0021c834cbc982e",
+      "hash": "sha256:6c411fba33c06f166f2c1ef560af24c06ce793a68ed8def6c0eaf35591a2ad27"
+    },
+    {
+      "seq": 4,
+      "stage": "lv",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-12-30T00:39:49",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch058/ALL_questions_FIXED.json",
+          "sha256": "dda7207c70e0deff61e122c85868697aec0f67d0feb7d706203a8e4cbe786438",
+          "bytes": 2249257
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "GATE-LV",
+        "GATE-LV"
+      ],
+      "note": null,
+      "chain_prev": "sha256:6c411fba33c06f166f2c1ef560af24c06ce793a68ed8def6c0eaf35591a2ad27",
+      "hash": "sha256:095869d6d842f42701fd29d16aba56eca2326cf0941743683dddd44fd29776b1"
+    },
+    {
+      "seq": 5,
+      "stage": "a5",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-12-30T01:09:14",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch058/口腔科学教师重点版_主复习资料.md",
+          "sha256": "d045f2a97a682e6aaa1f5f79b930daebb88885a8cfb35c6f20d1a26f64e56848",
+          "bytes": 485614
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "CHAIN-lv",
+        "GATE-A5-KP",
+        "GATE-A5-DETAIL"
+      ],
+      "note": null,
+      "chain_prev": "sha256:095869d6d842f42701fd29d16aba56eca2326cf0941743683dddd44fd29776b1",
+      "hash": "sha256:1819561276e79672867035db3e7f9aac32564fb69932bd161a06774ac81b1673"
+    },
+    {
+      "seq": 6,
+      "stage": "r3",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-12-30T01:13:13",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [],
+      "gate_reports": [
+        {
+          "path": "reports/gate/quality_gate_batch058_r3_20261230T011310.json",
+          "sha256": "2b27ba6c16c192f562768fda84d82a4ea54cbc550a018f57ee526ab91a107551"
+        }
+      ],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "CHAIN-lv",
+        "CHAIN-a5",
+        "QUALITY-R3"
+      ],
+      "note": null,
+      "chain_prev": "sha256:1819561276e79672867035db3e7f9aac32564fb69932bd161a06774ac81b1673",
+      "hash": "sha256:d85126bb8327b319dfca0538d7cb858a5d420ffea7ac3aa83d336e0b94b86a8e"
+    },
+    {
+      "seq": 7,
+      "stage": "final",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-12-30T01:13:58",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch058/ALL_questions_FIXED.json",
+          "sha256": "dda7207c70e0deff61e122c85868697aec0f67d0feb7d706203a8e4cbe786438",
+          "bytes": 2249257
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "CHAIN-lv",
+        "CHAIN-a5",
+        "GATE-REALQ",
+        "GATE-FINAL"
+      ],
+      "note": null,
+      "chain_prev": "sha256:d85126bb8327b319dfca0538d7cb858a5d420ffea7ac3aa83d336e0b94b86a8e",
+      "hash": "sha256:729e2dffecf99844cd711e63ee4fdfc50a694514292a50a3c7058ff8bdf93fef"
+    },
+    {
+      "seq": 8,
+      "stage": "a5",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-12-30T11:24:30",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch058/口腔科学_仿蛋挞版_主复习资料.pdf",
+          "sha256": "19fc1e9a9440a1d7d5dd09f63e76590340ba8a56b55f14646247639016bbafa1",
+          "bytes": 9755384
+        },
+        {
+          "path": "中间产物/batch058/danta/source.md",
+          "sha256": "06755710c6d89cfa140d16f6afcebef78e320bafd65b2bdd831abd53ea351cdd",
+          "bytes": 222310
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "CHAIN-lv",
+        "GATE-A5-KP",
+        "GATE-A5-DETAIL",
+        "GATE-A5-DANTA-V20",
+        "GATE-A5-DANTA-PDF"
+      ],
+      "note": null,
+      "chain_prev": "sha256:729e2dffecf99844cd711e63ee4fdfc50a694514292a50a3c7058ff8bdf93fef",
+      "hash": "sha256:1c561dd060380efd46c6631e571df629fa4698a06a8099d3eb46d53e19fc06c3"
+    },
+    {
+      "seq": 9,
+      "stage": "a5",
+      "verdict": "PASS",
+      "provenance": "driver",
+      "ts": "2026-12-30T11:26:37",
+      "driver_version": "batch_driver/2026-11-04",
+      "artifacts": [
+        {
+          "path": "最终产物/batch058/口腔科学_仿蛋挞版_主复习资料.pdf",
+          "sha256": "c9fd8e8f1f20a60cdf4bb7a429c72a051f86ed2d68119fe092d1e52a48249a50",
+          "bytes": 9755160
+        },
+        {
+          "path": "中间产物/batch058/danta/source.md",
+          "sha256": "9b68bb75bbc61832dd1a16fca055a18c15640200536fa808a944d4081a489236",
+          "bytes": 222321
+        }
+      ],
+      "gate_reports": [],
+      "gates": [
+        "CHAIN-a2",
+        "CHAIN-a3",
+        "CHAIN-a4",
+        "CHAIN-lv",
+        "GATE-A5-KP",
+        "GATE-A5-DETAIL",
+        "GATE-A5-DANTA-V20",
+        "GATE-A5-DANTA-PDF"
+      ],
+      "note": null,
+      "chain_prev": "sha256:1c561dd060380efd46c6631e571df629fa4698a06a8099d3eb46d53e19fc06c3",
+      "hash": "sha256:4b645a792116d2caf1c947810ebaa95f332c6067b8bf9485e77705d7e1001ab3"
+    }
+  ]
+}
